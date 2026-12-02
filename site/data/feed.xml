@@ -5,6 +5,447 @@
 <description>Source-linked GTA VI news and developer activity with evidence labels.</description>
 <language>en</language>
 <item>
+<title>Xbox2Windows: shader: lower pixel alpha-test kills and coverage re-application (#3829)</title>
+<link>https://github.com/R0Y00/Xbox2Windows/commit/b9bbef9759c8275c678715292ff8d90131dadcfc</link>
+<guid isPermaLink="false">git-r0y00-xbox2windows-b9bbef9759c8</guid>
+<description>The Xbox2Windows developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run. Why it matters: Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.</description>
+<pubDate>Wed, 02 Dec 2026 16:06:51 +0000</pubDate>
+</item>
+<item>
+<title>The over-40s gamers struggling to enjoy GTA VI’s world of crime</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE82cV9RSUZ3RC1ZUnhXaGUxWUEydWlRSFA1VlpZanowOG5zUE5waTJNX0lSTHNnbXB0OUJSbTI3eTVrYlVqRzB5M0JfaExUVWpRS3F5UWtjSHhmNDdJU3VpYXVOcUNyX0s3UF9ZWmY5OVFBT2ZHT0JB?oc=5</link>
+<guid isPermaLink="false">rss-e259ee68a2c54de0</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Is Grand Theft Auto VI Stopping Crime? N.C. Police Spot a Curious Connection</title>
+<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEZpaFhEWXVESVJIaC1wQm9YWWFsNnN6cUhJc0tSeF9iZXBoRW5nWVh0NkpsMHpETkdsWWxHRTlMa3RNQnZMRVJjTDEwQ1RFVG5sZHRhdHpnSDFfZzAxVHZKWUMzZnJkOGRnU2lqV2ZjajZRcjB2ZnVQOEJpTG56SFQxVjdLdExTbG8zU184Q0VLUTR0MjRaWlhpQ0ZGTU9mZTdIaG5EbGQ0Y283Q25qazZ4dDQyc1NTaUY1S3dLeUJzSHppX0E?oc=5</link>
+<guid isPermaLink="false">rss-67231d983accc885</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 15:12:56 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI Players Discover a Hidden Mystery Across Leonida! Find Out More 👇 https://t.co/cIw6KgjAQs</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfM1lCVXNVTlVLY1lQSS13R21qYlBIM3BVNzFSYXFjSkRCdUZQcE1pU29FMUpJMHUwc3Z6dEdsdHNLSDRXOWFBam11dmQ1Z0g4aGJUQ094cTZGemtWb1FuT3pPWmk?oc=5</link>
+<guid isPermaLink="false">x-ce964e2bdc901d0b</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Wed, 02 Dec 2026 15:03:00 +0000</pubDate>
+</item>
+<item>
+<title>Fort Lauderdale mayor condemns Grand Theft Auto VI after Uber driver killed in carjacking</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXFQc1J2VmVxUWtNVktvX2dWVG5LMFlaN29WNHo1ZHpJVTU4TXVROHZwNjBaWmdRMnRvXzNQNUhfa2VBWi1NYW1HbnNtR1JWWmdTRVZza2dHR3RKSEdDNHpnRXUxSXJoZ2FDY2RxM2NwaHR4b1U3dUdSaUJRQlJNM1pzOHBlZWhHcnRvSzQ5cG94eVZiZWZ3SGxvU080SUZFVHdEczNLRGRUeXRqWU02dE1WbUEwNng3cW40?oc=5</link>
+<guid isPermaLink="false">rss-82ff055624b118fe</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 14:41:00 +0000</pubDate>
+</item>
+<item>
+<title>Media Literacy Lesson Plan: Grand Theft Auto VI</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPVDh6M1ZMc1d1NHY5ZDFJYzZWejFBbTFJQWFVY0xGLTFrZ3g5ZTVoVHFFRGplWHlpb2RQSzRYeUQyQ3lDYnRnRFQ0S0Z2akZ0Wk9MX191SG9Cc2FoSk4wNHgxQ1d1a2lpc2xOY0ZrWTU4X2xwZ1R6cFJIOUY0azVUV1A5QmVzNmtjbHJfWkxiRWRWSTFV?oc=5</link>
+<guid isPermaLink="false">rss-03a3a184c0981d1f</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 14:38:00 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI Brings Back Vice City’s Top Fun With a New Trophy Challenge</title>
+<link>https://rockstarintel.com/gta-vi-brings-back-vice-citys-top-fun-with-a-new-trophy-challenge/</link>
+<guid isPermaLink="false">crawl-345a1dd96529adf075</guid>
+<description>From the publisher (publisher article excerpt): GTA VI has plenty of activities to discover across Leonida, but some of them are proving to be much harder than players expected. One of these is drone racing, which is already becoming a… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
+<pubDate>Wed, 02 Dec 2026 14:31:14 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline</title>
+<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEMzN0kzSV9tUEVlZ3ZEV2JJWHBJRmtVWVJBMWVCTFY0OGJsd05HYnM2dmJlSThqYXpvRDVPSHRQajhzblhiTmxkZWlwWDdmM2UxQUVZeVZPOEFhNnp3Q2ZpRjllVGZlU2dORkI0VXRvNVotQzF5RGZ3ODladVM4TEMzcGJfOWVmYVhpX0RQOG1CenpraVJubllKZ2FLLTJ6MkdZX2h2c1cxSEtTNW5JcmZR?oc=5</link>
+<guid isPermaLink="false">rss-143927edc3e32a02</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 14:15:55 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI’s Online Release Speculation Fuelled By Paused Updates To GTA V</title>
+<link>https://rockstarintel.com/gta-vis-online-release-speculation-fuelled-by-paused-updates-to-gta-v/</link>
+<guid isPermaLink="false">crawl-3070baac4cd67e2dba</guid>
+<description>From the publisher (publisher article excerpt): Is there an indication of cross-promotion coming to GTA VI and GTA V ahead of the next iteration of GTA Online? There’s a theory which seems plausible based on what we know so far. As spotted by GTA… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
+<pubDate>Wed, 02 Dec 2026 14:14:08 +0000</pubDate>
+</item>
+<item>
+<title>Grand Theft Auto VI soundtrack is first game album to hit No. 1 on the Billboard 200</title>
+<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxONy1qQkdWWmhmWUFTbUMzNDBYTFN5ZzRSS1lqYVVVdEdWR3VVNkJHUUdaWXFqcXlMX3BkeGJNbXoxVkh5VzliWi1qOU05Nmlfb29aRTZPLUNJWFMxUXNRcEVVLVlPeW5oV2lxSXd5bUVtenZsNV9ac2RSRnpzSVYwcjU0SHdQSjdpOVUwNjR0dEpsRTQ4RFdIcERXQ0t2dEp0SDFWZk9FSGdFUnM?oc=5</link>
+<guid isPermaLink="false">rss-03ba18c811334380</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 13:30:43 +0000</pubDate>
+</item>
+<item>
+<title>▶️ Grand Theft Auto VI "Explain to Girls" in game commercial - Starring James Lewis</title>
+<link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LWnJNUW55Y05WX2NXRmp3dTZpc19QaTd5OXZmLWRQaUF1dnVJSlBQV0hyMjQ0ZE5CT0NucmF6ODZwandXZ0tZaHAzMUtxYlZq?oc=5</link>
+<guid isPermaLink="false">rss-87b581e17bed51e7</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 12:37:20 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE4zQnNiaUNwMnU5N1YtbmxlTWtUQnNRY1BfY1BmQmxhalFZTEt0X01QRzdmRmpxLVZ1MWFZOTB5SVlSd0tXeFYxMlk0ak1hdDlZdk5ON0dKRmxzakZ5Q191QzgxNnMzVklsbmtXZFhjUUJMQTdQaGFfODBteFQ?oc=5</link>
+<guid isPermaLink="false">rss-a5882b13cbc171f4</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 12:17:19 +0000</pubDate>
+</item>
+<item>
+<title>Catholic teachers urge parents to look closely at Grand Theft Auto VI</title>
+<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0NENXlFZHB0LXBsUkRScF9MMVNyTUlWdUt0SjgtRFJOcWIzbDdrNFFwLTZVbG9OUzN3cHlPZkxrYmFzdzZWWjZPSEprRVhGbHF6MU9aaTVIVG02OWJEcXREWjU2VEVhclVrWUVGTThWbUZudms1SmZMSWlfbjlMSmNZLWlRX1ZuQkQxVmJuRGlVN0FKcUJGMXFqUDQwYUdBN0xUSnJB?oc=5</link>
+<guid isPermaLink="false">rss-f0f1a9c4523dcd8a</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI: The album makes history as first gaming OST at #1</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUxrc1RBNF9ENF9SQXFVZTRQR1ZUZEpTUnZES0ZhTXFHX1l0MEFNbDdIRm1Qd25aVGZiQlREOTBPeEVfNF9IMkNoWHBBMFZpUjBqbXd2RmJMblBTSU9uVV9WQkRJRWlEOEVTeU5wb04zU1Z1WW5peThDQndhWUE1Nk9CUdIBiAFBVV95cUxPbV9FR3d6cU14Q3l4aWUtX3U4QkdiOWJMbng4WDdHQVhJV1RZNGRlX3lLYUd6ck1rMFNkYktUbmoyZ3dEQ0VPa0ozVGpZOUJPSUdoOE50a01uNE5PZm9Ldml3bXd5UnVpdy1VampZM1RWb0dUVkNYVlhwb0pqSUxob0VaQzFIWVZT?oc=5</link>
+<guid isPermaLink="false">rss-86d05ab7e19b3fab</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>I have huge respect for Cyberleek because he never spoiled Tomas. He had the prologue, he could’ve easily showed us that they had a son but he didn’t spoil anything about the story at all.</title>
+<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NRWd1WUxSN0tDTlBWVndDN3E0MUN6RnhRZjdoYVNOanU2RHpGUEpuV0dtRnBHNzJ6VHp5bUJVUkVCdm12X0NHNU5ZWk5tTS1vZi10V1lsbkJ0ajBZZFNkWkdRMzRWZw?oc=5</link>
+<guid isPermaLink="false">x-ec5caa02fcc6735b</guid>
+<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 11:58:11 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGlVbDNQR0Q1SUJxZWlncThkc2todEMtenBTdDB0ZVN1ek13YjRtM1ZMMVY5QmwydzN0cEtwVDRBd1Y2TnlYdnJtZ253UlpteXNsbzRsWHdwUXBFQ0VBUWdjMkZaVnlIVTVYaUtDVU5WTzl5bFdaOW1ZMzNCSUZqS0s5Yk92YVNsOFVqVDJQSmFEVUdB?oc=5</link>
+<guid isPermaLink="false">rss-4251b107809a8e50</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 11:38:30 +0000</pubDate>
+</item>
+<item>
+<title>I mapped GTA 6's console performance onto PC parts, and 60FPS is going to cost you</title>
+<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxObGlJTndTbGpIQldqMGFIV2Vab0NmQXBkb3BGSC1fWGpiMkt5eEJOWjkybTQ5VzRoY3ZEbnJTdU9IdU5LRElWMFVENHJLbjhNSVpTcHhLSHJsdDRJM1NGUXBqb1pqYlVpTlhQQ3hqcmI2UVlndXV2Y2MtQ0hKNzRvMVAweHl1MmVIa1R5MUxwVlI5cU95SzdkMTdJOFMzMUlL?oc=5</link>
+<guid isPermaLink="false">rss-a236f460400b41d6</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 11:30:17 +0000</pubDate>
+</item>
+<item>
+<title>Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network</title>
+<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPTW1uWEpKWmhtMi1lbkRDa1l6UVBMaHQwVWRXLWQ0NEpkRWNHVDJkZ2VUS0ZTcm1UQzlxd09HV1g3aGhyRGpMSUZYX3NzSUVJZVVnN29WczNuUjhQM2NIU3A0VTRVNVZEbWJKdkRndWU4SU9XX1kxSVVzVUlfNnJaMFFuNnZTbURIVXU2Ny1zdkpFMXJKVWFpY1owVjLSAaIBQVVfeXFMUHlsYXU5YmpqRWZnWEFHWU9heUZDYlVaNFhMclVSTkhEM1lSeURIM3c4X3dQWGRVYnZfRTlkRFNuT0NIOTBhWWxTUGVhNzUtTHo0aWYwWTB6cHJVNnBLTVlHajh5N0RMeDRNczNSVVlldk54cjJWTTIxa0hZT0hJMFByRU05aG1lZDNwWlNOck9HWkRWRkw0eGtOUXdvSHgwY3hR?oc=5</link>
+<guid isPermaLink="false">rss-2537809255687a4a</guid>
+<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 11:14:51 +0000</pubDate>
+</item>
+<item>
+<title>14 Things We Want To See Added To GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBRMlh0Q1JhTG5ZbnZvSUc4Y1BZRkd2Q3VJRkgySjZPVWdycWU0TFM4WTBwU0tyRmFGTS1XODBoLXlvd2RTX2NvY1FLNTBnc1Z0d2cyTlpQZ0lYck1XXy1EcHNmRDdXSDROb1d4bl9ndnFtaXR5QjVvdGZER1o1aVk?oc=5</link>
+<guid isPermaLink="false">rss-00f53431c1e2bc2b</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V! Check out the new report 👇 https://t.co/uqE4EEab6c</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBSm1pV29BOFhqZ3loVTdXaGl0WmtrZjVYTUk2NmMteHJYUDJlSlNSUko3dGN2UEhuYW91aDczOEU3NDNwT1BCd3ZwWnRRd0s0Y2VsNGZvSk92UlRvNXNidkR1MWQ?oc=5</link>
+<guid isPermaLink="false">x-fff64136a5e65a01</guid>
+<description>Indexed social post about the future PC version of GTA VI; the original claim has not been verified. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 10:58:31 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V</title>
+<link>https://rockstarintel.com/gta-vi-launch-was-so-massive-that-even-pc-players-went-back-to-gta-v/</link>
+<guid isPermaLink="false">crawl-9cc7421c7e6bca4c6a</guid>
+<description>From the publisher (publisher article excerpt): GTA VI is a phenomenon and the data that keeps rolling in for it is staggering. We’ll be taking a look at how GTA VI completely took over console player game time but also the impact it had on GTA… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
+<pubDate>Wed, 02 Dec 2026 10:57:43 +0000</pubDate>
+</item>
+<item>
+<title>Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE41TzRtZFFDZzJtWC1hLWFQQ3RESVAtMHhZVmpkNTNSdDJsMXRiVXdVZVdHMFpxWTlGZ3VZVl94UlVJczRBb09XUlYtc21iX1l1RzUySXFxVTV3Q2tqa3pSWU1CUktQbTB3R0E?oc=5</link>
+<guid isPermaLink="false">rss-b8b22b14dda0bf3f</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 10:29:50 +0000</pubDate>
+</item>
+<item>
+<title>'GTA 6' November 30 update patch notes: The biggest changes and fixes</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE4yR0hUQmdiRXE5Z1Z6cWw1SFFZTDFJX3JBdXlOTjI1ei1id1VJSzR2dDFDNVNrVlBZQ1Yzcmd3c3VacEpLUnhINXRJM2Vma0FWREtlLW85REJXMGNkRkcyejBORWVvVUVZSVJQTERhc3E3UExwd2ZDUTJnZw?oc=5</link>
+<guid isPermaLink="false">rss-c8294088e14e91f7</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 10:10:03 +0000</pubDate>
+</item>
+<item>
+<title>'Grand Theft Auto VI': Guns, drugs and 170 species of wildlife</title>
+<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTNyNGpKODdWMjRzbl8taV9PWC14UHk2NzFWVlp3Q1cwcUNpSC1IeTU0dS0zTFctZXVPQW1kdWxRMW95bTJ6MUZaeWM5RlQtWHpuaUdoTFNGVEI4eW9LRTh4ZHJtbW9ha3JZZEVjM2xnRm5oLTNXamlqWmRodVhUbkEwYTYyMXpCalpBdS1zT2tEcnlpMW9yMDg4b3NUdEpKS0VMSkhYLVd6VnVpeFBocEg2UkxXZw?oc=5</link>
+<guid isPermaLink="false">rss-d9ca768681fdc8ce</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 10:02:21 +0000</pubDate>
+</item>
+<item>
+<title>Take-Two Hits GTA 6 PC Port VIctory With DMCA Notice A Week After Project Leonida Takedown</title>
+<link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVVh4VVNWNWFYNWtUaFFVbDFsVWJ6MlVxMTZlNDRFRWRBNDc3emwyZzFxeWZkWE9vcUxuaGs0ZzVvRGpKalF6V2k1QnhjTFA1djZLS1FjNkQ5bDRCRW5odFc2RHVrN0JEQ3NkQjlFdFREUWswYmZQMTNnbWlfSUwyUURtMWxmbm1pb292S05GMjhtMUx6VEF3SHJneHEtYVN1MDZjWmFiQWhLTVYwSzhsTHVQQUEzaHQyemdrSll2ZllQZw?oc=5</link>
+<guid isPermaLink="false">rss-96a95e32dea71d52</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 09:52:43 +0000</pubDate>
+</item>
+<item>
+<title>Xbox GDK Leak: 3 GPU Vendors, 0 Verified GTA 6 PC Builds</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNeEZtbklZcGJ4V3pkWUZ3VnN6MUtPOTlCZ0dYYUlxd2tCcTdVbUxjeklnc1d0bkpDaXpXaGNlRjQ1dGNfdHNJUnJVMXFJRFcxOC15dXlGbXdiQk1ET0JCMGFSQUoyT3VvMnpUeEZNczdkeG1sRDczSHFCYTFFSjc2Wm9DU2FRUHM3M1J0bWpxaDZ6Mm5fVW9TYldlQQ?oc=5</link>
+<guid isPermaLink="false">rss-24531a58cfd840e2</guid>
+<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 09:26:33 +0000</pubDate>
+</item>
+<item>
+<title>Where To Find A Stun Gun In GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZTRubWNjZWgyUldJQ01fLWR5VFBtWUNBS202LXlWR1I5aEN3d1RLRG5RUnlnX1o5eXp6Z3N4RnFJMzVfZ3BpZGFyempPU3I4Vi1Dd2pUcVpralFvWTZFQ29PTzFLejFPSHNNVTYtSktzcVZIOEdlLW0wbmVxQQ?oc=5</link>
+<guid isPermaLink="false">rss-18b830c2297f6f07</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 09:15:34 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6: Controversial graphics effect sparks debate among thousands of players</title>
+<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPcG9SV2dvelJhbnZiU2tnME45cVJmcTY1bjRIaXJNaUFFdk9MUFNheVdidm1uUk5EY0hqdHVwdmt2S0Joa1NzdVdBRVBQVHZrbER1V3loaFY5eG4wOGdSM2pNOXRmZjBsZ3N2WXpBWWh6YmthN2lhTWFpRHVweTk5bldTZi1ISElJV182eHI4MDhGTXpDdEhZZ1VBb1FreTZNd2VsUFU3R1NISXJCRXE1VEt6MjVKUjdVN0xXTlBn?oc=5</link>
+<guid isPermaLink="false">rss-704f59c5ef503fa4</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 09:05:00 +0000</pubDate>
+</item>
+<item>
+<title>Grand Theft Auto VI makes history as first video game soundtrack to top the Billboard 200</title>
+<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxQekJObmhUdGFqOWF0WmJiTXRzWTVTekgwaERLRGNaMGdjeG5JOWdFRzdaVUlyajZMOWp1OEZaaDBxdnlkWU5NRWFrOWJDTjdVR0Y1LVcxaUVETzhQUkRxWElwa3JMZFVNa2U0TTRoNkhyR3hIQVVHbGo4bVM1cUhWMWtVaUh1aXJSdFJuTTNTX2hjVWFfNTJSYTZKam12QUd1a2d2UWRmRmlFdXJyRThYWjNrUVpveUZkdVdxbHR3dk5nNzkyQUE?oc=5</link>
+<guid isPermaLink="false">rss-fd9b86ce17200aa0</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 08:09:12 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Countdown ⏳ (@GTAVI_Countdown)</title>
+<link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HNl93NVJNNkEtQ21NOEZHb1RSaDJpbHp4M2hkTjdPM0JYTHVYSmFkMWxGT3Y5VEFobDdITkdmU2RrTVM1cGFFSA?oc=5</link>
+<guid isPermaLink="false">x-9ab479e6ce55d28b</guid>
+<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 07:56:01 +0000</pubDate>
+</item>
+<item>
+<title>Take-Two is playing whack-a-mole with GTA 6 PC ports, and it just swung its biggest hammer yet</title>
+<link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjJOMDlOTDhCQjZlR3hPaXdPbUF0QlR4aHg2T205bVk2YnJtcDE0ZGdWTkk1Y0NfcktEdk91ZE43emNUN0ZJcVc3aHhTN2ZPZkNjR2hqUEJqQXNXcTJVdFFSaDR4R005dXVnRDR0MWJwZ1FMWWFqWWo2Ym9zc0pBRE8zdDg0aVd2S3BBOHhWQ19WcDd1c0QxYVY3bldiN0k5T0xBWTRrdmhoeUFFUkhWek0tU2hTeF9QQ3NXU1lDdEIzYUppT0dIVU1XbmhIaWlDQldzeEpFWmViUQ?oc=5</link>
+<guid isPermaLink="false">rss-36f8f144ab542057</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 07:18:13 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Is officially 2 weeks old!!</title>
+<link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YM0o1YUw2N1FZcGxFa2U0QjRJY0F6ZmtOUW55OWVpOVdLWU9NWE5QMmpKeFJoOXViVTlIemZ0OGZLVnBfckRNN2xnWHViQk1nb1RjbDNBM0hpeWtp?oc=5</link>
+<guid isPermaLink="false">x-439c922050104d6b</guid>
+<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 06:56:48 +0000</pubDate>
+</item>
+<item>
+<title>Hackers Target GTA VI Fans With Fake Streaming App That Steals Passwords, Crypto Wallet Data, and AI Credentials</title>
+<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVltUGNhZ0dCZlljM3J0VFFGUUN5VlNiMGlzbm1mUkl5Tjlob3FLWHc0YWFEUVlnOTRmcUtCbmQ0aVNBYnExQkZCQlFRV2oyb2d0OGhhZ3lWdGRvekdBWVo3VE5OTFN5MnpSLTFlaTJIUnFkbmNVUU5BaHNTMHk1bDFXS01pbUpDZTlSR0NRRzNZLV9kTG1QeWkxaGc3Y0NSQV9CWVk4eVlLOXN6aUt2UXBmdzBQZFFhcGc?oc=5</link>
+<guid isPermaLink="false">rss-2168b8535eb9bbad</guid>
+<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Wed, 02 Dec 2026 06:37:00 +0000</pubDate>
+</item>
+<item>
+<title>Old Wolf's GTA VI PC port launched on a graphics card. Radeon RX 580 in 720p resolution</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQzFDX0tIN1lUbVlVZ2pzOVdQTVpJV0dtMjRQOXpUSjZ5cll1M3RQRFlBOGNKV3BNWUdsVHdOZDVxZG5YZjNxcjBKT3V0eXdseWlZcENMSlJ4M1Z3SHNSamdvN1U5NE5sNEJyd1ZNVEs0ZGZTTDRzRUZqQVpfNUtZRWVzMGdyeGRDUlpZa05kdG9KTTRUeXBwZktKS0FHOVNSLXJjNFNZMHZFeDZnS3hZUHZkdGt6SS00NTNr?oc=5</link>
+<guid isPermaLink="false">rss-329bc4bfde531854</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 06:32:47 +0000</pubDate>
+</item>
+<item>
+<title>ViceLauncher: Name Whiplash's Direct3D 12 shader-model failure</title>
+<link>https://github.com/LuckyHead11/ViceLauncher/commit/9597a335fb733f641b004deac26eee82e8cf4bfe</link>
+<guid isPermaLink="false">git-luckyhead11-vicelauncher-9597a335fb73</guid>
+<description>The ViceLauncher developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run. Why it matters: Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.</description>
+<pubDate>Wed, 02 Dec 2026 06:12:17 +0000</pubDate>
+</item>
+<item>
+<title>Rockstar's Stephen Donkin says GTA 6's map has a few areas that "give us options in the future" if there's a gameplay or narrative need. What's your favorite place in Leonida? https://t.co/MFD1QKJir0</title>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yRXhoUzdXZndtWkVMaTdVcVFBdmUxc3BkTElQUHFncFVnTWdOeVlFX1lXaXFCTUNkV1ZReUdhN191X19GcDNXaGpVZWU1TWItYTNDbnpFUEhYMG9LN1E?oc=5</link>
+<guid isPermaLink="false">x-806dc4600e7eea73</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Wed, 02 Dec 2026 05:30:08 +0000</pubDate>
+</item>
+<item>
+<title>‘Grand Theft Auto VI’ cements itself as interactive gaming’s next benchmark</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdVljUi1ZTVBNNS00NUVQUXdHMVpsa1l1ZzQwd21Wc3pOemczcUs2ZElKeVFCNWp4WFZkbzV0dnhILWVHRnZ0T3hNb0xPSXp3Xy1IaGstV0djcUdxTjd5THhKdkJjbVhPY3Rza1NxWUVMWmdJTGl0VA?oc=5</link>
+<guid isPermaLink="false">rss-a31d7db4d233c4d9</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 02:07:53 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be</title>
+<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckxyb1FfR1FMUGRKVEhZN1c1eUJ4cjE1eGV0VXlIMFNveFIwRVBVdFkwZnBqdkxsQ3lua004YUVWQ2s0T0lNSF9BUmRfNkR3b2hDZHhmUVRPY1RCRS1FZWtBc2daTEpxazhjdkVHQl9FamdOMEdyTEdhbTlUWDAwVXhIWXZ1bGRnU2NLU08zaWFZdG5hRDRyRXBRWXp2UFJZeC03Z0hISmlCZVhzRVkwMnowakhvekhHQWwtNGUwYjVZR1U?oc=5</link>
+<guid isPermaLink="false">rss-3d0dc437386a7fba</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 01:49:50 +0000</pubDate>
+</item>
+<item>
+<title>Rockstar's biggest GTA 6 DMCA takedown yet wipes 7,800 unofficial PC ports off GitHub</title>
+<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0NQMDZsOUhNNm9NWkFfbFBKZEJVcExrSWNKWlh2R2tvdWVTNzBja0lBa21aTTJMYVREdk8zVnZZZnI2TGhaVUxmQnNwc2psdjFFVncweWY4b0ozSUNLMHEybmZITEF6dHpFaVJyMkNuRGNlaHUtMS1WZWpON0ZiQTQ1R29RbjdEWlh5MWd2Y1ctLVpBLXNLd2t1cmxXeXNZWVA4RTlKdw?oc=5</link>
+<guid isPermaLink="false">rss-2270a8e1b6f23402</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Wed, 02 Dec 2026 01:31:00 +0000</pubDate>
+</item>
+<item>
+<title>Rockstar has explained why GTA 6's casinos are closed and hinted at future map updates! 👀 According to Rockstar VP of Design Stephen Donkin, gambling didn't fit Jason and Lucia's story or the game's carefully balanced economy. GTA</title>
+<link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yaTJKTm1nZVlHMFVfQnRhMnlZd1d2dnY1cldNTjlOcnhNSk5tSGkzLWlQckZSUzFXQTFrVG0tYXAwaEh3VUFZRldoNzNFblhDenphMTF0cnRiVnFGWVhaSEF3?oc=5</link>
+<guid isPermaLink="false">x-7a2310006e76f76e</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Gary native and rapper Freddie Gibbs appears in hit Grand Theft Auto 6 video game</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnI0eTBkOXdMaFNabVJyMmR5LVc1SURoTmdrSHAwa2ZWTExKMHhteXpxOTFDZ3FiczBtSGhjeW5uME1aWlplSXdsQ0hfVzB4cFJuRVRLUWVXUUYxMXNPa2VfUjFuUGRQVmZWdWRmck0xM0RrNnJ0U3dTWDBBcmVBdkJDTXVkUXlt?oc=5</link>
+<guid isPermaLink="false">rss-9766bbbc68f84f10</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
+</item>
+<item>
+<title>New Grand Theft Auto VI offers deep Leonida exploration</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE1hUFBwcXM2ekJPcGh2NE1pdHVPLUtzOGNySXktRDBYNkJiNWVJTTJ4Vnh1Yk02SW5fUmNHSENQQldnNzNuMzFHYi1lY00xbnJjVVZfT3dBZ3MyXzBaS2Z4SWp0M0I3Y3h1bWplV2FRMWxCYlphM3hzUTBhRdIBgAFBVV95cUxPZ1dzUHBXam9sakZQSjJzWUs5TUE3NVNrZFZzd0lmRVhkRVVuZml0MUMwV0ZScWdibDJ5Q0V3Sml0TzhQUHlULThSbVFSSVBiWGNhWDQ3aUszZldCNUJzQmZZbTZ6RncxYzdyTkRWU1FJdi16cl94UXVkUHRZZF9RRQ?oc=5</link>
+<guid isPermaLink="false">rss-b018f6047c047546</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Wed, 02 Dec 2026 00:15:00 +0000</pubDate>
+</item>
+<item>
+<title>The Homebrew Scene Is Racing To Decompile GTA 6 For An Unofficial PC Port After Cyberleek Dumps .exe File 👉 https://t.co/zbzfmHur2V</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeEpGcG95dTVRWGZuNGRHc19zOEU2ZUNnU3lZNlZwSWlIOVF2c1lBVzZjVFVnQUtYLVNSSzh2YWxpM215WnJCdVZzdkh3X0V4Z1lvbHZmR2w0RmM?oc=5</link>
+<guid isPermaLink="false">x-52b85092a460dedb</guid>
+<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Tue, 01 Dec 2026 23:33:19 +0000</pubDate>
+</item>
+<item>
+<title>Grand Theft Auto VI and America’s Growing Culture of Social Isolation</title>
+<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUUwNVI5QTY1V19WN21uc1JLczF3YjJZeWlXaWVMZjAzN0NlanJxNUcwSHlZVTA3YkFiZDd2NjBLMWU3blVfTnpZQkUyZnRHMnB1YnlmTThzSWQxR25fcEg2dllBY2JKUnlsem1WZFR3V0FyQTZyOHNIRnRWTnBtX2ZhZy1VTDllakhlc21WaGpLMXp5V3N3elBn?oc=5</link>
+<guid isPermaLink="false">rss-4cae945baef4ea65</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 23:03:57 +0000</pubDate>
+</item>
+<item>
+<title>7,800 GitHub repos for GTA 6 PC ports vanish after largest Take-Two DMCA takedown yet</title>
+<link>https://news.google.com/rss/articles/CBMiygFBVV95cUxOdUNGTG5XeXN1aGRkRXBoa2QxT09RNU1rcWhlcEpmWjVQWjhLcVpiNENCU2RCaFZBcGxuQ09CLUlMaUZzZ0RrSXRRTVc5V2VSRXhJLVJ3NjZiQ0h0azBvSDVTSmRYWS1lV25mdjVwMXFqYmJHQXRMTklybnI0bk5KeE9HLTUxSXpDMHNTMHVzeWtTYS1XQlRhNElMaGgzdkJvMVZXM205cS1TU2FManVKUFF2UHJwMVFoSGFLRFVtZnJacEZyU2FDeV9n?oc=5</link>
+<guid isPermaLink="false">rss-a547a832f6928f1c</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 22:51:00 +0000</pubDate>
+</item>
+<item>
+<title>Naked man yelled about Grand Theft Auto VI after deadly shooting in North Carolina: report</title>
+<link>https://news.google.com/rss/articles/CBMi_gJBVV95cUxQT0NsVktPeGdrNDJsLTFPX3JRaEYwWmVOaEtOdU9BWFdjNzYzN2trUXk2N196YnI1dzMzT1Q2WjhZX0g5dE42djVndUdLNkIyU1QwVzIxaWJnM0xNN3N6VFBlZVlmVXo3RXJhYjdpV0hmbENBUUdNMWxOeDluYm15bnFSb0JfQmVkNFBuY1lxVWlNaFRmRWRTT0VVb2xjRmRQb05hWHNNcVJXSzNscHdSLVNhTmJfTWItTmxSd0lwc1FVWmtaNFI1ZmRtdmVLTkNfU1pjQ0tHaE9hWm1wUDRKell0czVRbnkyejRpVDhkUkZfemY1cHhMak5vb2ROUXJBc1BZWjMtQTZfenAydGF4cXRVeHdUNDNaLVVpbktQbEVZWjNKcnBCZ3NNa1FIdUpMSy05WEdiLUxMLVBLM3NlMnkyQXVmcmRmd3FTdk9FV0ItQTUxTkhmXzNKb0JqeEVlaXFMVTFJNERTbkFPelE4M095TlpiZ3RsVzNZZWF3?oc=5</link>
+<guid isPermaLink="false">rss-16985551b97d92da</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 22:46:35 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg</title>
+<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEctOGhZeTYyT3FfUXVDRWRUWHNVcTQtZlI2WlhpRktnNTZna2JVbFVSUVZ1djJnNlVDWVliZ2FNaEdZcnBvM3dtZzQ5VV9WenBfM3QxMUUxSkVlSVRZNFlYODVmdHV3WjNKM0Zsek1OdFJLTGlBak5STmNLWkVhVnp3dEZJTHk0NFpCLXZZZTlRbExSUWZUYllIV3paSEE?oc=5</link>
+<guid isPermaLink="false">rss-e5487480180b1700</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 22:41:01 +0000</pubDate>
+</item>
+<item>
+<title>‘Grand Theft Auto VI: The Album’ Becomes First-Ever Video Game Soundtrack to Hit No. 1 in Canada</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE53QzZvMWpBRzNRVFRSY1piNHNTanZlODZQcU4wdWJ6bWxCTFZEdkVRUEYxc2FJRzRNRjZiMWt3bUdQUEdXdGY4b3Z2WlJwRGZtU0NnRjZhMXVCamtGU1dNa0NPNm01OWtYdHdrd1Q0dFN1eEYxVnJLUmZ6VQ?oc=5</link>
+<guid isPermaLink="false">rss-69a6a8d6559e56b5</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 22:22:57 +0000</pubDate>
+</item>
+<item>
+<title>Take-Two Interactive Nukes Even More GTA 6 PC Ports on GitHub</title>
+<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzN2S1FabzM5cFg1dTJUb1YtQ0Qzak04Y0ZMRjYwT0todDJZdGlCQ1VlcThDU3VFZXVpcHJ0bm9zU09QdTR2bEs0Z3RUOEhVV1dWZDVkd19Jc0Z1M1U4Q3VRaEJyRFRvOEpjNjFIeXphcTFCS2tXbjFxZU41MUVnQldkdUFKQlhuRUsya3puTkVidw?oc=5</link>
+<guid isPermaLink="false">rss-13565f7ccfb76dc0</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 22:10:38 +0000</pubDate>
+</item>
+<item>
+<title>Grand Theft Auto VI’s Crypto Mission Leaves a Sour Taste</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenZ5UXhYcXpDQnFpRkFaZlFXZWlwbktlN29Xd2RGSllyM1JtMzc2aGlwOExuaVNpV21jbHZBODBCcjczemxXQ2lXcGdhaGYyRnV2eXNFaVpZQ3lsVk1Rd1UwODRwVzJPa29zQWtfQjJQNU1ibHhkU1liMUlxWkFnTWZhM1hNemoyR1B5bGxtUVR0by1WZUNRa2E5SUVON3hmS25yVTBVUmhkVlczNy00NG9rdXdHS2tPYndv?oc=5</link>
+<guid isPermaLink="false">rss-dafb53ebb40f91e6</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 22:02:30 +0000</pubDate>
+</item>
+<item>
+<title>Opinion: What Grand Theft Auto VI can teach us about virtual romance</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1JvaTFzeGc5c2xLVEMzZnZlT29McVRSNU1MUVVtYUMyRDE1TW1GRFBIQ1RUbTJNRVh0ZnkzRjJhYUlrVFVKOERpMDRKQ0ozd3FFYzFtX3VaZVRZeUFia2V5RDl3TDlxWTRlcHVaR0VISVFjTXluYm15dVozNWF0UGwyY0U2UlVyNXBEOE1HWG42TU1VZktHY3NpcVRseXQ5RnZoNVlzSDFxSzFOVmdacTlPY3c?oc=5</link>
+<guid isPermaLink="false">rss-6e684ee0cf5fda47</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 21:51:00 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations</title>
+<link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHpERHFtZzhjMXJjYzJxZXotWjFnTUdFVnE2R1VtRl9Wb055ZWkzeXVNQmc2WHVEUFU0eVB4TlBrSmI4MkNkRzVxRGozMlduNTVwaGVBTjFXLUpuRmVTV1BncHFqLVF3d215YUhaUzNVLXdDQUx4Tzhub2FJc1JTbXFWVTdQdEF4RUJYQkhmZEhBWlVCWFAtWmlwNEJ2Q2RxTWdBMjlzSkE4N1ZsMXphbElJZWFGTzF3YjU0SW9jOUJJbXF3SThaLTBNSlk5MnBxanozWDlMZVduZ0U?oc=5</link>
+<guid isPermaLink="false">rss-6a6a996cc5dca457</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 21:50:22 +0000</pubDate>
+</item>
+<item>
+<title>STOP Ruining your GTA 6 Romance! GTA VI tracks how you treat Jason &amp; Lucia. Driving off without your partner can cost hearts, and a quick check-in can help maintain the bond. Hold right on the D-pad to check your level. Hot Togeth</title>
+<link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jSzdyRXYyWDZDcnJLX0hSMmNpNXEwSnhaSzFTTG1ZQTh4dFNiRHVsWTllS0V5c0dkODlXTVJCazVyVHRoazM2ODd4anpKNU1PRFFoeWJaUU9XUjk0SzB5TmV3?oc=5</link>
+<guid isPermaLink="false">x-a1197b6468e9c93c</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Tue, 01 Dec 2026 21:42:16 +0000</pubDate>
+</item>
+<item>
+<title>What GTA VI Taught Me in My First Week of Marriage</title>
+<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGpfWmU3UTYwWjFHVDFVRFB6cVhkZmZqMXlHbmYtSncxTnc4RTdRbE12dm5KNzI2RndISnl6TTAtT3M3V013VjVMVkVRVGdIS0EyTnc1X3UwTnZyVE51SDlidDcwQXp0ZG9ScGhrejNfVzR3WXJBRGNYZEd0ZVFQdA?oc=5</link>
+<guid isPermaLink="false">rss-268793389a51367e</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 21:41:13 +0000</pubDate>
+</item>
+<item>
+<title>‼️ Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords Details: https://t.co/FvxqhJV7cH A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ </title>
+<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPTkFCSjRFVEJ4aDFWNmU4M0lfcDJ5V2xzb1NWOXlRVVdmQnM3djZnbndESXRWTTgxVGpMN0JUUld4aGd6bDU3UThLNnR6U0c0b3RsU0ZYbk1TSTY5UUhnVnNiU05GZw?oc=5</link>
+<guid isPermaLink="false">x-7ee68ed972aad7f7</guid>
+<description>Indexed social post about the future PC version of GTA VI; the original claim has not been verified. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 21:34:00 +0000</pubDate>
+</item>
+<item>
+<title>One GTA 6 player has already finished the world's first nonlethal run: ‘A fun challenge’</title>
+<link>https://news.google.com/rss/articles/CBMib0FVX3lxTFBtWE5MN2JuUFMyZ05ObUFzZERoTi12b2NPamJtSWYxVHpHWkczaW85UGdQZW11UjR0OVBRcUtJNURSYzVUWmNHLWtZbHpuLWVhLVk5cGQ0WXBnUUpTNlJ5RnZmNUxhOTFKNktRTFlVTQ?oc=5</link>
+<guid isPermaLink="false">rss-2c8eed8dc7bb6395</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 21:11:39 +0000</pubDate>
+</item>
+<item>
+<title>Sex Work Is No Longer on the Streets in 'GTA VI'. People in the Industry Have Mixed Feelings</title>
+<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0xfMnRvZ0FLOXRsZEVWUDNkTzZEa1pMRXJqQUd2dkl1cER0RDdPZjdVYV9GcWNoNzR2ejlIMXd2dkpHd3hsUXBUd05UUUtrMENLNEd0ZWRMVkFucWk5VENOMWYxZzhOQmMxRVVvbXViemlFSVFtbDVrRUJpcFhiVzdsRjRrZUpzSGdV?oc=5</link>
+<guid isPermaLink="false">rss-d2c46ba18ceb76d4</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 20:58:29 +0000</pubDate>
+</item>
+<item>
+<title>How Did the 'Grand Theft Auto VI' Soundtrack Top the Billboard 200?</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjB4MmowMHJXRG5veF9Fd1lpdmRBN3lEX05DSERDbDNNOEtQNHF1R1VMaUxucktFNDVWckNMX3RSaFJDNFNrc2pUbjU0Yk5scTlKMjNVTC1mQ0Jpa1lxcGFNNEFIWFoyQ2JBVnc3Y2pLRzYxT1JQY3VmYzl4SENZTm5rdjcyN0FrM2dTekkxSUl1N3FSSXlsWEk1OVZId1hWMzFUNjRsUHlpak9NTE1PMGpFRzU?oc=5</link>
+<guid isPermaLink="false">rss-03bc4bc3a202e3a4</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 20:53:55 +0000</pubDate>
+</item>
+<item>
+<title>GTA VI NEWS (@_GTAVI_)</title>
+<link>https://news.google.com/rss/articles/CBMiPkFVX3lxTE9GbHdiODZTUlVJMmZGanpNa2VlV09LOHRWQjBPNnhkXzJoZklmeDIwTmNWcUJidV9JdlcydW5R?oc=5</link>
+<guid isPermaLink="false">x-79017f3772974d67</guid>
+<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Tue, 01 Dec 2026 20:45:33 +0000</pubDate>
+</item>
+<item>
+<title>Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters</title>
+<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDNJZlcxR0k2dmdUYWJ3bm9rWEpELVBjb2twSEdxek8xdDBMQWxGVUgxQ2c5SExPdklmc3ZxNnN4eGhpM2d6S0Q4QmRwQnFWOGt4VDN0UzE0Q3NtcWxpTHlITEotcnU4d2pKejJFclJTbkw5THBHYTBDMUpGMDd3ajM3TmhzVWtyZ2RmUF9ldXZYaXpDa0RiSlJOSzdfN2gtRlM5TUhwc1c?oc=5</link>
+<guid isPermaLink="false">rss-556276267ad7f630</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 20:36:52 +0000</pubDate>
+</item>
+<item>
+<title>Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release</title>
+<link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2U2dHVQYXRNc3J0bzF2ZkxHNlJRY3R1bVF1N2xQMEhrMERMSEUyNzIxcVRIYjZFdlVIV3dfRG51bXZRT0J3Q2JoSWR5MGpyLVR1a3ZxYjF3THhGMXNaMmxlMzduVjdPbGU1VGRjMEg2NTNPYnl3UnRoWkV5bm5jSjUzUmwtZ3A0ZktGQVZ2dWdxaFJfZW01RDBoUjBtWGpfNk1DaDhTMVY2QQ?oc=5</link>
+<guid isPermaLink="false">rss-b1d9fdadb3886fb1</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 20:29:28 +0000</pubDate>
+</item>
+<item>
+<title>‘Grand Theft Auto VI,’ video game sensation, has lots of Alabama music in it</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3doOGh4ZGoxV1hJbXVjTGxweEdkanFUbVp6RE5sVkIwNlB3Zjl5NUVMWkhWNExick1fNC1PMV9ZM3phM0RxUDJWYTY0SUtDY0JiMlpZMjRPQjhrYWpvVXlydWYzcWlkcVlRaUtQRW93LWdOM0hhS2NicHlMQ243dHBOeTRfUnRieEdHOWtUM0IxeE1vZ1J1UlFhejdhNzZPbm9wcGxRcWFrLTVJRUHSAcIBQVVfeXFMUHA2ZnBWOHQ3WExmQlduY2tTU2R4bnlrZDFwZm5JeXJmOVBmRHZnVkx1NV80MXByYXpfUG5yWFpiczd6QVpzX09oUVdvRWtxYVVabTZMZ2FrblZfZ0k5TFdFRTlMQXhNU3JhTXV5cmhFLUVOWkRnUWF2VlpEemUyUTJQbllYcndkSVBFUDgyb3BGVmJjLTRIcW9xaTQxNkN5N0N6bVZ0NExaU3lDQThoWlR4S3FCRmV0bGNQbTlRVGhwZnc?oc=5</link>
+<guid isPermaLink="false">rss-c7c4db9adcc5bfb9</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 19:50:00 +0000</pubDate>
+</item>
+<item>
+<title>Lime offers e-bike rides to ‘Grand Theft Auto VI’ enthusiasts</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPaEk4UzlSa1lzWEluejNWRWZwSU1pSVlOY1pxMjEyYkVDd1lpaV9qVERfYVVsSVAzdXNIRnVDOFVmZHZyUDhrM3huWEg4aEZqVDV5NHoycTgzdzZ1bHp4bVh3T2JDb2NNRFNPS0JhZ3RXVEhXN0Y5MWxQZ0RIeVh4anNTT0d1T2hMbWpiUnhIYk9pV3MzV0ItOGIyRQ?oc=5</link>
+<guid isPermaLink="false">rss-c24bac9c06672879</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 19:32:50 +0000</pubDate>
+</item>
+<item>
 <title>Satirical Holiday Ads Suddenly Appearing in Grand Theft Auto VI</title>
 <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGk5STlaY2lwdXhFTEFDS2pwRTlINlJVREQ4WnoxMU15eEFNRGVPb2tibGxvelMtSkdlWU5IalM0a1phWXkwRGRvNG5GSUVoN0ctSDQ1SGtmcVhSNXowX0FYNE00NlN2NFdYWVZFQ2JZaV9aUzQyckZiWTRXREpHSUlwUVJEeGhVeGdqcEtGa3V6SFgxVzVkR0JidGZBUGNy?oc=5</link>
 <guid isPermaLink="false">rss-ecd2c31c30f5b4c4</guid>
@@ -12,11 +453,32 @@
 <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist</title>
+<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk9KbVd4YTNqZmdzQjlXT2R2OEx2SVNBcGZOUUFxekpxVWR2VGpLbWRkQTVUM05qamNWbDZTcHBNN1cxU1h0dTRpa1UtT2hPQmQ0LVp1aFd4NGRsQXAyLThLSjdjMnotbFVGZWtYbVNQcUpmejRiN0x6NjV5RzFfOEg0clZJTEE3c2NkMDJVX0ZYSlFVb1E?oc=5</link>
+<guid isPermaLink="false">rss-7ab374d772ec3245</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 18:41:00 +0000</pubDate>
+</item>
+<item>
+<title>New Xbox emulator for Windows uses native code to run GTA VI on PC New Xbox Series emulator takes an unusual approach to running games on PC https://t.co/x17MaXZ2bw</title>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yMkF6ZGlTQWZYQzh6blRwX1c5c0pxTTNfcVlGa1lOeXhxOGw4bEZXRThScFA1RXU3RlJvNWpMQVhIZjdFMVB3MVRRQXplYmZ3VUgyNkE3UG1YRTNhVHc?oc=5</link>
+<guid isPermaLink="false">x-f2a2e02e046b30c4</guid>
+<description>Indexed social post about emulator and console compatibility development; the original claim has not been verified. Why it matters: An emulator running homebrew or another game does not mean it can run GTA VI. Compatibility must be demonstrated for this exact title.</description>
+<pubDate>Tue, 01 Dec 2026 18:39:03 +0000</pubDate>
+</item>
+<item>
+<title>Best Banks To Rob For Money In GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE5ieDVhQW5Xb0E5UGdYSHJiWkRMVE9GVzZSZUZneVNTRjBMV2tNeDR0THBLWjVaanJ4ZzRBTW9jQzF5WFlSR2dNVU1jUE4weVowUUdZd1pLYWxTRjJNZmlWa3pCNEpKZmR3Y2htaFdfYktSUFk3ZHpHbWNfNA?oc=5</link>
+<guid isPermaLink="false">rss-660190265308b295</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 18:36:21 +0000</pubDate>
+</item>
+<item>
 <title>Grand Theft Auto VI: The Album debuts at number one on Billboard</title>
 <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWTBOX1FDUzNra2k5VFByam85d0dkM2FJVTlDVW0zRWI5RWRnS2c5UmF6V09ENklXeFJvWHpTTWV5X1phVkdEWTBYcXY1bTdGRl83TlJuWENuTnJEWVdDMW1US2E5anNsRGprR3pWaXJmSWRhbUxvcDI5NDRFTU9RRFVPV3BjM3ZtSnVqZmNFbC00MjM2VUd5dnAyTXp5Vk45ZmF1R00tMkJKV1NkbF9Lbzk5SE8xcHpKZzBRMDFqZjVlOE9xdktWbGI5czY2ZS1QYlZQV2VCWGZoNFl2U2gxcXFFZkRvQ2Y0VkVzMmtn?oc=5</link>
 <guid isPermaLink="false">rss-c248eaccbd24bbf3</guid>
 <description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 18:31:40 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 18:32:53 +0000</pubDate>
 </item>
 <item>
 <title>‘Grand Theft Auto VI,’ Ella Langley, Mariah Carey &amp; More: Highlights of This Week’s Billboard Charts</title>
@@ -26,6 +488,13 @@
 <pubDate>Tue, 01 Dec 2026 18:19:20 +0000</pubDate>
 </item>
 <item>
+<title>GTA 6 Could Get Bigger Much Faster Than You’d Expect</title>
+<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxOb2ZqQlhMVmg4UkpLSTROMmdYNW9xUWlESGRUWHRSY3FHQ1l3eVpfM2ZXbF9QRDBjMjV1UmdKcU9ENGcxekhxZ0lNMVJhWWZLNGkxS2NEbFRfR1VXUWtQTElPYm0wRnFOWEt2S0FEREVRUUJYS0lGX3RBSzJRZ3luY1UzbWVOaTJNdUR1Ym5uSQ?oc=5</link>
+<guid isPermaLink="false">rss-6e8ea6d424c2e9a6</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 18:03:37 +0000</pubDate>
+</item>
+<item>
 <title>Rockstar Games teases future GTA 6 map expansions after revealing how Leonida was built. https://t.co/LPlpOdNrmE</title>
 <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFBydDhtaXRhS25aaHVGaWpNOTFwQUU2VGFfQ0lfLUJZY3U3alFsa2N0R3IzNW9xb1l6Q2RzTlg5dmtZb2ExcnlNbGVjcE8zRTRwLVdqMF80UTJlNTMwSHc?oc=5</link>
 <guid isPermaLink="false">x-bf9aaf0e42badb10</guid>
@@ -33,18 +502,18 @@
 <pubDate>Tue, 01 Dec 2026 18:00:29 +0000</pubDate>
 </item>
 <item>
+<title>GTA 6 on Steam Deck? 13 Minutes of Chapter 2 Gameplay Streamed from Xbox</title>
+<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1l1OW82N1pxakhNTlI2LTk1b1IzdzRueVhua08xY2puZmktSUNOREkyUUZ3eEpBdnRTTU5sUEx6aHFpbVJRSWhNYU51TGFkX2stZExSRlJBbTFFUkNtSlh6eWF1XzVoOTNVaTE2ZlJZWHJST0lHTlBwdTR0NlFnYi0wTUozMzdkME03UzZXRDc5Z0xVVmNhVXYwVllEQnlzcTdVTlpJX0ZPTnU1OUhBY1VONWJQdWtqTm5QSDRR?oc=5</link>
+<guid isPermaLink="false">rss-b78e8ebd7ce6daf9</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Surrendering to Motherhood: Napa mom meets Jason and Lucia of Grand Theft Auto VI</title>
 <link>https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3A1bkdOeW1qZmgyNW5zTXdHcG5TUElsQV9Nb2lTMDNxZHBlRFlTVVJoSzFnajhHTjgtdmoxZmRCa0pXbWtpNjRiTmtqTTdpdFVBR3AzeUd3dlRkdUluT1hZdThWZ2MwSnA0a0NEZVg4UmV0SFJIc1BmX2c4Ni1ja1VpREgyUW5WX1JBaHB6Nk9ZdUs3OFZuQkl5b1FUemxHS0FDWk5ZZkNNRW5XVEZYWnNvWVRPY2pWRFk2OXVhU1Buc2xrNnJ5V1VTbGE1V3k0a253RUNZbHg3cXBnMzd0cHp0ZTd3Nlo3UDlSSQ?oc=5</link>
 <guid isPermaLink="false">rss-d97fc544c9cb7890</guid>
 <description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
 <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk9KbVd4YTNqZmdzQjlXT2R2OEx2SVNBcGZOUUFxekpxVWR2VGpLbWRkQTVUM05qamNWbDZTcHBNN1cxU1h0dTRpa1UtT2hPQmQ0LVp1aFd4NGRsQXAyLThLSjdjMnotbFVGZWtYbVNQcUpmejRiN0x6NjV5RzFfOEg0clZJTEE3c2NkMDJVX0ZYSlFVb1E?oc=5</link>
-<guid isPermaLink="false">rss-7ab374d772ec3245</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 17:59:00 +0000</pubDate>
 </item>
 <item>
 <title>There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy</title>
@@ -61,11 +530,32 @@
 <pubDate>Tue, 01 Dec 2026 17:36:31 +0000</pubDate>
 </item>
 <item>
+<title>GTA 6: Mill Station Radar Base | Illegal Operation Walkthrough &amp; All Key Valuables</title>
+<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNNTBLNVRBVXdHNV85c2RoNW9sQ2pEeFU3bGdIb0t6OGlKZlVrZ0E2SHRUV2NaTDNtMy1kdF9EdkFRcHczZGliT0s4TDM2bURpNG1ZbDZZWEJGWFg3bEg2cHNhRWltOGlwVDhOdTF2cG5WLWxHVjRqbkpJUThHMUtWTnlNMGVUb0RFQTUzRGw2SXYxc0lDMElNUjBpQ2E2cWQzbng1R3NVMA?oc=5</link>
+<guid isPermaLink="false">rss-7ff8baa06be16651</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 17:33:49 +0000</pubDate>
+</item>
+<item>
 <title>GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank</title>
 <link>https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/</link>
 <guid isPermaLink="false">crawl-864a65cc98cab5d1be</guid>
 <description>From the publisher (publisher article excerpt): Here’s how to unlock the Challenging Tank trophy in GTA 6? You’ll need to steal a Rhino tank from a military base in Leonida. Here’s where to find Mile Zero Air Station, how to get inside and how to… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
 <pubDate>Tue, 01 Dec 2026 17:21:12 +0000</pubDate>
+</item>
+<item>
+<title>An unofficial GTA VI port for PC delivers up to 21 FPS on an RTX 4060 Ti without DLSS. Frame Generation</title>
+<link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTcxQ1JyM2VDWW9jSmdkSG0yUGtFUnNLQWRNbnBOUHFYVEtuTl9oYmZObUl5TGd0bmlnUUtzYk5wLUR1ZHN0SlhDdzNJbjZDeXVldkp4ZDBMb1R3SUpxeDVwS1hSSkZaZXYtV0x5SDhNdGNXYXFndmNPYXJiVW00Z0I2bUZMUGFhR0JOQmVrdUFkMDNVWGtzaVRPMy1oak04Z0dLYTBOcEhudnJIcVVvX2tNRmR4LWN2WnN0UHJQQQ?oc=5</link>
+<guid isPermaLink="false">rss-53d2d35ab2b51885</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 17:20:44 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says</title>
+<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXU0aDVfbWhTQnVuZ05ySVp1aGc0aFotdW15TUZ4djhKeXdWZGVFUUtVb19VM1lBUVA4Qi02VEtJTE1PRE1LYldNSHFrWnBLbzg4aGNXeENYUkh6MmwxV0RfV2VHOVBjc3NVNFBUbWVlQXUxTy04X2ctQzRtazhZTTFnUXgwZFFOcmdWc0RzektZQlF6dUgxdUZpeTFsYU05aDh4SDliWEVhazhaS0R3dVBB?oc=5</link>
+<guid isPermaLink="false">rss-b33fcf5f88328aca</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 17:11:35 +0000</pubDate>
 </item>
 <item>
 <title>Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'</title>
@@ -75,11 +565,39 @@
 <pubDate>Tue, 01 Dec 2026 17:08:42 +0000</pubDate>
 </item>
 <item>
+<title>Grand Theft Auto VI’s lessened gratuitous debauchery is a breath of fresh air</title>
+<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVQ3NVZ5MVJyckc5RktjVFdNUWF3enN0STFxN1F4cGJwaDBCUmxTNDhhVkhldHp3cTB4RDYzRGxBU2VzWlJoMEZTNFd1c1VVcmN5SFpPTkkxX25MM21nc3ZZTFJWM1RxeW1adGgzMHdmeElGNk90WTQ2WVFKRHlPei11QnRBcHdNUjAxTVRvNTFadTFNMk5NRUwxZHc5QnJFb3dXVlNTazctcjlmcjQ0cVF3?oc=5</link>
+<guid isPermaLink="false">rss-0ed9911a887668ce</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 17:04:57 +0000</pubDate>
+</item>
+<item>
+<title>Man claiming to be ‘GTA VI’ character arrested following D.C. crime spree</title>
+<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOM2NBMGNzaFAyUEUtcXNjSWh4aXJMSVcyVHlkb2JTYTktSXdYMGszVFluazNka1dvZHozRG9oWDhCZGM5bV9GQlVrTVZSNVRCNHdvajZfbHF1eS1heXVBVUM0cnVEcDFlS3ltY2ZOdmFBSXJYU2l6aUZOYndVU2ttcnJ4Q0IyNHI4MmRQS3Q3RXBXdFJJRkVwUzJJMkc?oc=5</link>
+<guid isPermaLink="false">rss-869800ebc9228ada</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 16:55:37 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6 Leak: CYBERLEEK Threatens to Release the Full Build to ‘Millions of Gamers’</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlRHNEp0WXRoSmNfWHVxdjRpeTBzQmNsTUx1LW9vYjRGYjhrcXJHM1pFUU11YVJBM19zc1Z6bWFpeU9MaU0wZC00MmFLNjdCZkpYMnJuX0dEdHRZTGZ6bTY4WlJLUUoyU21TTGFiNzdDUnFVZmoxNlBRdnd5MDJQbGs0Yw?oc=5</link>
+<guid isPermaLink="false">rss-06cebc0adf200dab</guid>
+<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
+<pubDate>Tue, 01 Dec 2026 16:54:40 +0000</pubDate>
+</item>
+<item>
 <title>Is Grand Theft Auto VI making men better boyfriends?</title>
 <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmUwajEyTVRoR0NmaUlNb3lEVllqZE5vNFcxZTNNeVZqZkk4aU9iMEx4MHBNdE1jNFB6c0RUeTVqZk9tX2cwVG1KRk9QODZfN09JcmtGYVNIeHNwU1RxUHFJcmRBdm1YVVlOODRVdGVKUFFCMU13ZTdRSXZZNW9xOFBnbHFBcGptbldENGNtWHlrd1NVd3JkQ0NQcHA3U0FVVTdMbkJWX0JyazJvTmVMZW5LN0FQVHplcjBqR25LQ3JwcmJtckZuRWtiT3g4ZEU?oc=5</link>
 <guid isPermaLink="false">rss-9fd1e79fec0ca98a</guid>
 <description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
 <pubDate>Tue, 01 Dec 2026 16:39:00 +0000</pubDate>
+</item>
+<item>
+<title>All 7 Unique Choppers In GTA 6 And Exactly Where They're Hiding Across Leonida https://t.co/Y6boimvlFR</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xajRuZ0FTb2pzWkdyWlNqTllJbXVEWWktSEI1dmVpMmd4ODl0VlBIc3A0cDRadHNDSVAwOG1GN0thVFQ3bExpNUpyLVJOSURtN1hHNTZYZk80Z1VLbGEtaWNvbXFIS0U?oc=5</link>
+<guid isPermaLink="false">x-31250dd0ce624554</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Tue, 01 Dec 2026 16:28:07 +0000</pubDate>
 </item>
 <item>
 <title>Inside The Community Racing to Port GTA 6 to PC</title>
@@ -124,11 +642,46 @@
 <pubDate>Tue, 01 Dec 2026 16:12:43 +0000</pubDate>
 </item>
 <item>
+<title>GTA VI Players Discover a Hidden Mystery Across Leonida! Find Out More 👇 https://t.co/Axf9vZGPzU</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KSkpDWllZVDd0anNyNFlWMTZpZlpUY1lib0VGLUFBNnBsNnlmLUlFVmN4RUtHcVkzRkpMWG1Kb2Y4ZzhFem9IMmhjZGV3Z2w3d0dVMHI5eTY3YlhxSmxjdjA2ZUQ?oc=5</link>
+<guid isPermaLink="false">x-ea43e04bc2593bbd</guid>
+<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
+<pubDate>Tue, 01 Dec 2026 16:08:00 +0000</pubDate>
+</item>
+<item>
 <title>Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company</title>
 <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xzh4R3FJc1ZHc1V1STRLeDk1aEJfQ25TbTk1bTk5OVRpU21xSF9hNjNjQTdJNEd5d1pYXy1NU2s5TlhWLTEyOENSa0hPRHBMcVpZOWViY3dRejhjSQ?oc=5</link>
 <guid isPermaLink="false">rss-af396b9c6825d557</guid>
 <description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
 <pubDate>Tue, 01 Dec 2026 16:01:32 +0000</pubDate>
+</item>
+<item>
+<title>How to steal the Western Nightblade in GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE43UzRRc1BmMmFDZkxLN1VzQmh0RTJjZHZLOGgzY3VocTF2VGJBSGE1dnRfZWdPZ0ZhWmczSEZ0MnoyMHB6ZE44S0d4UkFlRTJKWHFLNWRvMGNPM3BPUmtodU1lU3ZTMWFiaXVXM1V1MUY?oc=5</link>
+<guid isPermaLink="false">rss-b4f4762d4adf246e</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 15:50:40 +0000</pubDate>
+</item>
+<item>
+<title>How to get a Truffade Thrax in GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE50U2Z0WFBiUzQ1UUhqYkYycE5GTG13N0RzdU9veHlRdm9xdk54VFFYY3NCRTJaR19obF9Fd2JaOGFLWWk5SGFvNHlIdTgwcF9wWWdDTHUycXNmeHRUUmtINlVkWXdyeThJbXExdWhuMlBYeV9ZNjhLaFhFX0JsYW8?oc=5</link>
+<guid isPermaLink="false">rss-f62faa6a9ccdf070</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 15:36:42 +0000</pubDate>
+</item>
+<item>
+<title>GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate</title>
+<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjZLT0N2MW5CT2NrQlljNE9OUTQzaWtHUndWallic3psWUxfOEJJbFY3aVJGYlNvWHVpaWlhSUJIRm16eER2N1NiMUp2bnUwd2RYdzlZWU1CeHYyTVI0VEtvbjRRcDUxbnBod29lYnBtd3VlUTBLVjhFMUNnaFV0QlI2Tnd6dXhiTVBTR3luTnRyZFktT2xKSEJ5cW51TkpVbExF?oc=5</link>
+<guid isPermaLink="false">rss-38795e44eceb836b</guid>
+<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
+<pubDate>Tue, 01 Dec 2026 15:30:27 +0000</pubDate>
+</item>
+<item>
+<title>How Close Are We to a GTA VI PC Port? This Site Is Keeping Track 👉 https://t.co/6CiTMsoE7z</title>
+<link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE90ZUh3Tjl3WU9JeTVYT2lMWGpKdFNqcnBtUFF2WEtmUV9xNUJFT0VvdWE1MTltbFRlSUZLdS1OYm0yQ01nTExHVjZwOTR5Xy0xTkhvNzMxZlVGaDlL?oc=5</link>
+<guid isPermaLink="false">x-f316935f04d146b7</guid>
+<description>Indexed social post about the future PC version of GTA VI; the original claim has not been verified. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 15:23:27 +0000</pubDate>
 </item>
 <item>
 <title>How Close Are We to a GTA VI PC Port? This Site Is Keeping Track</title>
@@ -138,570 +691,17 @@
 <pubDate>Tue, 01 Dec 2026 15:20:56 +0000</pubDate>
 </item>
 <item>
+<title>Here's where to steal the Grotti Itali RSX for Randy in GTA 6</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVg3bHZ5SlZGemUyZVVTNUx3Qm1rYUJvcmtGUHNPWk02azRHdW9aYXZQMDg2SlExUHR5VFpFaWdTcTZYc3VwTHRDTXpfSFNoRmM4bEstRHVwbDVlQlVWY3JaRThLNm1tM0dVQXBremlSTXp1OXk3V0F1NkRBVFRSTXdQaG1aQQ?oc=5</link>
+<guid isPermaLink="false">rss-3c9eb76c0e282011</guid>
+<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
+<pubDate>Tue, 01 Dec 2026 15:19:04 +0000</pubDate>
+</item>
+<item>
 <title>five-star-recomp: Merge lane-cforms-replay: shader replay runs the wave32 variant on 32-lane GPUs and reports a refused pipeline as an error instead of crashing</title>
 <link>https://github.com/ThatRecompDev/five-star-recomp/commit/dbc19bd31d3875fc878be05db07d9a1dbf6cdadb</link>
 <guid isPermaLink="false">git-thatrecompdev-five-star-recomp-dbc19bd31d38</guid>
 <description>The five-star-recomp developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run. Why it matters: Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.</description>
 <pubDate>Tue, 01 Dec 2026 15:18:59 +0000</pubDate>
-</item>
-<item>
-<title>Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTHJjSm9EMk8zQ3dtMnpVMVN1ZUZkUjFVVDBrT3luTVdEcU5NTzg5ZzVOdHNTYnBFSFFxNG5WWnI0czJZMUFFa2d2Vkl0bUl4RVNrcGRZZEY0S3dHM2RWMXFRejQza0FseDVyTw?oc=5</link>
-<guid isPermaLink="false">rss-59bfb887137966be</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Tue, 01 Dec 2026 15:18:20 +0000</pubDate>
-</item>
-<item>
-<title>Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test https://t.co/oRvm0iFPBF</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZNUlsVDdHdjBURVpQVl9PcGVqeGd4ZGwxTGNJb2taUFFSRzh0MEZfYTJfNFhTQnJEak9faG5aOGR1UldiQUlVNlJIN242VDgtSXVNMlVDSmw2ejZOQ2h3OHVDeDJuQQ?oc=5</link>
-<guid isPermaLink="false">x-6d78b6c3aed566cd</guid>
-<description>Indexed social post about Rockstar-related announcements or official game activity; the original claim has not been verified. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Tue, 01 Dec 2026 15:10:04 +0000</pubDate>
-</item>
-<item>
-<title>In today's DF Direct Q+A Show, we tackle the Grand Theft Auto 6 "downgrade" theory, plus a big bunch of Supporter questions: https://t.co/pOGYZ3VrYP</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qdy1HV0V0bWIwZzJVMUhDWGFRZVNOaEF0dS1ieGh3MEl0dUUyUTFqUlJVanRrM25ha01mQWdYRUZDRWMyQ3RRelhrdXB2LThOVkM4MmdLZ1BxTDJfU0lheUtSUVRTUQ?oc=5</link>
-<guid isPermaLink="false">x-e6ce954b6dbbd511</guid>
-<description>Indexed social post about the launched game, including updates, reviews and player experience; the original claim has not been verified. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 14:55:54 +0000</pubDate>
-</item>
-<item>
-<title>Turtle Beach Launches $25,000 Palm Hunt Contest Inspired by Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2lFMy1WeFlRREIwUTBqZ0x4NHBHVE1raXFuVU1uVks4Wm9EaGhJLTdNT2RqclVzY25obW1VWlZLZnp5VHdUZ0s3dnlucDdJdXpWeVpoUWtWNGJHWWVrLWlhdEl4TzF2UjFSTFU2and6ZVhORGE0ck9xUmxfaTNrTjluWDAwakxoMTR0U2dpZWZvYzJ1RHAwUzlpckgyS2Fic2xpdHNRekRXVy1HS3J6Rg?oc=5</link>
-<guid isPermaLink="false">rss-ffcf4176899a3cd4</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 14:27:59 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI is so big that I keep discovering new things even after beating it</title>
-<link>https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS1I1VUtoZE5veXViWjd2dFBvQllDQzJacmtTQ01HZ1N6NU9VbGlmZWJMaElxVlVydTYyM1dHS0l2WjNqQWtMcjhUaVZLV2ZwZVFjV1RtMTBQTVNycjV1QU44SGtLc2t3S0JsSUc4TGlWdUk?oc=5</link>
-<guid isPermaLink="false">rss-72901d4c0de52669</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 14:15:00 +0000</pubDate>
-</item>
-<item>
-<title>From Tow Trucks to Gang Wars, GTA 6 Players Are Pretty Creative When It Comes to Getaways</title>
-<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE5JYTRneDh2MGt3blFVNC1tYVhhd3FYdjlZUVFhUjJlVXlkbkJYRldmVm5heXVlcWdKaXNKb2xmY2h2NGF1N2ZadTFqUkxLc2ppZlZxQ2FlQUh5NEJFeWNNVUVzQ1o5NWMwQUh0NGtHYldnX1BrLTVyVw?oc=5</link>
-<guid isPermaLink="false">rss-52062a151dafec8a</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 14:01:51 +0000</pubDate>
-</item>
-<item>
-<title>I’ve Run Over 4,000 Pedestrians in 'Grand Theft Auto VI,' but I Draw the Line at My Girlfriend Being Nice to Me</title>
-<link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWtDX1lhQnc2RG5ud21XZzR1SVkzQk9lLW9QbmNlY0NKYVZYR1RmTmN5QW5LTjJ5bHVvSHdILTUtUlhJRFR6NEp3a2hXTDlONTBNS1ZVT2c3Nk1hM2xqVm5McFFzUUdoeUJIdlZWZlpIYi05Qzd5SUxLTzNTWENXbFRrV1lwNF91RDlpUmdYUkhFcUhFazJ5VjlLZGZyemJ1bVVCLXdWeDFNdFRYVGYwU19rcUpSTHJSUFQ5MGthaVRvUXliOERZZmE3aUg1M3Fs?oc=5</link>
-<guid isPermaLink="false">rss-2629959545b0d100</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 14:00:55 +0000</pubDate>
-</item>
-<item>
-<title>Well, congrats to everyone on surviving GTA 6 month and moving on to the Dunesday one. We successfully made it through the second half of November having a wild time in Leonida, and even though GTA 6 will be with us for years to c</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtV3F3ODRQWWhlMmliZGVodDdZTEZEZjJlamwyWGwwQmZEVnROTUJieXBqNFhydUw1NkhGNDNJMkhYUnE4enkzdDNXNlJaeGdCZmdYY05lYWM5T0E0LVA4?oc=5</link>
-<guid isPermaLink="false">x-8a724062cff9271a</guid>
-<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
-<pubDate>Tue, 01 Dec 2026 13:51:45 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI’s Latest Update Includes 2 Secret Gameplay Improvements</title>
-<link>https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/</link>
-<guid isPermaLink="false">crawl-5b4275f8d9a78f87a6</guid>
-<description>From the publisher (publisher article excerpt): A couple of undocumented changes have been made to GTA VI with the most recent update. We’ll be taking a look at these improvements. On Monday, Rockstar Games published their second post-launch… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
-<pubDate>Tue, 01 Dec 2026 13:49:19 +0000</pubDate>
-</item>
-<item>
-<title>ABS-CBN News. . The new game Grand Theft Auto VI is already influencing music streams and sparking discussions about its portrayal of American culture.</title>
-<link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWwxUU1ERlpkaHBiX0h5TTFONTN2dVdkaTZiZHFGT0JsV09TZFhjcFBXUzdjT0VFaWdKaktZaFl5V0lYcW0zZ2Fqc044SzVScnJGRDhtNHFqSDB2SjY3YXpCd3A0YmpzVDBqZmFsNGRZdkU0WEVLeUpfM3U1RjVsblMwLUNQN1oxX1JJOHhmRm1sUUY0X3RUQmNmb2pPdXVIaGRXX3hGZHpLXzlwN2RITmFuVnN6b3ZNRFZaUlJIeXoxeERIRHRUbU8yNVNWTTNPSXNUMWhCckU?oc=5</link>
-<guid isPermaLink="false">rss-73e34a39981d0ede</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 13:45:41 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week</title>
-<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHl6ZnVjRi1TVHV1NzhHWm9rbzl0eUl6V0lxT2RzdE9ibW1Ca0tGcEk2Q1g3aU1yOUVHTzlUbENad1BxeTdfMU13RWxjcG5JOW5BU05ZZ25SSTY0RDA0cFczRHFUX3dsak9JYk1YcDRYUlJPWHlxR3JCTUtJR2pMd2dxSmdsNGNFNk1KZg?oc=5</link>
-<guid isPermaLink="false">rss-7a551412ceafd849</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 13:37:20 +0000</pubDate>
-</item>
-<item>
-<title>First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach 🔗https://t.co/dKzQ0GuJwz</title>
-<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE5naWZYM1RpTWxFNm9hMTJTNTlvektKVWFVRk1hNF9yMVpTcU5DNk5ESDFRX0xiRmdZTWxOOXdza21FbXJfdzBIWXNHdWJpMHc0cVRwbEpKQWNWblYwdXAyMQ?oc=5</link>
-<guid isPermaLink="false">x-f5a30e06aa9d9878</guid>
-<description>Indexed social post about the future PC version of GTA VI; the original claim has not been verified. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 13:30:20 +0000</pubDate>
-</item>
-<item>
-<title>Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online</title>
-<link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPTktiMi1Sa0RpaVN0VzBzWlI2UjNQalgyWlpHMTZpdUFHRXdfRHh3R2VXNmtjeW5rVm5yN1hOYUlSTFlSSlA4Nk10bFExZU41MGd5QU1RQzJHZXI1VGlHck1DOXBuSDQzMkZaUFh2VjhuRTVORFRidjZ3VDVqYldYLTZ4b013ZENmeGN6cDhsb3BFWS1GVjVUQWxaN0R2Z25qRXdIUnlMUG1YZ2hKWUF6Nk1iRTFsN2c?oc=5</link>
-<guid isPermaLink="false">rss-3ccd32546229443e</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Tue, 01 Dec 2026 13:30:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 PS5 vs Xbox Series X: Performance at 30 FPS</title>
-<link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVN3Rk90VUFPQW9BNXFKeFg4RUREOVRpZDR2YXpiVmp2UGpFdTRob2dxMWxVWWl1RW9TQlZ2LTR2MnRHdk84MjFCazJKdEZYVFFuU3U5ZXJRSU1uclRXb2tYblFlYWVwaXc2c21zcS1JTndDS2xIbTF1YW5wVnF3d1dhN2V4RzREYkllWm1iczA3ajBSX0c4NWN2QnUwWEpYdGpfZmlSdmVVRDJRU1llNy1kNDF1NWZWS0c2RG9GdUNia1U5bUVHS29MQQ?oc=5</link>
-<guid isPermaLink="false">rss-77a0e78024e5ce73</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 13:26:35 +0000</pubDate>
-</item>
-<item>
-<title>Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE8wWUIwVzVQazA2ajQ1Z0hqWGN0ZnNzX1Y2dGFDODZmMzVDTVJZMHNLQnpyMWU5WWVqdU01c3ctaXV1OVpiNWpJUFktVmVUYVk0bEh1MlIwLVAwMmFIY1ZzWDJmd3d4LXdRLVZN0gFwQVVfeXFMUGlkZGpZOTRDX3M3X3dUSy1IVjB6Y0YwVnpBak0tN29wUmlJa1JEOHNMcHBqa2l6R1RNOVc0WkhBQ1dSR3Z0WnhsbjB3UU5tSDdGb1hRLW8zOUNkZjRyR0U1eWdSUDhURjhyYXYzaVJaYw?oc=5</link>
-<guid isPermaLink="false">rss-5756cb1818ffd516</guid>
-<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
-<pubDate>Tue, 01 Dec 2026 13:08:59 +0000</pubDate>
-</item>
-<item>
-<title>Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNbG1TdU5scjY2QUp5YjNsczR6SG85WVAta1FsLU1TbWFVYlBCOHUtYVRLUWNFLUdtZzhHT1JQWXZfdmxvb0xZUnlVYzBvWWtSRmpydVZEaW14Mi1QQXVnSlkzcExySm5IdTYwWWdVNjYzcHNadXA1dnUzYnhHeFhaY2wtQjRaYzVtbHpVWTNiZHprN0lk?oc=5</link>
-<guid isPermaLink="false">rss-277a38905b166273</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 13:01:55 +0000</pubDate>
-</item>
-<item>
-<title>Best Standout Vehicles To Find In GTA 6</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1seWhudk9GYkFmODJRSkhkY3JoOHdCeE9USjJ0RXRkcm5MYzFsbGxvSlFSUkNTcF9VTjBYV1J0Y2x3Yk5Dd0JWV29sQ0Frc0RNWTVpbF9pVEZBQ3lJejE5SmFWWm43SllFaGRHck9HRlJlenBrenM2Zl9RelgwLXc?oc=5</link>
-<guid isPermaLink="false">rss-802d6df914e96801</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 12:54:46 +0000</pubDate>
-</item>
-<item>
-<title>One Of GTA 6’s Coolest Motorcycles Is Free And Just Hanging Around</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOekpiZ19HT0xOd1hhZXY2TDAwcTVaVkFsamdRNUNXV0RyN2gzY3FYVWdXX0RpZ0gyWDBBT3I0UTFubnVPcXNkbW9NaTFfemFVSlVxR3RTSzlvSHFJbFhPVHBPMkt5MHFNYkprZzIzYVVzUUE5RnhDTHJLQjZ5UWtyc01MdDhSal9DYkIyQnBXdjBQT05fZUlxc2lYUzNRNkFr?oc=5</link>
-<guid isPermaLink="false">rss-918d21e49ece7ddd</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 12:53:01 +0000</pubDate>
-</item>
-<item>
-<title>Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage</title>
-<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTdGWlVQT2ZJVm5sNFhySG9vQWYzV0tZYW0zWGNtVi1WaUZRSGx5Ymo1bm5PYWpPUmEzaWp1WU1qYlB2RjQ5TXJYazBfWFRmbXpYX0ZIT1g3RUFpVFZlQ2FNaEg1YzBNMmwxYWsyT0RYVkxKQXVwcjhLRzFaRDlTdVQycHNCQjhYLXB4cU1qb19hbFdqMURPeEFFSXFOV0xvVGc?oc=5</link>
-<guid isPermaLink="false">rss-08fc86d76ef233ad</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 12:46:08 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 PC port 'Whiplash' releases with support for AMD and NVIDIA hardware</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFRmaDNaUnBDMWRqb0ZGYlBoUERpdkF1ZWFWd2d0akExNVlpbVV5aDZBNzNtUXY2eHgwMW1fVVBPWnBVTHpIVnFyMlJhMFJFMU5HV29aWUx0SDZmaF9rQzB4OUV3Y3ZxbWphWlRHemlROVBUQVdVTXE3dlhXa20xMHhyQmFFVVlwZ3NYcnZzaS1iWGZaZDFYMjVINnJsX1QtcFgzZTNHbjJBSHJ4MkFmcXl6dlJZVndIblNsdGxB?oc=5</link>
-<guid isPermaLink="false">rss-0628004c926e9f16</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 12:41:14 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 permanent stat boosts: All missions and activities to increase Health, Stamina and Focus</title>
-<link>https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/</link>
-<guid isPermaLink="false">crawl-24e0bc317e17602ebf</guid>
-<description>From the publisher (publisher article excerpt): Looking for all the permanent stat boosts in GTA 6? Looking to increase your maximum Health, Stamina and Focus in GTA 6? Here’s every mission and that rewards a permanent stat boost, including where… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
-<pubDate>Tue, 01 Dec 2026 12:35:32 +0000</pubDate>
-</item>
-<item>
-<title>Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One</title>
-<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE1tUlNrUU9sSjlQLXVERGxFR3lURjlGRFd6LWRPNkJWN2dia0tfOGNOZnB4dTF5QmJHQ3dXdUk4bWhZVzZ5NHRmUkpiZVBrV09mSnpLYTZjanVUWnlXUHJ5ZkdhUW9PQWVSYkFrV2FOY3pqWGhCMWh3MQ?oc=5</link>
-<guid isPermaLink="false">rss-e11b1ee53931273d</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Tue, 01 Dec 2026 12:22:03 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI Soundtrack Makes History With No. 1 Billboard Debut</title>
-<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTRlWlBPM0ZIaGVZMUNncHFEUFpITVFrZEdiaGlmVGFXaHpPT1ZraExoN0NhRU9XQmh3eWtsNzUyRkNLTmkxMVhES05NZGZ5eTJ2eXdqa1JxX1FNVG16b2h1dW1mdWdETWVyS1lzNms0Tzk4MUNHNnBiQ3psZEhiTWRWVmxwYXlXeU9ORVV6X3hJTjZMWUJtVzlaTmFQY1M0OS1vblFKZzgtOVBNRjF2X01FdDFtQQ?oc=5</link>
-<guid isPermaLink="false">rss-6e3717adeddc70a0</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 12:02:35 +0000</pubDate>
-</item>
-<item>
-<title>Cozy Delivery Sims Are the New Hot Genre After GTA 6</title>
-<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1tam1Bdi1XR2thS0xTQm1SRi1yRFhXaWdUX28zbXNrd1YxMWdPQzAzMF9iclBZbHFacXRQd1ZBSGRLUkJrRFhmaFBDd3dHc1cyaFNxWVdKUWRWN2tWaHNXakdtN1AwRFF0NjV5M0lzOEZiLWZqZzZka3ZhTUY?oc=5</link>
-<guid isPermaLink="false">rss-b3cfb9508c59598e</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 12:00:18 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTFBvdGtha2Q5WWtYaWdHa0FQOV9USTB2S0MycjFfVUlwam01V2tacmpRV05iRzFoUmFBaUdwSXFnZmpKNm1rSlBfb1VCZURWQ2Vkc0xRV1VaalJJYWRqYTh5aEg0dzFHX09mS2pPcDlqRHIydw?oc=5</link>
-<guid isPermaLink="false">rss-20a27c8c0fcc5269</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 11:51:36 +0000</pubDate>
-</item>
-<item>
-<title>Did Rockstar accidentally reveal the GTA VI PC release date? Players found a specific parameter</title>
-<link>https://news.google.com/rss/articles/CBMizwFBVV95cUxPOF9aWTlDRjBqQ2tDMmh0bE9QV3d6NG9tSFRpY0JpY05xMVJxRWZTcDkwbTVLRUJyZXk4NDRXN29fVXVWdTJoaGlEMUE2Z2RMRkp1WDVrQTNOYlROMjh1RWJOWmpxWDZYNlFxaGxRX1RsNGRQRXk5MWtaN3gxc0lKNmc4Wkt1UW1aOGs3RllpSTJjeDdrSXFzcUV0Y0NSQXAtX01vTkRDdFRJS2N1c0pBeGJtbzZtZk9qZjBIVzZ5Si0tWF9oOEdLYVk1djgxLVXSAc8BQVVfeXFMTzhfWlk5Q0YwakNrQzJodGxPUFd3ejRvbUhUaWNCaWNOcTFScUVmU3A5MG01S0VCcmV5ODQ0VzdvX1V1VnUyaGhpRDFBNmdkTEZKdVg1a0EzTmJUTjI4dUViTlpqcVg2WDZRcWhsUV9UbDRkUEV5OTFrWjd4MXNJSjZnOFpLdVFtWjhrN0ZZaUkyY3g3a0lxc3FFdGNDUkFwLV9Nb05EQ3RUSUtjdXNKQXhibW82bWZPamYwSFc2eUotLVhfaDhHS2FZNXY4MS1V?oc=5</link>
-<guid isPermaLink="false">rss-165884bb014be1df</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 11:13:00 +0000</pubDate>
-</item>
-<item>
-<title>Fort Lauderdale mayor criticizes Grand Theft Auto VI after deadly carjacking</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9FN04zc19YSDAyTGY2VWNKWldWR3pJUldhYUhzSnlPaUVXTGhKb001dFFBX1RvTkNKMGlGeXJpX1ktZDktOGJzTmh5OUpWYUlKUEpERnp5SElmNnZ5N3l6aklZa3dPNGllaTZUTkZUQmlnNHRv0gF0QVVfeXFMTTJMeFhyYjJGMUwwOGp1aHhkVjRLc2FXRUxJVE9CSENibGxjdEpZVnF6ckxXamowdHZCb1VxX1BocHVqaU95WFBQZzNfNVhNcUtfM3pkbXpEY0t6Mzh0a3p2bk1DcDNTd1ZoLUNzcGxhNlhkaHA?oc=5</link>
-<guid isPermaLink="false">rss-86d1ccace5583c99</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 11:01:27 +0000</pubDate>
-</item>
-<item>
-<title>Voice actor's mystery gig turned out to be Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0d2X1JhbzJXVno3WkFaejRXaElqcXFLakt5X1h6TkFXSnBYN29na3ZKc1J0cE80cURUTUVPcWROUEdtemJlcXlEU1VLRWlOYUcyNjBzdVhBdTFiU09FNUFVLUV0REEtNm9xX2FCWEw3akU4dmpZNVlrOHdybGJTZzB0M3VJRlJTakNOU0d0WTZOVDdtRjU5ZU1MdXV3Ri13SnRkSERXckNVemVDV1AzTm94Z24?oc=5</link>
-<guid isPermaLink="false">rss-1b95bceedee7fef1</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 10:45:00 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI Could Get Single Player Expansions, Hints Schreier: “I Wouldn’t Be Shocked If They Are Adding a Lot of Stuff to This”</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVS13czZQbV9TZ21KMEZSOVA2QUNCNGxiNzg3REx2bW52eHBJeUdaWEZPcTdLOUxCSHc2U2lqbGJEQ2RqYzVMSHZBRThpODRIYVFkOUlHVWs5N0R5cFBjTC04eWcwYUk2dzJ4MDdVaG5VNm5XaVBnUXN4eG1xQWpKajdvNHdoU2Rf0gGOAUFVX3lxTE9LY3dUSjhxLUJIS3JnUmJTMDVfclplTU1BR25QQnNobEVQMmNURlJVZmxtWGJuRkxHMEJ1RFFObnJCb2JpWmk1WGRhY0hxWndSellMemY1NXNGNDlnXzF0aUMzUXIxcnhGZEI3Y1NsR21WOE90S1hxN2dwNDBWVURhdUg5VkFFQ2JlZDZoQmc?oc=5</link>
-<guid isPermaLink="false">rss-8a0dcb7cf7ecc1f6</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 10:30:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI Just Helped Red Dead Redemption 2 Break An All-Time Steam Record</title>
-<link>https://rockstarintel.com/gta-vi-just-helped-red-dead-redemption-2-break-an-all-time-steam-record/</link>
-<guid isPermaLink="false">crawl-67a763bbc05410ce49</guid>
-<description>From the publisher (publisher article excerpt): Red Dead Redemption 2 just broke a record. Rockstar’s epic western has achieved a new peak concurrent player count on Steam despite releasing over 7 years ago and no new content. There’s a couple of… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
-<pubDate>Tue, 01 Dec 2026 10:05:06 +0000</pubDate>
-</item>
-<item>
-<title>New GTA VI PC rumours every day, but when is the official release finally happening? 🎮 Will it be December, January, February or March? Think it'll take longer? You can back that option too: After March 2027 – 1.62 odds. What's yo</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Qd1lMNUdzRDh4U1NZNnZRVWhKeVJvUmE0UmVmcE9uellBcmlWZVFNQmZpTE1HakJfekJjaEFZT2d3b3p5NHMwNG12WHpWblFGcjEzTFZZQnJCSEFCaVJn?oc=5</link>
-<guid isPermaLink="false">x-d88cd4c5cb9a72bd</guid>
-<description>Indexed social post about the future PC version of GTA VI; the original claim has not been verified. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 09:16:18 +0000</pubDate>
-</item>
-<item>
-<title>There is a 5% fomo user wallet bricking the other $CD this got to run Dude who created the CD passed away + This is a major lore after Cyberleek leaked GTA VI to protest against the removal of physical copies</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByckF4UlhMNV9mQWJyRUxfSXYzS3BnSDNuWWtWYU9YVlVfeFdLalBFc2JiTlFQNU45Sk9ETE9STURRMzBjVDN0LXppNDBHYU11THBZRkRXdVo3RE9rOVZUWUFDM3psQkk?oc=5</link>
-<guid isPermaLink="false">x-d9715d823d434008</guid>
-<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
-<pubDate>Tue, 01 Dec 2026 08:58:45 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0xNR0lHMWNrVFFsLW5kemdEYUNLNUd0UVlHWVA1NmJ0S09NM3NrU3MwckwweDdDVTg1ZDlmc3NuUzJ5N05CcnpQdE5JejdIQTc5UmFFT0hVczcwQUh4bHBwTGdlTldIc3R5UlJlaXZIUDZIR20wMGhEQXRKRWkwZlpMeE9YRXY4QS1CU1d1WXprUm82SW1fakpsalpmd2ky?oc=5</link>
-<guid isPermaLink="false">rss-1c5ac19940e76086</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 07:59:59 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Might Be The Best Bird-Watching Game Ever Made</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3c5Ung5R21JVF94SHJITGtNWDZkalZEVFBLUEJvTTJWVmNBdFhNYmJSbkdqSkxZNm56QnRPTUxMaW1nX2kwMVhaS2t1d2t0UGxiSUZMdi1ZbnM4Njd3dWxQQTJsVHUzQUYzak05dkNyQU1pN0xzSFZXSlRXZ2U1Q0R4T3NkSWRIZF82WmJsN0Y?oc=5</link>
-<guid isPermaLink="false">rss-581f1c4fd7aa7851</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 07:59:59 +0000</pubDate>
-</item>
-<item>
-<title>Welcome to Vice City—For Real: See Inside Grand Theft Auto VI's Jaw-Dropping Miami Takeover</title>
-<link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGFTVUFjZjZlbUZMZGpLbm1lcm1ZWUNDQnpXUnhVeG54XzVURkk5V0RuV1JFMjlLQjZpSTU4anYxazlKdjRvckRsd1VaQklRYlREdzM0OUdtd1V1UEpKM25iTWtJTDlySzV1YXFpQnZDbnZIM013RHk1a2xFa3JTMmo4bm40YzJNU2xkbTJLX0NITWwtMFNYWlpwUjVUNGU2aF9WMk4yV3JZUm94TlM0U21BcC1RY2g1RmdWUjlqMlVzS01OS1l6ckxfVGpRQlRj?oc=5</link>
-<guid isPermaLink="false">rss-1a1dec6e5c8566d4</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 07:50:35 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 PC port ScarlettPort says you can now import your PS5 save and keep playing on PC</title>
-<link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG1QRng2V281WmI4VXkxVENKZ0VfeGVPWHl5QmtXcVQ1SlJwRjlIbTV2SlRMNk1HVHpmT1lxWENrcVEzbUhxRnF5YXRxQUlxcEdBSUk0ejFncTA2dGhNVzVScll0WGxfeURFcThhYndiLUpWaktFSkh2YXVja2U0NmE0cXQ5dmVRN0dNZGZXdkVVS0JfWG13a2tKUXJKM3hpaldrd24tdUlZLS1kTUlqa0lqU2NyZkRQZXFOdE1ETUU3WHlzcXVtQzJPamhZZzlDSlE?oc=5</link>
-<guid isPermaLink="false">rss-eb2ade4be70a3c5d</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 06:53:12 +0000</pubDate>
-</item>
-<item>
-<title>Hackers Lure GTA VI Fans With Fake PC Streaming App, Then Install Password-Stealing Malware</title>
-<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFBrWkw1cWdHS0xHNlZZdEc0WHowSDBaVGhHM3FPd2Ewd3NQZk1nTFZ4OVB3TEttTGgwSUxGUG1YNnRpaDNFOVpUQkZ3bGgxZlhfOGxxZElzbmxGNTliakZGSTVJTVFUNk5kMGfSAWpBVV95cUxQa1pMNXFnR0tMRzZWWXRHNFh6MEgwWlRoRzNxT3dhMHdzUGZNZ0xWeDlQd0xLbUxoMElMRlBtWDZ0aWgzRTlaVEJGd2xoMWZYXzhscWRJc25sRjU5YmpGRkk1SU1RVDZOZDBn?oc=5</link>
-<guid isPermaLink="false">rss-ca2ecfbdfe40602b</guid>
-<description>Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
-<pubDate>Tue, 01 Dec 2026 06:13:34 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 on PC gets a one-click installer as RecompLauncher adds four playable builds</title>
-<link>https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk1URmRzcnd0cVJEbjgyV3QtbXBxMDZ3Y1JnQ3BLLWl6NmhPSFdJYUs3SlU2MzFZbWl3VWFhVFdUU2ZuTlBXeEVKeVpNUmNBWlpMYS1rUnVXRkw5TUpqcjRCRVg4ODljZHlOektBUFJwNEw3THFhYWhfd296Zlc2dUtMTVJGS0h4dGpXSjdxaWkydW00Qlh6TGducHlfY0pWcUNUWGRZYWFrOUVmVVRXdHpfWTdSTEl2M3lNUUN5bjg5VmZJNGswa0JCZw?oc=5</link>
-<guid isPermaLink="false">rss-a2beef639e512584</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 06:02:12 +0000</pubDate>
-</item>
-<item>
-<title>Group picture of the GTA 6 cast, and the characters they play.</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2NWNld2RPNmVjcVU0eHJuSHpObnpfRy14ZXg5RUVYTEwyRmFwdjA4OU9WZVRLME5IYzlDN05KLTduVF92VkJCRGF0SGQyYW52VURtZC16Ynl2dzQ2eEVHNlVoRUFEZ00?oc=5</link>
-<guid isPermaLink="false">x-929795bc01370640</guid>
-<description>Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified. Why it matters: A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.</description>
-<pubDate>Tue, 01 Dec 2026 05:53:51 +0000</pubDate>
-</item>
-<item>
-<title>Man calling himself GTA VI character 'Jason Duval' charged in DC carjacking, home break-ins</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjRDTEwzNC12dGI2d3pEU3g3TXlhZmFqNkRVemY3WWtMSlQ0aldyVXN4cDBOYTFabHBmdkNiNDVaX0Fob0dBRjZ6djJ4cXB5WThaVllZOHFjWk9qengxekR1SkZIZ0w5S3N0ekpORl9vdmlIdWNFWDFGZlVpODRsS0FvQUFsTTBWNVRxVVNpeXNaZDlMZnp2UVA5Mi00VlhOQVA0eDQ4Q0Jha1BFVFBZZ3JqVS1LeGZ0V2ZNTzRobmU1SmFQMHR2UzJIU2M?oc=5</link>
-<guid isPermaLink="false">rss-2e9bf966408728ef</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 05:31:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 'runs' on a decade-old GTX 1060 and looks like a PS2 game</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUE3UUN2WmxDWFlnaHhrVVdTbXA3ZmJXbXlkMU85RlFERGVWZUtERTV3aUtfV3Vqb2tfRVlnVUczUFRYQ0lRV0dRMjFfSlpPQWhoWkZnMTlnVW8xRzdCc1NUX0Rjb3BEcjNFcmtIOVRJY19IUVdZWnloSGhHeGI3VHRTY2Q0OVRNd1J3TGswTnZEcXYtQ0x4RXQ0TWVRQmxMMUd5UENlOFlLdFIzNVJF?oc=5</link>
-<guid isPermaLink="false">rss-b318cca6abb43bec</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 04:59:13 +0000</pubDate>
-</item>
-<item>
-<title>Sonic Racing: Crossworlds Game Parodies Grand Theft Auto VI Box Art</title>
-<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0ZzQTlKS3hicG5zR2tjMUt0NVBLRlowTElhb0xsbkpPc3dvdUJNcGt5eHVMUmFienhlYmZXU3JpVFM0UTR6ZUFOM2hDZTZQeE1wRVhOeWROZFhlcEdkcGZXSFRGemkzdW9LUFJ6OUpPYnpqMnZOQm5ZcXd1MG5oU3ZrZHlkVXl0NDNhdWFMQml2QzEzT1I4ZXU1a2VjVDVHSmZ6TGN6Q3hhaThNQUR2Y1FGbVAwb1dSSDlmNktyZF9xRzBpY0E?oc=5</link>
-<guid isPermaLink="false">rss-395b3d552f306e85</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 04:59:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Has Officially Ended Gaming Forever</title>
-<link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVDQzVDF2RW9yYzFxRXFQbmRmc2lSVlRSM1pMMk5fSF9yXzRTSDBRa3lPa29ubFVXbFFJZEk2c0xodUcwMDRuWktFVkJ3U3lmUHkyeC14ME9Tc1BJQlMwYjRyU0tqQl9FbTVPWHFjYw?oc=5</link>
-<guid isPermaLink="false">rss-0f7a0b02cf31a713</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 04:45:00 +0000</pubDate>
-</item>
-<item>
-<title>'Grand Theft Auto VI' lives up to every bit of hype</title>
-<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOVG5MRjRtYU1ybnB4M2R6ekNsU2FUOTlmYjgzaDBHLTFMc1FtQ25RbW9vTmU1bnlBTlNxbHlqcnJQU3ZkcjdjM2w0NXhqZUNLUGs0U0JUM0lyREY5VmJEWXRYSlU0SkJ3MXk3RGZpMHZ1VlZxeTlsLTZKWlNJYkJkbmdJa0ZRZ091enlGalVQbUtMYmRDb2FoYkd3?oc=5</link>
-<guid isPermaLink="false">rss-f934c38d25c5c1c6</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 04:21:38 +0000</pubDate>
-</item>
-<item>
-<title>'GTA 6' November 30 update patch notes: The biggest changes and fixes</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE4yR0hUQmdiRXE5Z1Z6cWw1SFFZTDFJX3JBdXlOTjI1ei1id1VJSzR2dDFDNVNrVlBZQ1Yzcmd3c3VacEpLUnhINXRJM2Vma0FWREtlLW85REJXMGNkRkcyejBORWVvVUVZSVJQTERhc3E3UExwd2ZDUTJnZw?oc=5</link>
-<guid isPermaLink="false">rss-c8294088e14e91f7</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 04:02:18 +0000</pubDate>
-</item>
-<item>
-<title>Dada 5000 Brings Miami Fighting Roots to Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxON29BTTFpT2RraWl1WVpvcmtDQ1ROUlo2aWdOaHhmTzlZZXJCUFIwRWtQeUwzNGZ2MFBrOUc0cmZHWjlpZnlOUFNKeEx1TjdIa1ROS0UwS084cXVqeHpIQTRqdmloQWdESmVycnVuc2I1TGh4ZG9QdmdwaUdGdzFvd3RyWFNrTzVubl9Cc3h6emllUy1nSG1oZw?oc=5</link>
-<guid isPermaLink="false">rss-83913a18e95637fb</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 03:52:00 +0000</pubDate>
-</item>
-<item>
-<title>After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original Performance in GTA Online's Casino</title>
-<link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzdJZEljNk5oazVoR1VJemkteUliN0FxZTFINGxmdzhIY2Q5ZkZ3WndsX01uY05fNHBFVlVES1BKVjFuRzJxWktEWkJuWktqNDNoZWhOYmdTSTQyaFNydVhiUGp2Z1Y0UDctWWFCTlBBY2phSzlEcjhGTlp0ZXRsUThlTlNIcllJc0xGdUtNRmE3VTRJUEdlOXFPRnhISEFmQXptTnVWeTA1TmFWN2E4ZEtXczNEN0xfVVgtLWVXUVpQV3JzX05LMXVHcWNfbHp1SEV3bmJEQktnWm55RlhTYThLM2M5QQ?oc=5</link>
-<guid isPermaLink="false">rss-44a706b831f73c5f</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:50:26 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Update Fixes 117 Issues in Major New Patch</title>
-<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVJqQk1kdm10ZEd6ZmZiRlhfSk1VX2ctenVkcnlmMjlTTTRScnk5NWw3emFDWG13aDdUWXFpaTB5Yl9FQWMtazJTTjBuMWwtOXZmOGU1Z1FqS0dvdS1wb2NLb1VVempQdEc2dS1EVHg5WVktMlJ5M3cwQlJIM2w3Vy1mSzNNQ0twM2JENVpkTEtwaWdtWjRTRG1ZWkU4dG5sR0lqbUpn?oc=5</link>
-<guid isPermaLink="false">rss-cefc639631850f5b</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:42:54 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI soundtrack debuts at #1</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwUFUyWDdxYklEVGJ1XzkwOEUza2dmV1Mwb1d0UGlSdUY2eExwNExOd3VINkxvbXR4TVA0WWR5WTZNeXNqdWFxR1BmT05DRW5TT1lCMWgzdko5ei1FTTJN0gFcQVVfeXFMTnFHNXdvUzI3RUhwNEZwU1lhQmo3dzdhbnM3bEI4MHRFRU05R090U0dwUEhmT2pjQ3JqNVg1T1ROVnZHUy1RNmlORnpDbWlGTkctbFUzdmhLaVgxU2g?oc=5</link>
-<guid isPermaLink="false">rss-4d257eef0883bf9a</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:40:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Guide</title>
-<link>https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzUzJWelNDSDI4X01CZzhPeEpRakMyZ2pEZnA0M1k4VURWbUY4Nk13RGRhQWpIbU9EZnZ6YnRHTV8za2ZqR3c?oc=5</link>
-<guid isPermaLink="false">rss-8af54f2c06dce746</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:31:00 +0000</pubDate>
-</item>
-<item>
-<title>five-star-recomp: Merge lane-crashes-pool: texture fills from game threads take any free upload slot from a pool with a byte cap instead of waiting for one slot's previ</title>
-<link>https://github.com/ThatRecompDev/five-star-recomp/commit/7e7f3c1baabb15c75bafa6f5d41cfed0256d35da</link>
-<guid isPermaLink="false">git-thatrecompdev-five-star-recomp-7e7f3c1baabb</guid>
-<description>The five-star-recomp developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run. Why it matters: Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.</description>
-<pubDate>Tue, 01 Dec 2026 01:24:13 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE13WGpoNy1LT1plYmpEdm81WHhJMHM2MkdoWHhCN2FVeHVvdHQ3Tml3SUU1cTFTdDA3bE1QU2FWMnpWRFNlVXdMZU1QNF9fcHVQamtOYkpLMTI?oc=5</link>
-<guid isPermaLink="false">rss-67a8698680247766</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:12:24 +0000</pubDate>
-</item>
-<item>
-<title>Fans spot western NC town in Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE13RkNHNmtpOFZCQXh6QkswWGpxWDRveDlTeHN0ODBNaFl1eUJxdC11XzBLQ0FQZXpkMGcxNFd3QzMxcU04MHVOaFl4eVJmR3c3V0NSckFHVVFTWHF1dWo1ai1hcTdScG91QmNKOE5uOHZCUXNjaTJFWHZuUQ?oc=5</link>
-<guid isPermaLink="false">rss-7c2582b5c9c4262b</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 01:12:00 +0000</pubDate>
-</item>
-<item>
-<title>Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree</title>
-<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFM4VlpFR3VDdTdJbEhWTTFTQ2RkSDVXNlRsU0V6SzNyei02YkJ1ZGs2aWdZRUFncl9JNDM0VW9oSDQxenBuZHMxVkRpUVlyLUdlMGh5bGtqWjBKak5BRG53OUVrTU51c2JCeExQUGZiSG9ZYzdMczJtYkxNZnVtNTF3?oc=5</link>
-<guid isPermaLink="false">rss-8d3368b6eca8e015</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:54:41 +0000</pubDate>
-</item>
-<item>
-<title>How to get the Buckingham Jubilee in GTA 6 (Randy's wishlist)</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0NGd1JOSXRDN2lUUWhTSC0yMktEVWxOTjB4YUhFb3NKRzlzTG05cExUOU1JYTE4YW9GeklEYzc1VkV1TzU2QUJ2SjRZRDYxVEF1NGx1QXNMX1FPVmx0cVlxZ1UwMmdZWm5NSjNsSHRpeHh0bDNoSkJiWVpoT2NhVTY2OU1VV0VV?oc=5</link>
-<guid isPermaLink="false">rss-4ce656e95ed421ca</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Tue, 01 Dec 2026 00:47:11 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6's Map Is Built for Future Updates, According to Rockstar Games</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQRC05LXRtUjIxU0sxeFJDLVBMM0F6N01NRnVSOFRrVE5ocWQ5eW11eWFSRExlYjdzTXhzYzdaOXJ3eFBNQXBUaUV6S3Z4RkZsekFMbjZmQ2tHeHdLdTZQSWoza3ZubWw1WEZPMGg1MEVCY2dIZW40NTlacXhmN2RDTUNRT3drYmxaQmJxc0I1RUEtZTE1bVpScXJQNEd6aDls?oc=5</link>
-<guid isPermaLink="false">rss-834a81a00120349b</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Tue, 01 Dec 2026 00:37:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Fans Made an Entire Website For Players to Show Off Their Outfits</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlZULV9XZXhDMmtPcWtYakRfdVFKM2YzU0dScmtVTzNMZlhDbkJTdEhfT0FIOUx5WW9ZZ21YUERUeksxTHV3YWlzb0NoSVVDU0tmY2drajA4akNxbTBXUGc2Q0N1YW9CVFgxcWk4UXplQVhILUo2MDdLa3BHM3hSSmoyZGkwVHA2YS1fd0dISVNyc1FWeHA0UkZEbE5jMGVOcVZSbDZsbndPSEs3Rllv?oc=5</link>
-<guid isPermaLink="false">rss-d437a7eeab8e973d</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:31:00 +0000</pubDate>
-</item>
-<item>
-<title>Naked man yelled about Grand Theft Auto VI after shooting that killed 2, affidavit says</title>
-<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSENxbG0wNk8ybHV6cDI1NkU5ZHNWajBvT0ZQVU9KYmdYeVFGbHBLZFdtQkdjN0ZhajJkRnRUbkd6TGlXTEdPNGludjBhdGZDOF9KU25uSGtJbXcybWdsNDlxZ3I0T2p0dnhnOWVFd01KVUZ0ckVXSC16b1VManlQazRSOExaQ0VRVVZXbG1PcGtPLVc5Q3hJNjZvcGltRmFYRlVxZ1B3bmZEM3Q1OGNXR0tQRGNuanpXbDFv0gHPAUFVX3lxTE92ZklGUmYzNU1rcVRmUktNWUNWbW1Pclh4N2RCVFRidlJoWmwza1dnZnI4TE5qREdpY1JlcHl0cExXUVFOcHZPOG1DdUQwdzcyekxIdnBGYlVoOUNNYTRTa29qYlNhb1JZZWpSOVJKY2szRVNqMXFSSkVPV2VQQlRwUWNMa0JkeDMwcUJxWU5JeEtKVUFlRkNzMmpHb2RqWjdncnJDQlAyVVhKNUV3MlBDdnI3Mi1kRE9pb21SUTJRazNlQVZOV3BEdFlwektLNA?oc=5</link>
-<guid isPermaLink="false">rss-8a7df4effd96324f</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:25:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Massive Update: Confirmed Patch Notes and Rumors</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNanc2UnVqUnBNc0V2UjNWWHBhMVFWLTNKd2E1b3phRzZNcjVseUtNQUJ5WEZaUnlySTNNdF8wN2hRcWFqSkR2M2E4d2xvZ3JTMWlqVzVXejRfbFJOOU1lMzY5QVk4UzJ3VnhCV0p4cnpYN3ZJdUN1YXVnRzl3R2xQR0VpcWVQT0tjVE8xekRfNHJhMklT?oc=5</link>
-<guid isPermaLink="false">rss-88ee3e430af9d844</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:21:45 +0000</pubDate>
-</item>
-<item>
-<title>El1xr: feat: launcher pre-start guard for a game left running and too little free memory (refs #463)</title>
-<link>https://github.com/kylepelham/El1xr/commit/3d2e53ad366398a6c1730bf6187edbf73470e522</link>
-<guid isPermaLink="false">git-kylepelham-el1xr-3d2e53ad3663</guid>
-<description>The El1xr developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run. Why it matters: Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.</description>
-<pubDate>Tue, 01 Dec 2026 00:17:54 +0000</pubDate>
-</item>
-<item>
-<title>Fort Lauderdale mayor criticizes "Grand Theft Auto VI" makers after deadly Las Olas carjacking</title>
-<link>https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1ZDbVdPTUYzU2tCb08wUjlwd3BGV28weGpmWDAtaHB6Rm9SUXZxUHliX0JHeDU4Vjl2a2RaVDdIWmZTZGxyRlFGc1EyXy1Mb0JfXzU0RnIxTURmd3hhcE5FQ0lFTkJzcEpqVElsenV2Rkp3Q3RiSVJPUEZvSWpCcjZqYnZPUld4MmF0eW5lVmY3LWFseTZ1VnNYN2dYeXkyVFNxZkQ5dVN5WHk5RzQ3X3NoT1RqOUhoTHRFNnN3RXllZWpvX0pR?oc=5</link>
-<guid isPermaLink="false">rss-641b1bd1acc9d29e</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:14:00 +0000</pubDate>
-</item>
-<item>
-<title>LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGt2SUh4akZiYi1GU1NuR3B5bkNzXzR3UDVXbmhYT2x3UjNmcER3TXozbGxHTG1lUnVJWkV5YjBSTzk1MEJZU1hpVUJVci1SYUp3QnlSWGdYN0w1djZiRWNITW5LZk9JeUFMSEdJS0N6bzhkMGdwWlFEUm5vLVRMcl9GOWstTUVTMjFQNTJNcHFMTkJY?oc=5</link>
-<guid isPermaLink="false">rss-2f56bcfc28776af4</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:14:00 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI Players Discover a Hidden Mystery Across Leonida! Find Out More 👇 https://t.co/Axf9vZGPzU</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KRkctTXVOakxtYmtYNGJIVDlKdFhxMHpIcDdOcjJSdG5QSHhocWhQckUxWWVnZVA5S3J6OGFiZXRqdVNUSkFublNhWE8ySVFpQ2FmQVduZzJXTGZmdmlsdHFUZE8?oc=5</link>
-<guid isPermaLink="false">x-ea43e04bc2593bbd</guid>
-<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
-<pubDate>Tue, 01 Dec 2026 00:08:00 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI’s First Nonbinary Character Can’t Be Killed</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTNtZ2pBSTV6amozdFpLMFFXV2hYY0xCQ1hldWFZVXlJNXU3NmhHdXhpSU1FM1pTeWdVTlRrOTBVbFFkcTBvbkNxTFNQWXFONzh6VUd3S0ZkS1VJeEU0c3o5Z3lsRWFKaDRROTFNdTA2cVl6SWNEOThTNGhuajBjRzBuQ1NYcG9tUjlB?oc=5</link>
-<guid isPermaLink="false">rss-60ff59f1188bd8cf</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:04:01 +0000</pubDate>
-</item>
-<item>
-<title>‘Grand Theft Auto VI’ soundtrack tops the Billboard album charts</title>
-<link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjdaTmJHc0NXTEpScExEa1R4anVMX3UzZjZObkpHTWNhS3NnUnFad2d0Uk4tX29PM3p5eGZSdUtEdW1pODlBR21UY3J5T2tMZW1wMVVNdndNVkZQLVhSM05ueVExajBrRW1laFYwQkEtSW9fVlNyREZhYUFycXh0UFAzQklQdkZIVWhxcFdrbXc4emt0TjUtUk9xLUY1NDFFWVA5bjhmWF9PN2VSNXJZSTNhbGFXMmRDeklINE84OExQUQ?oc=5</link>
-<guid isPermaLink="false">rss-a9d53ec9b7ffcbc1</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Tue, 01 Dec 2026 00:04:00 +0000</pubDate>
-</item>
-<item>
-<title>Fort Lauderdale mayor blames "Grand Theft Auto VI" for deadly Las Olas carjacking</title>
-<link>https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTd2Y0trbUdXOFZPM2FCVzhocHVBY3NsTlkxNGZveUtqMWVCdjQ4X2E3MDlGMkhIRzhuSHAzckZlR2ZFU0h1X2VWQTl3Tzl6bm1Hc2IzYkRicWMwamJmVkxaX05HRlh3VnVyWldxTllReWZmYlRtVzNRZmdGT3psV0pMbzdBWGVZb0xXcDIxcTU2UVlNeDVwX09LeV9oTUpuNWxpSXg2MUdYUnlObW1KQ0tvX0Q3Smc?oc=5</link>
-<guid isPermaLink="false">rss-bf42457369ea8e65</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 23:43:00 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart</title>
-<link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGNnUV9EZnpzZXJ5QUtjcDlEZzZHZ3gwTWdQQ2hzV193a2g4RVlQclotNU9Pa0lIMmdIQjlLV1JHdjV0NDlSRTFNbmJSM3kxMm16NnlZSVBaSWRQa3VlaWw5bXc2ZVpoQVdlQXB4ZTR1S21aZkloOFVfNHNIaFRpNUN1aWhEU0poY0tzOThOc0pvTmpRVVA2ZUJHZkNndWRneUV3dzZFTlFWODNoZEJsQ3lrbUhDNTlJbXBpQnZzN0ZNdDVhZW9uQlhFSkNhRHlCS24tS0RNUW5POGhN?oc=5</link>
-<guid isPermaLink="false">rss-b7074d3200427124</guid>
-<description>Publisher headline about the future PC version of GTA VI. Open the source for the details. Why it matters: For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.</description>
-<pubDate>Mon, 30 Nov 2026 23:10:15 +0000</pubDate>
-</item>
-<item>
-<title>Media Minute: Is Grand Theft Auto VI worth it?</title>
-<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxNSnBCb2FsbkQ2cDFUdkg2LV9aZG50ZDQyNkJfbjBQLXVnSUxmZ2NrTXlqUmZwYURvV1VMWGptbzQycmVDQW9IeFhaX0dOWm1FbEFYR1YwRjhja29NOGNXQkFUcjRlb3BsQVhMTWNvN2h4TVpEaHhWREdMTnJMaFRmTElR?oc=5</link>
-<guid isPermaLink="false">rss-9586c31b48954448</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 23:03:45 +0000</pubDate>
-</item>
-<item>
-<title>How to find and escape the Saw trap Easter egg in GTA 6</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTE9FWGVVSFk5dW5OWlhCZmJnNDREcmxJb3FkMkpGdGFSamxWb3JvTWlnSWc3S1BaRlo4TkMyaTlKOXhibFFmWmZmUU54RzFhZVI0OEEzZ2FFcXJYeFV5ZDY0N2JVOVVic3lmVExXbFRwTWU2UQ?oc=5</link>
-<guid isPermaLink="false">rss-186e823da950be32</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 22:52:53 +0000</pubDate>
-</item>
-<item>
-<title>Rockstar Games Is Aiming to Use GTA 6's Foundation to Build New Projects Faster</title>
-<link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmJTRF9KRVdubm9YVnhPUFpwa24wNXBvc1FkUXVlNTNlZXhZZzJnT1FDdVZYVlpIUG5VQlJfbEJST2FfdG1lZ3MzWWVadnk3WEFfSURhMGIwRVhDTW5QNnE3akE1eFhFNHBTNFh5WTB3dDJxb2FPbWdDY29tV3F2ZnpaaFducGhjaU9keXh0M2dBR1h3cXIwcnppbUhrV0FsZWRLMVN3UHYxTFNqNlY3RUtGanN5UTdIdzZONkhKa1FqZ3VpRlhvQ1UwNzBrNHUxd3gw?oc=5</link>
-<guid isPermaLink="false">rss-5f717c1e58f68271</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Mon, 30 Nov 2026 22:50:24 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI Players Discover a Hidden Mystery Across Leonida! Find Out More 👇 https://t.co/cIw6Kgj30U</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIazdXdF9FSE00Tm12Q29VMExEeG9oU1A4eG1IeTdabmp3QnlWRTVnb1lvdklTZkFfMTNkeUdhWlJHc3V3V09ERE5sN05rdWhvVFd5c0Rrc0ExdmJhdVBjaThZMko?oc=5</link>
-<guid isPermaLink="false">x-c04a62461a9093f2</guid>
-<description>Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified. Why it matters: Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.</description>
-<pubDate>Mon, 30 Nov 2026 22:44:42 +0000</pubDate>
-</item>
-<item>
-<title>GTA VI Players Discover a Hidden Mystery Across Leonida, How To Access New Locations</title>
-<link>https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/</link>
-<guid isPermaLink="false">crawl-eb086bcc6c344775cf</guid>
-<description>From the publisher (publisher article excerpt): GTA VI players have discovered a strange monument in Manifest Canyon, and what first looked like a simple Easter egg has turned into a much bigger investigation. Four horse statues, unusual symbols… Why it matters: This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.</description>
-<pubDate>Mon, 30 Nov 2026 22:43:10 +0000</pubDate>
-</item>
-<item>
-<title>Thank you to the community for all the tremendous support for Grand Theft Auto VI. We're honored to be up for the Players' Voice award at @thegameawards. You can vote for GTAVI in Round 1, up until 9 p.m. ET tomorrow at https://t.</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQU5SSFFrdm5tc0pTTTNidENtR1ljX3FCb3g1MFdVaHo1TFpBei1ibmVUUkdkQTk2bkw1Z3JXYTYwZjRwc3NFc29rckpfTjZwNUdUc0tFN1d1VWtRX19zNW1kMXc?oc=5</link>
-<guid isPermaLink="false">x-f57e748055bf82db</guid>
-<description>Indexed social post about Rockstar-related announcements or official game activity; the original claim has not been verified. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Mon, 30 Nov 2026 22:40:12 +0000</pubDate>
-</item>
-<item>
-<title>Case of man accused of using GTA 6 character name for DC crime spree heads to grand jury</title>
-<link>https://news.google.com/rss/articles/CBMihwNBVV95cUxNdnlpWklQcGprb3lCeVhlQ1JEX2xGZk0xYTFzMTVENXI2WldtQkdXTHBpRTBMemZaLU9LMXdmYklpTDdxSzhmQ21pTXVTZkxnOEdiWENhYURXSHpPMGVMMlFsbWZzMjJEQjZUdk1qTEN5dWplcUhJQlBsdkRXY0IxNXJ4dnJYMnFDYlBYQ1hIb3hWRHVyR1NBNkxORFFBRmdFZXlUdU5vaHJHNEtMRnVnWC1zcGJhQm0xRFMybU1ha2ZfaFVRNUlTdmlDY09sMUNYS3EzUlB4Yk11OUNEUkQzYkx0NXUwcW43Mm5wcHlrLWRoU1VFTjFWS3h4d2N3Q1pnc3E3NUs5V2ZMUk04WFdoRTRfMS05cldyN3F1dW9VWlp1d3Zwbmk2YXExRzBDZzBnOF9naXJzNjk2cG1wNUd6S3NlZloxV2t5Z3ROZHlseDNoSTRIQlg5enVnUDN1eUxvNGtnOGRRczRLczg5b0liR0VmUFN5ZVdCYTRaVTg3dF90YnhUandv?oc=5</link>
-<guid isPermaLink="false">rss-b98d3cf80f75ca71</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 22:33:09 +0000</pubDate>
-</item>
-<item>
-<title>Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree</title>
-<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEVzVTBLQV91TWg0Ul9tZjdfaGc5N3FXeG9xeGR3VEF5NmR0cVBvRE9yLXVpWllBNkdfV2JMTFphaW91S25FZWdJbTRTdEt6SWVsd2sxMEtSSUFrb0pEdHJ5Q3UwMDJNZEhZeFpyaWpXNUdOX2lRRlVZU1RfWERqNGxFd1VwOVJNeE45OW1wSE8weEpUZjBhUlFxMA?oc=5</link>
-<guid isPermaLink="false">rss-c625fa27554314a7</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 22:18:08 +0000</pubDate>
-</item>
-<item>
-<title>GTA 6 Players Discover Heartbreaking Detail That Happens if Dog Owners Are Killed in the Game</title>
-<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnk2YXJJVFpwamRMYnBHcTB2cE1vcHVfckZtTURLR0lXOTNDckYtNmV3ZjY3UjE1Xy0xdkxiQ0ZvT2o0TkowM01pbm5jcnk0dnRtV2FybTdWUWNsRkVxSGE0SENnSktBTzM1cFYzRFVGTXFSUGtkZk1VZ2o1aVlQY0JCNWJZV2h4TFdJX0RsRGMzN05qdlhvQzBpQllab1E4VHVGZXByeHYwOFUx?oc=5</link>
-<guid isPermaLink="false">rss-fd0b001f1ffa217e</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 22:04:16 +0000</pubDate>
-</item>
-<item>
-<title>Rockstar Releases Second GTA 6 Patch With Major Bug Fixes</title>
-<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSVdjc1lJWEdxOUUtaUlTTzJqTVBrNFlvNFl6dldOSFdPaTVNdU8xTXY2VEJwS1luWWstbnY2RzlaZFhnTENoOF9OdzlkOUpiUDNOXzA3OFd0bGRuSkNHaF9jOTUtbjNS?oc=5</link>
-<guid isPermaLink="false">rss-818f7c2c651afb7d</guid>
-<description>Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details. Why it matters: This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.</description>
-<pubDate>Mon, 30 Nov 2026 21:53:00 +0000</pubDate>
-</item>
-<item>
-<title>Grand Theft Auto VI review: I spent over 100 hours in GTA 6, and I still don't want to leave Vice City</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1RTltZ216Wl9mNnZocjEtVm9HZ1NJWnZQRFF4WnhJbUF1YkxaWE5PQ0NHVkNhOF9mRUFCdHhtaXdwYTJFYU1rSFZqX1d6LVBBaTFjb1NDbFA0ZktQZkFZ?oc=5</link>
-<guid isPermaLink="false">rss-6e6ac8637a859c1e</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 21:51:42 +0000</pubDate>
-</item>
-<item>
-<title>Carjacking and home break-in suspect cited Grand Theft Auto VI</title>
-<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1JKWDBBSF9TamNrakdLTXE5RXBGT0dLOC1xMl9YMmN6OUlmam1rNWt5NVpXck1ZZ1VQZGtGcjljYS1vM09va185MGxxcXNKUUFMZTVmNXk2aFlSdzQyZTYzVU5rdXFacXJpRC1TeWhUU2FaSUZzYzFfR0dVbkVNQThsQ1QzWHNHaHlGRlBvOVFMeGdvaVhVWk9XZ0FsVDZBX2IyQmtaX0ttOWVsNzNaVnF30gG6AUFVX3lxTFBJYUNLMUNlcDlHQ2lxNDlyczJCUGd3ZF9wTUR0cjJNSkxzTllIaUVpdTdweUF2Z0h6ZW5GZXN5RXFWT1pzN3hHWXA1Q212cDdmM2lzVXhBU3ZNLTBBdjNLS2tPck13NFdlX3I2WUxfbXMyZG9oVEV5dkJ6Ul9YZjQ3TkdJOVdUM0R0NTd4UkliSV9MQmdBNEhRUUNsdEYzUklHMmgtRHVJLWxhREluLUI1TnItRm95ZW5FZw?oc=5</link>
-<guid isPermaLink="false">rss-34244553f5c47536</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 21:08:50 +0000</pubDate>
-</item>
-<item>
-<title>Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts</title>
-<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE9WNFJDTXgyRVRSajBqMkJ6a0lRZGd4RWxKMllPaDlLLU1KMzVmcFNnTU96TFRQVEtyLU5pQ2JPa3VBQ1hockpSNkJOalh1ZFBERzZrdU5OUjJkc1U2LUJ0VENVMTJxa0VyZXBxX3pmYkk?oc=5</link>
-<guid isPermaLink="false">rss-df23596155b18448</guid>
-<description>Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details. Why it matters: Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.</description>
-<pubDate>Mon, 30 Nov 2026 21:02:40 +0000</pubDate>
 </item>
 </channel></rss>
