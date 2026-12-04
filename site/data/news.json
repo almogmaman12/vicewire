@@ -1,7 +1,7 @@
 {
   "metadata": {
     "site": "VICEWIRE",
-    "checked_at": "2026-12-04T09:42:20.031155Z",
+    "checked_at": "2026-12-04T19:05:13.006878Z",
     "fetches_ok": 69,
     "note": "Verified baseline with Cyberleek claim attributed to VGC and PC Gamer. Automated updates mark indexed coverage and social posts as unverified until manually checked.",
     "last_manually_reviewed_at": "2026-11-22T12:46:00Z",
@@ -17,16 +17,16 @@
       "GitHub fetch failed: ProjectLeonida/mandy"
     ],
     "x_method": "Google News indexed public X posts; incomplete by nature",
-    "new_items_seen": 1108,
-    "publishers_seen": 93,
+    "new_items_seen": 1151,
+    "publishers_seen": 95,
     "crawler": {
       "feeds_attempted": 6,
       "feeds_ok": 5,
-      "articles_crawled": 4,
+      "articles_crawled": 6,
       "blocked_robots": 1,
       "fetch_failures": 4,
       "blocked_publishers": 1,
-      "checked_at": "2026-12-04T09:42:20.031155Z",
+      "checked_at": "2026-12-04T19:05:13.006878Z",
       "method": "Allowlisted publisher RSS, robots.txt and brief page excerpts (not fact-checking)"
     },
     "crawler_coverage": "Short publisher excerpts only; no automatic verification",
@@ -53,12 +53,818 @@
   },
   "articles": [
     {
+      "id": "rss-c7ec2fe3385a0c5c",
+      "title": "GTA 6 PC Release Date: Everything We Know So Far",
+      "published": "2026-12-04T18:02:52Z",
+      "source": "IGN Southeast Asia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFN0cEpVdHNkOGx4eWtvY3ZtY05za2YxS3M5MnczczMxZDRXWVFYRXdmNUFDUzYtdUxZNndkSEZDMVhaa3MxdEhFRXFfbkZhQkI3YU5tUlFsZy1rZXVGY0lFbHYtakYzOV9PSm52cElySG80c2Z2bTJBUk13NVc2eG5JWGNWcmRRby1xX2VSSjdYRVA0MDRqcmJlSm1OX0h4bDEyajRjRzNxc3p5?oc=5",
+      "publisher_url": "https://sea.ign.com",
+      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "pc"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-670e4819c8708dfe",
+      "title": "What do you want first GTA 6 Online or GTA 6 PC version?",
+      "published": "2026-12-04T18:01:16Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tWU14RlgzNHhzT0pQSVI0eHdrbXFYZDA2aTRBNnVxNy00bVd5aDMtRzlZdXFnT29YcG5FcnFVQ2pkdlB6bjg2d2oxTms2Ym1MZVplb0dxUDRxanp3?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-bab1934d84b5b16b",
+      "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+      "published": "2026-12-04T17:13:24Z",
+      "source": "Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtbVhaYVNfcWlweUZ5WjYyV2ZKcUVKc0tqYjBodnlDVmtyTW9nVjRLVWZPblF0SU5iQmhzd2RZMWNNOEhDZ0RJb3lPLTZMalBKcFQ1b3JwX1lFQlhvX1hCS1hUdWRqU2U1NkFv?oc=5",
+      "publisher_url": "https://www.polygon.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-ac09cd4325962156",
+      "title": "GTA VI PC release soon and i wasted all of my savings already LMAO",
+      "published": "2026-12-04T16:38:40Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1OXFKMUJoTHQzNUV5R0ZMeXMzcDRhcENINFRhRW9ZaUFBRnlkZ2JJUGxQOTNNZ0RaSDgtZnNPRGxUQ3laZ0R2WGN1eUQ0WG1KbktuOXh6NkpzbVg2b2c?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-ef4f30f342d0a95a",
+      "title": "Unofficial GTA VI PC Build Hits 40 FPS on RTX 5080 as Community Progress Score Falls to 77.7%",
+      "published": "2026-12-04T16:35:00Z",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRHE0QTQ0anYzeDVFd1FEU1hkZzc2aHYwc01Lb2FacmVNZnVhbzJ3SDZsRmVCaTYyalIyZDNWZDdCWjEyT3hMeXoyb2RpSHFfbkhYTHpPMTcyN252OGR1M3Btcjhid2hnSmhhanNpV01tMEt0MWc?oc=5",
+      "publisher_url": "https://finance.biggo.com",
+      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "pc"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-886298d0fc8d7cef",
+      "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
+      "published": "2026-12-04T16:23:06Z",
+      "source": "IGN Nordic",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHU5TjlhTEJDcDRTMVd5Y2hDTC1fZThyN0FXNnZUMS1NZFlNUzZuRjZ0cW9Rc1M3QklONFZnc3VaaXBmTGVudHFuYjVYaGhtWHV2SGhRbUxEWGtpb0VJRFE3ZmotcG9tdzNlMjRhQWxYZzA5ODN5aEM5aFpYbTdydHVPS2s1anBGQ1pzUFBOUE5FSUtmdUZiNi0zUjYwRkptNlhwOEtybXFzS0ZFbVE?oc=5",
+      "publisher_url": "https://nordic.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-49a81ebdde6562f4",
+      "title": "@GHBSmith I'm actually shocked that Cyberleek never showed Tomas. It almost makes me kinda buy the fake marketing thing some people were doing theories about, since that woulda been one of the first things a hacker shoulda showed.",
+      "published": "2026-12-04T16:14:07Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FNVo4bTJNTWVGa1J4NnRuNld6X3NhSHBaLWFmTkk4cHVzajBBRG1WUmpLQzU3NURCT2o4Ti00dUl2YTI4Wk1tbnVqOU9td2ttZFpFT09UbWVKNUZBR2U1RA?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "piracy",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "crawl-061d8881681d9621e2",
+      "title": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "published": "2026-12-04T16:08:57Z",
+      "source": "VGC",
+      "summary": "From the publisher (publisher article excerpt): The Frampton Islands bunker is one of the stranger secrets players have discovered in GTA 6. Hidden away on an island off the north-east coast of Leonida, the underground facility is locked behind a…",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "rss-fd1458c8faacdced",
+      "title": "Returning to the streets of Vice City in ‘GTA VI’",
+      "published": "2026-12-04T16:07:26Z",
+      "source": "lmcexperience.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVpUUHMxZXVuRk8tQjBvVWY0RDBaRjgyZ01ZMzRiMEg1S0xfTU5Tdm1DRGl6MW5mUU5SanNRdzUwWVdEak1RU0w4VnZ0SG5Zc1A1QkdEWjhkTEI3S1pjSE9qVVZYamgxZEpBZ1VVNzVRckNtTWlud2poNzNmVkRJV3RKdnRyU0FXVnJJZk5mNm91NUJMM3NLUDJUOXBHWTg?oc=5",
+      "publisher_url": "https://lmcexperience.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-a5958f05f7295442",
+      "title": "Live Musical Performance From GTA 6 To Be Featured At The Game Awards 2026",
+      "published": "2026-12-04T16:06:53Z",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqNkNjcjJ0dWMydnotMVlmbm1rUnB6cXNkZlNQRTZsdHNJbkR0Rzg2VzVNX1FMNHdzTEh3YlJEY0NPbzdWczV2MExZdmVPT3dudnBhVlp2bUNYaXIyd3lTZm9rRURmWEc4bC13ZUJn?oc=5",
+      "publisher_url": "https://www.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-0a8948028b00d969",
+      "title": "GTA VI sparks China backlash over Taiwanese flag",
+      "published": "2026-12-04T16:00:00Z",
+      "source": "Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iVHJWRGxmNGF3cnNPbGRiUXltcFRvbS1pUTdDdTBKNGJ0S3hHUV9EeUQyaFJWTlIxZENrN3I2djA4dGZ1OWhIUkRaeFVYaFlTZWEyWFc0X0RUODhiSDlmek1CbUtYWW51SFNCVEtzSnowN2VNUENxbFln?oc=5",
+      "publisher_url": "https://www.taipeitimes.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-ad0c819c0dd47402",
+      "title": "Grand Theft Auto VI Unofficial PC Port Runs Up to 40 FPS at 1440p on an RTX 5080, Showing 30% Performance Improvement in Just 9 Days",
+      "published": "2026-12-04T15:58:12Z",
+      "source": "Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHJwa1hrdXdrTl9uNms5VzNKUEpYQXVKNm5TdnNpSW9hZzhRRk5fTlpITk9RM0ptdUVzWGpzLWx0eGRHUEZWTW1oQTF5bUJabkMtQi14VkhQUXoxNk4yQTVTeXFhZVZiRnhCZWdrWGx0aDBUUE1jaW9COTdQcWlvelEzTdIBiAFBVV95cUxNWTRpSi1yTkp6RFV1Qm1PTlFUeEhiWXVlaFR1YzNPOGxHWXJQUVRLRk5sZDR5V0FwUElmSUJ1UmdWcFV0V0wxeG1vMlVRUlg4bGhCLXJPM1ZUQ1dMekRBcTFTajBNT0NoV1B5TFV6akV3NVZnS0h6aXBPTWJfMVJHendlTXRTd2NB?oc=5",
+      "publisher_url": "https://wccftech.com",
+      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "pc"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-794f6fc4c61f3105",
+      "title": "Grand Theft Auto VI Review",
+      "published": "2026-12-04T15:48:26Z",
+      "source": "Cubed3",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZVW5mMUU2WEY5RGFraHVmaU5BZW9qLWU4Tm01MHF3OHF2MEdDODcycXRic2JxNmZVT0YteDFPSkZzbVhRcFZ4MzlUelBSYzFaXzBOcFUyOHlUMkpUMkhRbl9xNVhwVGJ3VEttZURUNDhZYmV5VnB4VHV3?oc=5",
+      "publisher_url": "https://www.cubed3.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-c4af0f6fa6479825",
+      "title": "GTA 6 at 60fps or Even 120fps: Veyra PC Frame Generation Tested https://t.co/QyWoVGm3mN",
+      "published": "2026-12-04T15:35:05Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZQ2RRNEV6TGdpMElQamt6V2sxdl9fZUg2RFhZVURSWE9mUFEtUlFicUswMHhvTFVwWlQ2M2xoMjBtQkY5eG1vNlVPRmo0WDhqbmZzU3VfTW5vbm03blg4RC1mcFB2QQ?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "game",
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-279f0408242a52f6",
+      "title": "'It's like a little easter egg': Maine cannabis shop gets boost in business thanks to Grand Theft Auto VI resemblance",
+      "published": "2026-12-04T15:31:00Z",
+      "source": "newscentermaine.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQX0FqQ01uU1lLZlBUZDZySm90ZFhpN1dPaVNxdnB0cWNKb1RtVXBBeXNxM1FnS0pkRHEzbVVmTnJlODV3NzFSRTRfc29zTm5wZUJQZTUxZDNvTlBBblowOGVfMklPYkJMV2ZsVUQ5TEZGRXMtNTVRQlB5WTVZVVhsVVY1bjFVRWw0RVRzMkhEZllqY01BeXhrWE5wbkNPMURDWjZkXzVMZDFkQ29leGtkU1dfb2RocW5waFJDN0djeWh4X040cWt2eG5RLUhpWGdVVmlMNmljYXNWSUhqWk56NlhkdHZaWmEtQXZ5OENwNmJLdTVRdEJpNHFUS3hIWTNNOFliWm5MZEJZZ2lPTXZGMjgtNUZUY2UyU19NRng3T0x2alVOTkJNLTIyYjI4MmdsallNOURzbWhmejhqX1BReUl3cw?oc=5",
+      "publisher_url": "https://www.newscentermaine.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "crawl-3c10c734110dbf0926",
+      "title": "GTA 6: Ocelot Jugular vehicle location",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/",
+      "published": "2026-12-04T15:30:06Z",
+      "source": "VGC",
+      "summary": "From the publisher (publisher article excerpt): How to find an Ocelot Jugular that respawns over time in Grand Theft Auto 6 If you want a fast car for the streets, the Ocelot Jugular is a solid choice in Grand Theft Auto 6.",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "crawl-1cd09984d95918154e",
+      "title": "GTA 6: Gang Panther location, secret Unique Animal",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+      "published": "2026-12-04T15:04:00Z",
+      "source": "VGC",
+      "summary": "From the publisher (publisher article excerpt): How to find the Beaded Leonida Panther and more loot in Grand Theft Auto 6 The Gang Panther, also referred to in-game as the Beaded Leonida Panther, is a secret Unique Animal you can find in Grand…",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "rss-a584763371b73a0e",
+      "title": "ACS completes Grand Theft Auto VI mission",
+      "published": "2026-12-04T15:02:57Z",
+      "source": "Air Cargo News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFZMbHlHcXozempkTDJ4M0VwZ3l0WDdfU09LckpKeUM4bnk0cTlaQkNOLV9yOFJ1YlRrcEhmYjQwS3lTNkZ0MmhTSUsxcXpMTjV6eXU3bW1yTlVqNldlcnQtZHRqdjJLTTEydGNmM3owamM1QTNsM2tnNG40UGx5bDNDRnVNand0cndrNUQ2Um5nOU9rMzFaekFjSQ?oc=5",
+      "publisher_url": "https://www.aircargonews.net",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-24d2b0cffbaf829e",
+      "title": "@NufinButGrief It's been really fun experimenting with this. It hasn't even been two weeks since Cyberleek dropped the exe and I have already better performance than on console. Granted the game looks worse and framegen is doing h",
+      "published": "2026-12-04T14:47:19Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wUzJMOHdYQWs0OVlKbVhBYUZkNFoxelctUDJsT0FxLWI1ei13QUFfZVFadTA0d3FUZzFXOVFhOEw0X0VKMEFGLUR3M2RtN05EVjlScEhOT3pNUFVnNzhBTUNnbw?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "piracy",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-7479849e86888a50",
+      "title": "Grand Theft Auto VI's in-game fashion is now a real-life influence",
+      "published": "2026-12-04T14:25:25Z",
+      "source": "glossy.co",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObS05dG51SVhwclFCRG5QUGpZb3h2d1QzbFc0TUcyWlZRSFpVN1RxNEZ4dHFjcVZtMm5xTFgwLXZsWTNIVF8zaEV4aTlzcnRHWWlna3pWTzBVWVFia04wWHRBTXFZcEpTWmJ3NkJyT0wwNi1BTzllT1FmLXNpUXRiRFEtcmVORWotMTB3ZzNmSnNkcm1qYzJzd0c3YVozcEp4Q21LZTdoSmFvWEluTWhKZGNqeGY4SWJhSmdkOHBWZVFLRkx4THhF?oc=5",
+      "publisher_url": "https://www.glossy.co",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "crawl-f06e1547b4bf582495",
+      "title": "Rockstar Puts GTA VI Early Builds And Design Documents In Library",
+      "url": "https://rockstarintel.com/rockstar-puts-gta-vi-early-builds-and-design-documents-in-library/",
+      "published": "2026-12-04T14:12:33Z",
+      "source": "Rockstar Intel",
+      "summary": "From the publisher (publisher article excerpt): Rockstar Games have provided France’s national library with in-development builds of GTA VI and more. This is a significant moment in the history of the company given their utmost effort to keep…",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "x-538a20be2c592279",
+      "title": "GTA VI caused surges in players to classic titles: Since Nov 19th: - GTA V Enhanced PC players increased by 71% - Red Dead 2 PC up 102% - GTA V Legacy PC up 35% - GTA mobile game downloads tripled, daily players up 88%.",
+      "published": "2026-12-04T14:01:00Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sbFY5ZHJGX0pPQUVHdHhRYmRLRm81RnNtSEliX3ZLWXpELUN3bS1jWW1BYWdTZlhZWlRmR1Z3Yl9MdThsblFqX0gyWDBtNHpSTlhMZXoxS3NJeUU3NU9MVkRnVTI?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "x-925ba266df542a60",
+      "title": "$TTWO | Oppenheimer Reiterates Take-Two Interactive at Outperform with $300 PT on GTA VI PC Growth Potential Oppenheimer stays bullish as GTA VI's expanding PC market opportunity and adoption drivers support long-term upside. @rip",
+      "published": "2026-12-04T13:50:00Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEYnhMUmY5aGdQazVMUE9BT3gtZkxQOFk5TXpGZGxzS0dwVTlycGV1N2tRNi1aaFE5cnhtNXZCakJLR0ZYV3A3Z2I5T3lpbW1naGRlVkhlWTBjaGdOVWR4Nks0bGFVdw?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "official",
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-79bf37c6fcb8a4d1",
+      "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
+      "published": "2026-12-04T13:37:30Z",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSlc0dko3ZXdtR1NDVlBFSDFzcTNuVThLdVhUSjJHem02Y044NjM0SlV2ZlFybWlNMnNiR2Y3TUluS0VpaEg1am5mUzVoejZ3VHRxb1Y0Vm9KcDF2VmtEdnFZNk9CdlVrMS1tRHVEc295Sy00cDZCX3BtemVqdVVHQnRjeWV6N1Bjd3haX1RSMEpjdS0zZHBFeWUzUzZ2ekt6UzljMHJTUmVxX0Mxc0tTbkQ2cUFDRWcyRko0VUFNOWthUUJFLVEzTy13Ym8?oc=5",
+      "publisher_url": "https://www.ign.com",
+      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
+      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "official"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-3d0f1b9fd6f3bc3c",
+      "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
+      "published": "2026-12-04T13:32:02Z",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUNBWnZWczZ3SWZGU0ZaU1ZweFllUHRRXzczaEo1SlVXVk5oeHZxYXhOcUF6c0RIeUdmcUprMVhZZExsejlwYTFFRzYxTzB4V2lEUEltanR0czBoM0ZjSDd3aGlOODJTdlpkWHpOU2wxcXB0M3hIdmc2Qk5oY2R3VjlJaEQ5ZzRRNkZoeEVvRTJvekJFRFV1dEEzRnc?oc=5",
+      "publisher_url": "https://www.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-54db15d594e63823",
+      "title": "Grand Theft Auto VI players spot game's similarities to real-life place in NC",
+      "published": "2026-12-04T13:25:59Z",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVzBtMlpnSUN6UEJoRGhnTHQ4a0tBREVGWmdmZHFTaDNKMm5BRzN4UER5ZlBsbHdfaVdiMlpHWjljcnAwdEp6d3RCUVk5YUV4akRYMFJVWVNrNW9sWllPdDNlc1ZwaS1NQWVxR0dzMkNNWEpHVjNXTmlSM25SSURLTGNjckd5UXhBWmZGNnpGUzlGNFBSODNWUGktMnVrNGdDTmx1U0hqd3ctN0M2MnlCQzUtU1N6OXlTR3VjUWFJdjMzdzZDdVhKOWs5R0pLUl9HUHBVOXBTYXlySlJj?oc=5",
+      "publisher_url": "https://www.newsbreak.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-280bb2803f05dfee",
+      "title": "Justice Drop Two New Tracks From Grand Theft Auto VI’s Score Ahead of Its December 11th Release",
+      "published": "2026-12-04T13:20:48Z",
+      "source": "Parade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjdkMVNNNDRVRGJ0R2VoLS1KZHJBRG5NTzg2UmJQV21aQVdsUGpmV0hTUjBTRk1SRVlNY01tSHB4TUozclU4dWR2cmI1N2MtYkFBR3ZLc05FZHMxbmFPRjI0TEdUOUVNcXNPZDdWa3NUUjNKVGd1THBWbGIyWUNfTW1Hb3EtTkxPdlZZZGpmb253MWFuUEEwN2hHV2JFMHpYZmM5T3FOdkRFM1M3SDJOanVJWVpadmJBamc?oc=5",
+      "publisher_url": "https://parade.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-1a4f1ed9e0a270db",
+      "title": "Grand Theft Auto VI PC version mentioned in Take-Two Interactive's DMCA filing",
+      "published": "2026-12-04T13:05:11Z",
+      "source": "GameGPU",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSllheHNwSzNFaXdEQUFfblBCdHVxRGdMVDA5UWliaGFuZFhIdWp5dFQ4RmY4S0xVNVFZTDktRklld3Jyb0Y4U05scXo1bGJTaWphMWppOHdieG9NVmh5S3dBbC1rd2ZaUUdFRWdBMnYzUlBucEx0Skg1eTQ2RjZnT1RtNTFwYnpVeHVUQzRoUmtpM09kM0JvLW9FZHd5UVhleEVQQldtTXo2bU1ZVWFqb2x3a1ZpcGlpTDNrczRzXzZ3ODY1Zl9wQTlEVGhiX1ppNHJUUUwzcm9PSnVsLUNQWkJSTk1oUQ?oc=5",
+      "publisher_url": "https://en.gamegpu.com",
+      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "official",
+        "pc"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-503f34878b84e8fe",
+      "title": "@videotech Btw did anyone find any cyberleek reference or troll in game? Especially that wall where he wrote his name with bullets? What's on that wall i wanna see",
+      "published": "2026-12-04T13:04:12Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16eDBpbVJsRE9pR3hhRXV6X0VmTW1vRnpZWjg5aWRxN2p6THp4Vzlwclc4WkM5akU5am9KZnpUbWNVWkxYVERCU2tfVWlwMEFQVWIwUTdjc0NYZGJmenhj?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "piracy",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-118948864ded41cf",
+      "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
+      "published": "2026-12-04T12:38:03Z",
+      "source": "IGN Nordic",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPelJhVmNVR2t4Y2ljNmNwNXl5V29ma1ZmRUZNV0J0Z3JwZmpicXFvUVNZQ0xLU095X3JpbEdsaHVSazU0ZVJtOTJzMVNraHV4TzBCNUlIUUFjUV9sbUpMa0g4b2ZWSXk5dUxtaFl0RWQwdkx6Nm1IOHJUSURrWWJIZ2pybWV2anA3TWNCSWpVUERsN045UnNYRlgyQWJXN19YNUtsM0hyWUljemdhRU04X0JXdVZBYkdmbDBCMkw5Szl2TWhxdjZNcURXYWlsdWI1ZnJZNnkzSEowY2dRVG9DOVNkVzA?oc=5",
+      "publisher_url": "https://nordic.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-4ee843611851712f",
+      "title": "@videotech Cyberleek donated GTA 6 to the whole world",
+      "published": "2026-12-04T12:34:33Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lN0NrVHFfTjB5NHNvZmpBajhNVGQwTVA3M3l2dE9MVDBmX1o2OVFSRXhpNDctbFp0Mk1CQzl2RUpuWE5LTEREUTZyQ3RvaFg1clFEV19aUGxFc0c4UUxF?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "piracy",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "x-5837e44c893702ef",
+      "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables https://t.co/eqLkUKsfwm",
+      "published": "2026-12-04T12:26:50Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iYjFoQWtWemJsbGZteTdhN1ZjX1FUV1FvS2FoNkZkZFFraXJDMWI3TEhMYWJZNmNlRm9ZOWp0a1N1SklQYWNnV05xZkNXWGhXdTB2U1BTbzZtcWZkZmVwX0JWUTZ3ZjA?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
+      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "recompilation",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-5f63c79cb602badf",
+      "title": "Let's Clear Up the Confusion Around How GTA 6 Chapter 3's Final Mission Works",
+      "published": "2026-12-04T12:21:23Z",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWw1c3pLcmhJVW40U1h3dkxRM292Q2twaVcyN0d2MmxrbzU1Ym1LamZoWHBvcXRnMmZ2Wlo0bk1zNGxmNFRaczNrWkRaR3hFVGJFbUVROXNxRm9ZRUNLUzA1Vjh2S1FNaTlhU0FlMFJROElObC04Q01kMmpUdm9OTEFlTFVLYmlXeUVsMVd1NlFEN0tTSzVzOEdWVU9vbW51ODVDZlI1VTgtSnlLa2IyMkZJU2xDQ3UxcVNVdTdLcElKb3hfSEdZcWd5UXlfRVlPTE41dERPdVB2YjdNRnZkUDREdw?oc=5",
+      "publisher_url": "https://www.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-3b3e100e688350c1",
+      "title": "GTA VI PC Port Mentioned by Take-Two In Legal Filing Learn More 👇 https://t.co/rtUe7bgjkn",
+      "published": "2026-12-04T12:10:00Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84M21fNkF2UmJmQmZWdXFIaEtrZG8wbUFTcGQ4NndpbXliMElWOXpUVUFZTFB6bzdSZDFzZ2FaSWdDSk9yS2traVpUbDdjc2RuUVlYWmxmbWl5cUpPYTZYaDNZS3Q?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "official",
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "crawl-208a5529b9d53f096a",
+      "title": "GTA VI Panini Trading Cards Now Available to Pre-Order, Price & Release Date Revealed",
+      "url": "https://rockstarintel.com/gta-vi-panini-trading-cards-now-available-to-pre-order-price-release-date-revealed/",
+      "published": "2026-12-04T11:31:26Z",
+      "source": "Rockstar Intel",
+      "summary": "From the publisher (publisher article excerpt): The official GTA VI trading cards by Panini are up for pre-order ahead of their release date. We previously covered the new initiative that combined the GTA universe with real life items. Now…",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "rss-1f86d15c4c6b558d",
+      "title": "15 Funny Things People Have Already Found in Grand Theft Auto VI",
+      "published": "2026-12-04T11:30:00Z",
+      "source": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaVgtaFhodENfSEVkNFFrbUlURjhMY2Q0T21vanpwSVA3dXRPWWFGLWctd2NtNFU5VENLZXM1c29qcEtteW1mZzlKZGN4RVNRNHQ0bDlQdTNTQVI4b1UwamFjZU5zRmlyOVBvMW5NQmRVTERSN2dTOUxHWkRlang3M1dfTDBVOFZwWFpYZQ?oc=5",
+      "publisher_url": "https://tech.yahoo.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-ed1e552ae8cfa17a",
+      "title": "PSG boss Luis Enrique: 'I already finished' Grand Theft Auto VI!",
+      "published": "2026-12-04T11:21:00Z",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEpZcmp6WVdvVHVUZjFlejJjU19aSkkxRXdlejFYaTVTUG56dVdqMnFYZ0VBM1VCVG0wUUpFVm91RnJCVkk5bmNMUm44N2ludXpjc1ZzU1gzQ1NNeVNNX2RMNmNNUjc4Vkktank1ZDdnbkRBeXhlQ1NwdGhyN2ZfVlZrYkJFdUlMSGpz?oc=5",
+      "publisher_url": "https://www.espn.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-f883fa52ceeaf340",
+      "title": "GTA VI PC Port Mentioned by Take-Two In Legal Filing Learn More 👇 https://t.co/ohcns6xI8n",
+      "published": "2026-12-04T11:08:01Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZeG9mdDNac0MyRVFLejVDOFN1aVV3UjBUeE9qNXBhTUY3V0l0UWpubUNES0dlcHROamhKaGNOM2k1eEV3MVV6M09ENnl3bUUxaWNIemFvLUREdnQzbS1qd2lhM2U?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "official",
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "crawl-6ba65189b17e973a60",
+      "title": "GTA VI PC Port Mentioned by Take-Two In Legal Filing",
+      "url": "https://rockstarintel.com/gta-vi-pc-port-mentioned-by-take-two-in-legal-filing/",
+      "published": "2026-12-04T11:06:08Z",
+      "source": "Rockstar Intel",
+      "summary": "From the publisher (publisher article excerpt): An official PC version of GTA VI has been acknowledged by Rockstar Games’ parent company for the first time. Take-Two Interactive has formally given an indication that a PC version is in the works…",
+      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
+      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "pc"
+      ],
+      "origin": "web-crawl",
+      "headline_only": false,
+      "excerpt_method": "publisher article excerpt"
+    },
+    {
+      "id": "x-e9fa18bccd2f97b6",
+      "title": "GTA 6 players who don't own the physical Leonida map can currently purchase it from the official Rockstar Games Store for just $0.99 USD. https://t.co/XDRkub7X84",
+      "published": "2026-12-04T11:00:34Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hUjJlSm1TYUZ1Y3BOOXlXVG5KcF8zVmlFanp5YlNXV2U4ZUlSV2xvYmhWWlJIS1pVcnBoQ1hqbkh6VExXRl9vQ29JSFdSdFQwZnVQYmlNWVpDWUt5UFE?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
+      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "official",
+        "recompilation",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-abeea016c275031c",
+      "title": "Grand Theft Auto VI sparks China backlash over depiction of Taiwan flag",
+      "published": "2026-12-04T10:49:00Z",
+      "source": "The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdGx5ZmtjcEs4alk4MzRDVHNVUFlmZklUeENseHh5bFhZY2lHaGJpVmtWTVFoU3RjcmpFdC1GUkhVVTlranJwNzk2RzY5aDNsczlTaDFXWnp1c04zTVpKcnI0TzlQUklvbGMzSC1XTDdNVEFDWGE5N2pzNTRpSzYxWWxWR25lSXF0VzNqa05Bc0NYRGNnUkJhX0ctZ2o3dmZFWGdlNG9SdzgyRlRlSFUyUjZFVzlFUQ?oc=5",
+      "publisher_url": "https://www.straitstimes.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-2d342e92028a8396",
+      "title": "Grand Theft Auto VI Captures the South Better than Any Artwork I’ve Seen",
+      "published": "2026-12-04T10:00:00Z",
+      "source": "ARTnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTB0bkF1N0NWMUFDY1VWbUJCRHNfRWdmSm1LX19pVlN1eEJFMWhWbklYdDh6YjE2dXlxUXhSTjlad1p2UVd1M3NpTmhKdHVtT2ZhSkJ5cEZzYU04MGFxMXdyUHViM2pyVGZTWjdTMjZqT190VEdHQnRxR2h2OHNpdVFfV3J3a3pJNWw2MVpfRUNscFJUamFBUERVbw?oc=5",
+      "publisher_url": "https://www.artnews.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-5b0f5d78905143d4",
+      "title": "GTA VI Sparks China Backlash Over Depiction of Taiwanese Flag",
+      "published": "2026-12-04T09:47:58Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUVmd1NOUmNPWVZnNExvZnU1YUtLVUptaTlvNE9CRFpqLUdHaGR4bFhiN2x5VndtT3loaXdxNHNJcUg2dzVDTElkWWJTaGxuVWMzT19XQ2xiNnU4a1dPQlRFMFdocV9ZRHY2MURTWloteVhONXR1NEpCbHlHVjFSMENGVHBhRUl1R1VaWm5FTUlIQmpPcUNKOC0zMF9qeFdFOFlRU0F3MzZCSkctVDhLVzVUaEI?oc=5",
+      "publisher_url": "https://www.bloomberg.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-d83f93b8ccd50478",
+      "title": "Should You Help Or Refuse Mattia In GTA 6?",
+      "published": "2026-12-04T09:38:02Z",
+      "source": "GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX0I5RDNoNEs0X2F6XzBJOVp1REc4SmNwNDBNTnFjam8tTTVLNG05bWRMLWFHZ2tBTVk5MHpCX3M0YWxVa3pEN3JwOGswNWZYRTVkdHQxOWd2NjJuVjVBdU5tTjhZN3EwYXJOamlPOWZvdXBNNkpoSXN5bWlEVjJpTVBB?oc=5",
+      "publisher_url": "https://www.gamespot.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-57cf81b914d027d0",
+      "title": "Should You Take Steroids As Lucia In GTA 6?",
+      "published": "2026-12-04T09:33:48Z",
+      "source": "GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX1BIWWliMGMwb3M3cWZOUE9IMHVyUHJuMFZ6X2dEemdGTC1VQWFlNHN1b1hGTzA2RS1fSkY3el9kSlRFeEV3QnJxYUZWeWp1MjRyeW5ZS05HZmtZNm43YXBiMFFVaXA1YnQ0Wl81V1BNanF5Sk1Hc1NWOUdoaHFmWTFSNA?oc=5",
+      "publisher_url": "https://www.gamespot.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-05f71bd92d88c9bf",
       "title": "GTA 3's Most Iconic Car Returns in GTA 6 (and It’s a Trophy!)",
       "published": "2026-12-04T09:30:28Z",
       "source": "IGN Benelux",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOay1RNGlvV2kxUWNSRm5IX2MxbGExSW1MampoZVdibEVlZGNRdng4b3RjR3M1ZHgydkJsSmFSQ2xQR3BMeVNLREh4SmNYb19BZXVsbGVyNkpPOVRpWGMwRDF6SFlCWkZEY2hTTDNHLW1tVzUwSUdsbVEyYXNjSGRIbzE5M1pYZ1hoUXY4ZlJOemExbkpZdGtZWm5hSlVSUnphMExnMw?oc=5",
       "publisher_url": "https://nl.ign.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-d34d7921a0440354",
+      "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+      "published": "2026-12-04T09:23:01Z",
+      "source": "IGN Nordic",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaVdpRXd3dEpzcmttTG9uaDNnQ2Y0SjVqYlE0RlFxM2U3NXNwcjFlMlNReFEtbzM2cDNlNXZZMHN4V1hpdmtLbkl1VUN0czB6UXl6dGZSeVlWUzR1OW9jNTFfUW1xMENUY0FDR0ctbG9EQlNxUjhya2RjTEJDQnN0dUVTTk9jeHZ0d3JlaHRqQWVFR2lxcVF2RUZBVDJwSWVfeXA3cXZsRk9HWFB3WVI3Qjh6T21iTFZFSS1ZRVdzckVMYTFvQWRmTVBkdWtTdzJqOVRvbGppM3N0dWZoeTdJZ0NneHg?oc=5",
+      "publisher_url": "https://nordic.ign.com",
       "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
       "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
       "verification": "Automated publisher headline; the full article has not been independently fact-checked",
@@ -85,6 +891,42 @@
         "pc"
       ],
       "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-364efa1126193eaa",
+      "title": "Official GTA 6 Speedrunning Hasn't Started Yet, So Runners Are Creating The Wildest Categories",
+      "published": "2026-12-04T09:06:30Z",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEVmM1IxY1N2bWN3SWVYR2tBZFpza0xORDNLcG9JVHVjYm1KbU4ydzRqazFGZXVYNkFoM2VJWDFsMWt3R3lXTlJSN09Qc1BqdHFUWlFqQ0pVM0g0RS1RanRvQWctd2hpOHp4NU5MdlpabG0xN3Q0bmpoQlY4dW92YnNheC1qMzVWVVZER05mWmpPT2xFbm1J?oc=5",
+      "publisher_url": "https://www.ign.com",
+      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
+      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "official"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-908c4e1f0f31fc66",
+      "title": "GTA 6 Players Dive into Vast Leonida World Weeks After La...",
+      "published": "2026-12-04T07:31:43Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14VGtnOV9pc0E2V1I5LXJQaXA4ZHpoVzRLN0cySHNDOFZ3LWg3azdEekxtZUZjckloV1RseVlCSmpJQmdnSzBCRzFYZTBKTGhxcUJ0LXdHOA?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
+      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "recompilation",
+        "social"
+      ],
+      "origin": "x-index",
       "headline_only": true
     },
     {
@@ -302,7 +1144,7 @@
     {
       "id": "rss-2e1cdbe4a75f6550",
       "title": "VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000",
-      "published": "2026-12-03T23:58:29Z",
+      "published": "2026-12-04T00:01:30Z",
       "source": "TechPowerUp",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVVaVzE0VkFla2RnM1MtSVotcUxUeVpFM2hkX3FReFJDbE80SlFyZjZLYkV1ZzZJMDU4d0l0eWgyQVRoSVFCck1hVkxQY2c0QTZoeVN6cWRkOG4xMFdlZl9mZGFMQWtrRUxvTEMzZ0I0dURseUJpNGZVV1JST1NoZHhQUG1NWFZSYWtSTXFEcklzV0J0c2hocFZ6MFR5eVkyenpfZDJmUzBfRUg0bjA0Ym5RZDN3ei05MUcwUdIBwgFBVV95cUxNbmNsQkZ2RkpjZ1BuZFRVU3AzSW05Z3JYcmZ3UEtIczZKYTVSM18zNE8zenVTYktQdGVVazU2U1NadkR0Z3FpRHlrRWstR1pBakRZb2RRbTNPdFVhTTVLWVhBb3dKT2x0dEpENzNkODFYVzlNbFE1bFpXY0xUZzg4Y3paVUhUeURBYlJHRTBHeHJGbG9Wa0lsLXlyWXJpYkQ3MmpzeEZCUlUyWlFveU9oNGVha1lmYzlJV0R0T0ZWWUVhZw?oc=5",
       "publisher_url": "https://www.techpowerup.com",
@@ -388,6 +1230,23 @@
       "headline_only": true
     },
     {
+      "id": "rss-55e420e34338f132",
+      "title": "Grand Theft Auto VI Soundtrack Makes History With No. 1 Billboard 200 Debut",
+      "published": "2026-12-03T22:38:05Z",
+      "source": "103.9 Wayne FM",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObm1jUXVqNXdFQjBBRW0zNjctUlBHN0FrWDlIbDFUdG04bDQ5RzBFcURFdXdnb1VzVFNtQkhHVEZ2LS1VaGp1bngwTUtmSXVEV2NseW5YWmVVVE9JdlFoU0Vobjg4eG9lclh0R0I2OC1lMUQySnNmVWdIazlLTElYUVF0Vm5odWY5Wl9TemVpd01WdGViTXBJOUVNWnlINjNVQWJCYmZkUExJajJVLTJ4Y01YZ1g?oc=5",
+      "publisher_url": "https://www.1039waynefm.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-d22dd9ddf24746b7",
       "title": "GTA 6 PC Port Shuts Down After Claude Exploit, Arrest Unconfirmed",
       "published": "2026-12-03T22:32:55Z",
@@ -442,6 +1301,23 @@
       "headline_only": true
     },
     {
+      "id": "rss-0fcb8145abe0902b",
+      "title": "Your neighbor was in GTA VI",
+      "published": "2026-12-03T22:02:29Z",
+      "source": "Santa Monica Daily Press",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGMTZxYVJOSFl4NG15VHpBQWNJVlo1VHQwUERjNldwMEFRZGlGd0pDZHBIQnVnUEVJT3UwdnJaN2N6RndIcGRBSVRCbXFROHhudFlkeW9jZjFRbE9mMWc?oc=5",
+      "publisher_url": "https://www.smdp.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-5a2a8ffb420e2227",
       "title": "Highland man faces felony charges after ‘Grand Theft Auto VI’ release",
       "published": "2026-12-03T22:01:53Z",
@@ -456,6 +1332,24 @@
         "game"
       ],
       "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "x-133491b5f4f9a2c6",
+      "title": "BREAKING: Developer behind an unofficial GTA VI PC port reportedly arrested over a $600,000 Claude AI exploit",
+      "published": "2026-12-03T21:27:00Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eHRTR1UwRXpxZGphN2VyaEhub3M4aFhnUmRoZWJNcnFhYUlfLWNBR09QWmQyLVVBQU1vNDh1bHl4eEV3aEZDWllpQ1lJYm1BcWdMVjlpMWdWRlU?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
       "headline_only": true
     },
     {
@@ -584,6 +1478,24 @@
       "headline_only": true
     },
     {
+      "id": "rss-4ef895a77b176931",
+      "title": "Rockstar unveiled new Grand Theft Auto VI collectibles.",
+      "published": "2026-12-03T19:18:18Z",
+      "source": "GameGPU",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmpQbkFsdXlscnl3OFlXWllOaFlWN3BmcGEwUkk4QzlNaWFPU3BGTUJEN2hLRm5UUVpObU1zZ0Zvc1FTWUZncVJMWmFxUzNnWWJBQ3M5MnBDNXFEeVpsZE1zRmNIT1RCY3pjb1VEd2M5ZGtEeC1sYms0WFJieXVPLWJ1OHdsazFHUllFOUFYSnF6c1pGenRPX0VTTXg5YzVIdDFZS1pnQQ?oc=5",
+      "publisher_url": "https://en.gamegpu.com",
+      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
+      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "official"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-91a2bc78318d0fd9",
       "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
       "published": "2026-12-03T19:17:43Z",
@@ -649,6 +1561,42 @@
       "credibility": "coverage",
       "categories": [
         "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-fb22b748ed347cf8",
+      "title": "Grand Theft Auto VI Winmau® Dartboard Set",
+      "published": "2026-12-03T18:57:37Z",
+      "source": "Rockstar Store",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmxWRFAxUUhkOG9oeWdVa1ZqaV9TMFlTS0wybnMwX085OF9qSXBNenAtTFFPSnBsU2t4QlhUSFdlaENwbFBiNlhkSWJnTnZKekcyeDFTTEVGaW5YTlBGYm1yUzVadlNLS1U5LXQxbG1yREcwckxIRkF5OWtmZlZ6d0tFdUdsbmpERUZvZzJMWGlRdWlTR1E?oc=5",
+      "publisher_url": "https://store.rockstargames.com",
+      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
+      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game",
+        "official"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-4090625b25af1071",
+      "title": "FitGirl Releases Compressed GTA 6 Xbox Repack",
+      "published": "2026-12-03T18:50:11Z",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3RQNjFpN3Q1Nm91YW9DemNVclRVa3o3c2R0M0huaWVMR0V0ZE5WTldsRjNnaW51R0h3dl9rWjBOUU5QeWJKN015aEhFSG5TT2VJVmVCVWN2TGJmLTJvWWw2ZjV6Z3lqWlF1V3lZamJiNldZTjU3SHB2LVNQX3I1OFNTaWJLaE0?oc=5",
+      "publisher_url": "https://wisevoter.com",
+      "summary": "Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "pc",
+        "piracy"
       ],
       "origin": "rss",
       "headline_only": true
@@ -828,6 +1776,23 @@
       "headline_only": true
     },
     {
+      "id": "rss-f09e3fcdc6c33452",
+      "title": "One Of GTA 6′ s Best (And Creepiest) Side Quests Is Easy To Miss",
+      "published": "2026-12-03T18:00:28Z",
+      "source": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXFzdUJtWkd1RGNNSFdRQ1BqNFJKTnZsNE1QMHVOSXN1YTUxSEFhR09weGhwT0szNVR6ZDFZcUM0RFRmaXpxVnllMGlNWmRwMk1fZGVQenJ5TkF1R09VODhmNlRTYUhCLVF1VjIwLTVLSDhhcF9TbVlXZDg3LWZoNTBWcENGNk43d0Z4LTIzNTE0TUlH?oc=5",
+      "publisher_url": "https://kotaku.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "x-198410ab79582e88",
       "title": "GTA 6's online store just got updated with a ton of merch, including a Vice City baseball bat, Lucia's iconic \"Baddie\" shirt, and even the \"physical\" game's poster/Leonida map for just 99 cents Read more here: https://t.co/0zE1apQ",
       "published": "2026-12-03T17:51:12Z",
@@ -843,24 +1808,6 @@
         "social"
       ],
       "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-fb22b748ed347cf8",
-      "title": "Grand Theft Auto VI Winmau® Dartboard Set",
-      "published": "2026-12-03T17:49:10Z",
-      "source": "Rockstar Store",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWVjODVTaHdHUVVwS3I5MXhGeG85LWVpMjV0bXVQb2tqRUVOYTZJV3RRQkF3NHdWNWQ3YkgzRS03VkZTMUtCd2t6NWlhOVdaYkxUXzRobDdVRXozRTlzcUpiUmM1QWV4RlJhR2w4b1A2MEVCb3pxRUhFWUtEY1VnMnhZTGFRWUVnZXNPRXNjbVoxeTR2TTJIdkx3?oc=5",
-      "publisher_url": "https://store.rockstargames.com",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
       "headline_only": true
     },
     {
@@ -899,6 +1846,24 @@
       "headline_only": true
     },
     {
+      "id": "x-d52d504f5f1f5600",
+      "title": "GTA VI PC port efforts are hitting a wall: Claude token costs One dev drained his employer's Claude allowance, and another is reportedly in custody over a $600,000 exploit claim https://t.co/WaoEKvaBgk",
+      "published": "2026-12-03T17:43:46Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkSEN3T1JBU1BiYUVjWEJhNXExei1Pc2pFeHVqeUcwanVuaEZJNXhvb3p3OWxid0pnTTh2aDRIcXNDRWEzSzdQYWFGRUdvd1VROGsxYlppX2RwcDRsX0E?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
+      "categories": [
+        "pc",
+        "social"
+      ],
+      "origin": "x-index",
+      "headline_only": true
+    },
+    {
       "id": "x-16bf845a00b130ac",
       "title": "GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit Details: https://t.co/8Ngkmp76Wz An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more ",
       "published": "2026-12-03T17:37:10Z",
@@ -917,12 +1882,46 @@
       "headline_only": true
     },
     {
+      "id": "rss-14896b3af7d26ca0",
+      "title": "‘Grand Theft Auto VI’ Sports Cards Inspire Real-Life Panini Hunt",
+      "published": "2026-12-03T17:32:57Z",
+      "source": "Sportico.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbnZWQW44bzAyVnNseGxqZHVuemNoY3lLRnBXdE5ybW5RakxCR080YkFtaHFkNXJSRmZxMEdPNkJGVENrdXdTM0gwOU1odmtEOUF3WVdWdnhHY2F6cy1NQjh6c20xbnlnT2J5Tmp2LTZxOVRiUFk3NFRfS0ZlTW9tNlJBWEhwcW1FSVhuMXlubS1rcVg0VWtfQ2hCZnd5QUFURU5xX1U4b2paZWJCYTZlazFhYWdPYVkw?oc=5",
+      "publisher_url": "https://www.sportico.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-48c4ee7dc45bf74c",
       "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
       "published": "2026-12-03T17:28:56Z",
       "source": "GameSpot",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUNEQXRjbFJ0RmRpZE0xWFBkRVREV1pSNVRzVFdTc3dlQUpNLUJTWlpDWjlpelFaZ2NMME9xZHFXcmMwSXdHYVRGV0l0a19OVElkOXVYaHRvY2xPUGpkeGRVWHlNbEJjWkF5RTI3WHpJMnphWWRId2ZFR0hQTFRiQndxSW1xcTNDS0R2NUlhWHh1SmYybkxmWHVKZ09RUG1TOTFveWZKY1FBNVVQZWlpYmVjbUJnU3J6ZDR3?oc=5",
       "publisher_url": "https://www.gamespot.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-c26d90201e5a7d16",
+      "title": "RAYE, Ella Langley and… All of ‘Grand Theft Auto VI’? Which Pop Stars Won November 2026?",
+      "published": "2026-12-03T17:26:59Z",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkQ4YWtUSXFmZzQ0R1NpX2V2ZnNMSnBQYmZHWnEzV0l5VjBib1VRRG1pSUxxY3doSTBSdmZ3dTBKOU9DUmpKeWw3cTNDSWsteE5DZVhGTV8yTk9hcjVLc0pvNGp6WmJpRTNNTE5JVHUzdTdWZzg0X242UHg1V3RualEzQ3N6WkI5OExIWGt0UnJfRTNFYUJ2VDV4VS1aTTY3ODI1ZjgxT1k?oc=5",
+      "publisher_url": "https://www.billboard.com",
       "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
       "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
       "verification": "Automated publisher headline; the full article has not been independently fact-checked",
@@ -986,6 +1985,40 @@
       "headline_only": true
     },
     {
+      "id": "rss-b63e9b1ca646f958",
+      "title": "GTA VI design documents join collections of France's national library",
+      "published": "2026-12-03T17:15:41Z",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcElxQ3NrRHhid21xTVh2QjdnR3VJeExXeWt3YWI4QmJLdFIxQzZyWXV2cnVGSWNoNnNodmxTcnQ5QVlxdDlUZjlUbXdVM0ZJME5MRXJSR0wxU1huV0pxY3g3LVBwUFdaZmFHbjB0TXhURE1abUNTNFdkd2s4cHViWTlSOTRSZ2lCRVQ2a0NySGprUUNGSC1qTUhfQXhUMGxyeDJmMXYxUQ?oc=5",
+      "publisher_url": "https://www.euronews.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-679241ab48b834e3",
+      "title": "GTA 6 1010 Mural locations",
+      "published": "2026-12-03T17:10:30Z",
+      "source": "Eurogamer.net",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UX0ViNHc3MURDbFpTTE9ZZG9fSm1rZGhfVXZLSzcyTFlnR2pFX2VyM3hZa2ttZEJKZDFUUTl2R0dUNXE1SkNFTjdKU1J1MnNzOXZGekxQRFlOdUZRTl9iWTNn?oc=5",
+      "publisher_url": "https://www.eurogamer.net",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "x-e9aeb4b609cf940b",
       "title": "Going to be rocking some GTA VI this weekend! That being said, meet the @elgato 4K X, the capture card powering my gameplay! 🎥 Up to 4K 144FPS Capture 🔌 HDMI 2.1 Technology 🌐 Ultra-Low Latency 🖥️ Perfect for Dual-PC & Console Setu",
       "published": "2026-12-03T17:00:03Z",
@@ -1028,6 +2061,23 @@
       "source": "Polygon.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFCWm1RTVRPZThHcW9KQWNkN3dUdlBIUThxQXZlbzVLX0E5Y3RDYlZUWjB1akp3bFM4b1NwVEtwWlpmcGN5YWwybE50NERVOU52b0FQQlE4cy1EZ0F3WVpoLTlwR1YwcWt6TWZzcUFKUXZZQWpSUVVKU29fOTV4NjlrV04wcjVLcG4ycG1zcw?oc=5",
       "publisher_url": "https://www.polygon.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-dea06b385f2e824c",
+      "title": "Justice Shares Two More ‘GTA VI’ Score Tracks",
+      "published": "2026-12-03T16:55:40Z",
+      "source": "SPIN Magazine",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5waWZCU2ZYUDBJZllaRXZ6Q2VLa1NhRC12eUc5LVhQZG9leERuN2c4X0lxZmtIdmpiVE1LMjVjQ2pHZmxRQ0lneFM0blNNUTJtaDZaZGhTazNqOHZyajJ6N0lteTJCOWozX1o5bnl0WEk?oc=5",
+      "publisher_url": "https://www.spinmagazine.com",
       "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
       "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
       "verification": "Automated publisher headline; the full article has not been independently fact-checked",
@@ -1109,6 +2159,23 @@
         "social"
       ],
       "origin": "x-index",
+      "headline_only": true
+    },
+    {
+      "id": "rss-3f88676006e18011",
+      "title": "Justice Share Two ‘GTA VI’ Instrumentals Ahead of Score’s Release",
+      "published": "2026-12-03T16:18:26Z",
+      "source": "Rolling Stone",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmtJaGk5cUZwcWZKc1BRd3Ywd08tNVpqeS1DWl91QjhHd0JKX0otN1VrbllHR3ZrQ2wwVHdiNjFubjk5dk9hUWtKWUpraWJqdFQ4bmZmZ0gyU1F0TzEyZ1g4TDlwbG56b29pbF9LaFhDMDd2VkRQbS1IU0ZDQjQ0bkFiMnZiLV9hWmNIMFlsQ0hkX2lhV1ZtSWJmYmlPa2IwbW1mSnBmWlRXX28?oc=5",
+      "publisher_url": "https://www.rollingstone.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
       "headline_only": true
     },
     {
@@ -1234,8 +2301,59 @@
       "headline_only": true
     },
     {
+      "id": "rss-e20c96cd1510220c",
+      "title": "An Unofficial GTA 6 PC Port Just Ended In The Most GTA Way Possible",
+      "published": "2026-12-03T15:21:00Z",
+      "source": "DualShockers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXNzc0w4YVZQU2NsS0NGUy1rOWlRamZmR01YZ2hvR1BWdTJWdnJGNWZPY3RyNFB6ZzMzOG5JWWNsdm83clBRNDdIdmN4SEFfcE1raEhXbVYtTWdkT2toT3pKSGpiUG5lTFloaFdqUk1vWnBPRmFLb24yVXlJQVlSVk0xR1VwUGR2cGJVb0ZOanpWdEhNS28yRG8xZElfZw?oc=5",
+      "publisher_url": "https://www.dualshockers.com",
+      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "pc"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-d72032c31f1048b4",
+      "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+      "published": "2026-12-03T15:05:00Z",
+      "source": "Eurogamer.net",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNlUtOTdfVkNBNU0yT25yM2t6UkxfYkVfTldTWGhLOGJ6eFl1bXNHQ2lIQUJFMmxCVkVFbTFGbjRoX3BZNmY0SWJHOU92Ri1sNmRjWGpKUWl5aTYtYUhsYVVWVjh2elAxWUtCWVhCRWlrY2g4QUVjOWo2bDNHbGxkRko4c3dQaXhRVlE?oc=5",
+      "publisher_url": "https://www.eurogamer.net",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-d0ceb3019c85d71a",
       "title": "Centennial High to ‘GTA 6’: Howard native voices character in blockbuster game",
+      "published": "2026-12-03T14:57:27Z",
+      "source": "Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mVlpJd09vM1U4RGg3OHp1cEw4TjlpdWQwb0hBNEN6OF9ZY0doVVZfVHN2dFVVbUhnYkRZQkZFMnhDSFlwUzV3MERJSDhIY0VLM1E2MklJeTdtVjNjZ3RSTjdrSzZqS2dBSW9IYWJlNC1NamNNa190SUdfSzlFZw?oc=5",
+      "publisher_url": "https://www.baltimoresun.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-5ab0b848df1285a2",
+      "title": "Centennial High to ‘GTA 6’: Baltimore native voices character in blockbuster game",
       "published": "2026-12-03T14:57:27Z",
       "source": "Baltimore Sun",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mVlpJd09vM1U4RGg3OHp1cEw4TjlpdWQwb0hBNEN6OF9ZY0doVVZfVHN2dFVVbUhnYkRZQkZFMnhDSFlwUzV3MERJSDhIY0VLM1E2MklJeTdtVjNjZ3RSTjdrSzZqS2dBSW9IYWJlNC1NamNNa190SUdfSzlFZw?oc=5",
@@ -1338,6 +2456,23 @@
       "headline_only": true
     },
     {
+      "id": "rss-7cce0077b191d029",
+      "title": "Justice shares two tracks from ‘Grand Theft Auto VI: Original Score’",
+      "published": "2026-12-03T14:13:43Z",
+      "source": "The Music Universe",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUsxQ2xjbzktM3IwZkJMUTI1YmhRSVVkYkUzQ0pPSGFLQV9sRUZPWWQ0c2JuTFFubkNlUDR2YjRNUU9Ca2IzUEtmTnZ1VExhNnlyMGY2OV9zNnN2eGNCUVo2dVdmMGo1Z2tXQjgwcVBlRjVpemxlb0VOdkFJY2lLdWdiR1BxeWNNM2pVN0laYWVrcXRabXp5QjFURQ?oc=5",
+      "publisher_url": "https://themusicuniverse.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
       "id": "rss-c5023dcc11c01aea",
       "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
       "published": "2026-12-03T14:02:11Z",
@@ -1397,6 +2532,23 @@
       "source": "The Punished Backlog",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11OVFLQV91b3JwaFRpWGlLZTJoWU41b1JTVWgtMm1xTGxuY3Q0MXNSMzFyanQ4c2tsNno4M1EtNTJYclZtbFp5UFI1WnpMZDc1RnQ1MXVKaE9ncUtTLWJ6MkhXSXE0NGdPNHUyMnBPRjFpdkRRVURLSUlaS2FLLVnSAYcBQVVfeXFMTTdZUUFkenI2di1qbjFBSWpPUDBVbFNUTTRnVlZjTHN4YkhuR1FQZ3pwR0MweHdTd003N25LSk03d3hZU3V3WWFZU2RoZ0ZxaVVSd1RsZWI1WDBDcGlCc1FxdlNiU09VZkhmMENoaGdCTkpGcEpNOTFWUmJlMWtMaTRrUVcyZW53?oc=5",
       "publisher_url": "https://punishedbacklog.com",
+      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
+      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
+      "credibility": "coverage",
+      "categories": [
+        "game"
+      ],
+      "origin": "rss",
+      "headline_only": true
+    },
+    {
+      "id": "rss-79b3469febe532f9",
+      "title": "14 Funny Things People Have Already Done in Grand Theft Auto VI",
+      "published": "2026-12-03T14:00:00Z",
+      "source": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0F1ZkpHWnhUR0pfOUZ6MnZINTQxN2V2NUhpWU5PazdXYVRxUURFY3pyWG5FRnJaQjU5Y1p6Y1FFSTVaU242N3k5bFBKdklVWE9IY2tqaGJjM2pRbWhIRTlGbjZpWEhvSEFJaWkwMmJ1cW43OWpQQ2ppZ2FBT1dFaEpXSlFWLUt5LUlRbg?oc=5",
+      "publisher_url": "https://tech.yahoo.com",
       "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
       "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
       "verification": "Automated publisher headline; the full article has not been independently fact-checked",
@@ -1530,23 +2682,6 @@
       "excerpt_method": "publisher article excerpt"
     },
     {
-      "id": "rss-723ed510e3a1399d",
-      "title": "‘Grand Theft Auto VI’ Makes History At No. 1 With Shocking Sales Sum",
-      "published": "2026-12-03T13:00:00Z",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnpLS2JzSU5BNFVBRzFrZDJjVm9qOXEtUjd4NmNUa2hOaC1OMHN1LVdHNnEzaDFVbDNTTWZqQTJXZ0o1RjQyT051bDM5Z1NlZVV5akdxZ3lCVHhVY2Y5enJWUWh5V0x4am5WVjhnV3dLbzZlUWRkcVg0VHZwU1JFZGJvMXJLT2VHUndmV1ZkRFlma0h0RGllTEFtMG54NzVNSWRGcDR4a0JlZ1BqcGxCeHFpUFR1OWdhNTEw?oc=5",
-      "publisher_url": "https://www.forbes.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "x-beeb7d475d276bbb",
       "title": "#threatreport #HighCompleteness MoggyDay Hub: The Operation Behind the Fake GTA VI Launchers | 02-12-2026 Source: https://t.co/H2YhCnvhjO Key details below ↓ 🧑‍💻Actors/Campaigns: Cyberleek 💀Threats: Moggydayhub, Credential_stealin",
       "published": "2026-12-03T12:56:11Z",
@@ -1565,23 +2700,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-e54980962932a745",
-      "title": "GTA VI Betting Odds: Game Of The Year And PC Release Futures",
-      "published": "2026-12-03T12:45:13Z",
-      "source": "OLBG",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1lJd3lWQlVXcE5XNUN6d2pyNG9HY0NrWllMaHIzUmZ1OGsxOTFtTm5ub29CNnNNaDlmV1AxRy1zYUFXYU1jR3NwVU54NkdPeVFpVXJncUlCbFQ5b2tWZ0M2QVRsbjVWcE13OG94bjNPaUZtZ0RlMHYyMENwSWpzb0NWa1U?oc=5",
-      "publisher_url": "https://www.olbg.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "rss-5f32c4f1c59240d5",
       "title": "GTA 6 PC Confirmed? Take-Two DMCA Filing Hints at Release",
       "published": "2026-12-03T12:38:52Z",
@@ -1594,57 +2712,6 @@
       "credibility": "coverage",
       "categories": [
         "official",
-        "pc"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "crawl-cb0b543e0d2386a0ff",
-      "title": "Rockstar Is Giving Away GTA VI Gift Boxes To Fans",
-      "url": "https://rockstarintel.com/rockstar-is-giving-away-gta-vi-gift-boxes-to-fans/",
-      "published": "2026-12-03T12:31:39Z",
-      "source": "Rockstar Intel",
-      "summary": "From the publisher (publisher article excerpt): GTA VI fans have another reason to keep an eye on the game’s community this week. Rockstar Games is providing 10 gift boxes for a special giveaway organized by the r/GTA6 subreddit. The moderators…",
-      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
-      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "web-crawl",
-      "headline_only": false,
-      "excerpt_method": "publisher article excerpt"
-    },
-    {
-      "id": "rss-0395b7ea77ec5ad6",
-      "title": "Game Mode: ‘Grand Theft Auto VI’ is finally here",
-      "published": "2026-12-03T12:31:38Z",
-      "source": "WAMU",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWFmek5Odmh4eGlTajFmbHQ2bVlWd0JnLTlHRUM4cDlfYktSdnNIMGVNd3phRjRWWlo5eWFFMkFNWlpXUnNfM2Y5UTN1WHNsS2o2aU0zeHFyX19VTE5EZmFlbnBtNk1ad1hCU0FZNDFlRmRiRldtN2xaLUZCWEpKekE0ckU?oc=5",
-      "publisher_url": "https://wamu.org",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-d8a534d5d6c28a5a",
-      "title": "GTA 6 fan-made PC port shuts down after founder's alleged $600,000 AI exploit",
-      "published": "2026-12-03T12:10:00Z",
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmQ1TjNxSmxSc1ljX3VfQ3NuMlU2ellOWkVPZFBDSlZybWl5d0JQM0NLcUhfOVVDcjB2eWZXSVhwSU96RV92S0tPaXZWLXFiVjl1NER6dVJNbnlyY3BQeTRfeUlUQngyRkkwUTUyelRhM1QtR0xyZk5CeTNDVmlEb0ZJQUZMaU14a2xMR1VkYUR0RXJIaU93bGR6ZzJxT1VLTmlMNGJVblRBRktXUlJMYmoyOU5CVmlwX1ktQmFn?oc=5",
-      "publisher_url": "https://www.notebookcheck.net",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
         "pc"
       ],
       "origin": "rss",
@@ -1742,23 +2809,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-919677b8345a093f",
-      "title": "The hardest choices that shaped ‘GTA VI,’ explained by its creators",
-      "published": "2026-12-03T11:00:59Z",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGRuUW5mRXdWNUY5RUV5OG5KUGU5THd3d3B1NkdTZWVZR2w0Wi0xOWpza25FbnU4YU9NeERLUzdOa19teUhpS0ZoVEVPV2tXWmY2U0ROYUNLMjEzZDRINDFsQTdxYmJTQV9pOHFsT01Mc2tyalcyR2JFNy14dVFzcXZaSld0VVRCMjN5aVBmVGdDREJIQTVzTlM5d2FEWWpaX3B5OHB0bHRWblNVeDUweVlQRS1adzZqb1pBcFBwUlFSdw?oc=5",
-      "publisher_url": "https://www.washingtonpost.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "x-d9f442744bb1dbd5",
       "title": "hRockstar Games and Take-Two have cracked down on 7,900 more GitHub repositories for unofficial PC ports of GTA VI https://t.co/GIO1wt9wCZ",
       "published": "2026-12-03T11:00:01Z",
@@ -1778,37 +2828,21 @@
       "headline_only": true
     },
     {
-      "id": "rss-cebb50c125583003",
-      "title": "The Strange Intimacy of Grand Theft Auto VI",
-      "published": "2026-12-03T11:00:00Z",
-      "source": "The New Yorker",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjM4RzM4WThFc2VaaThiQ3luSmlIc05EeDhnSmhpcHhhQk5tUEpjNUZqa3hIMmpaZHJLREJGY2Z3bkZfZ25XNTlLS3RLX2pKWGd5QzFGZ2lBR2FYM19kM2xvWE5Wb0xhaENvdzNIa21VOUNoWF80MlNpWWN3U3BSZ2dKUVVhWGxzY1NVLTFBR1prVms?oc=5",
-      "publisher_url": "https://www.newyorker.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
+      "id": "x-b7689ee8213ee88e",
+      "title": "Today i learned that i can play my GTA VI on my phone HAHAHA Hail remote play, hail Gamesir Galileo G8. It's smooth af 😹🤘🏻 No need to buy PS Portal tho",
+      "published": "2026-12-03T10:50:54Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xWHBQWGx4RVI3eDQwTThSUHUzQkFGdFNxQzh2VHdzUHhGNXh0eGcxeFVPMGtMLURJNllVN0QzRC1yMFcyanZpZE1lYXhaNzNoekVkd1pfZGdnUQ?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
       "categories": [
-        "game"
+        "pc",
+        "social"
       ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-b8ddc824da6cf35a",
-      "title": "GTA 6: 14 Unpredictable Things That Have Happened to Us So Far",
-      "published": "2026-12-03T11:00:00Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVhNSlhHNmlMVVh3eTZjTmR0bkZNbi1aTU9hODFoZ0ZEY09qMnprZHFTUlNWaWR6OElqM2RPOFdadUZjRHB5anhYTXVJNmZweVZsRjlnNzdyUFI1VWRvTXlCaVdHTWNhd1NHTjF2T1ktR0Q3UDJnSjBGX3VGWUJ2MzNJQkx0WDVwaVpEeGFPRlI0dw?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
+      "origin": "x-index",
       "headline_only": true
     },
     {
@@ -1826,24 +2860,6 @@
         "pc",
         "emulation",
         "piracy"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-3ba9cac567a83202",
-      "title": "Here's where to steal the Piccia Furia for Randy in GTA 6",
-      "published": "2026-12-03T10:37:03Z",
-      "source": "PC Gamer",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUgxVDNLbG9UNkhIVzAtMkRTWlJUazE3WWNFZzdtN2lLRkppRmx6bGxhMHlFbDgwYU1tZmhjWHVRLThvb2RiejY4MTZfc2JvTjBmY0Q4UWJMWVVFM3VOVFdoMWd2RHhpa0xpVnhBTnNLY0RJUHBJQ2VhVlJDYlJFcw?oc=5",
-      "publisher_url": "https://www.pcgamer.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "pc"
       ],
       "origin": "rss",
       "headline_only": true
@@ -1867,55 +2883,22 @@
       "headline_only": true
     },
     {
-      "id": "rss-55966711f1146a22",
-      "title": "The launch of ‘Grand Theft Auto VI’ offered a lesson in how we can get men to show up for their communities",
-      "published": "2026-12-03T10:02:09Z",
-      "source": "WBUR",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1JkRDROcHZGcjlkVjZmSm9JMHhXZzBycVpLbGFjS1pLT2d5VDJvY1A5NkFuR0ZwVmQ3M1l0ZVZLRENQMnNXME9Ed0oyMVBpNW1wTnl5cDA0Sl85bEJTLW1zTUdvdmVidlVhZ3JCSXAtNGpNVENuWmtHYWhVRUpBd29QTDRhb3MwRVJYMGxiUXBlS1dkOE83LV92YUxiWlJFc3g1OEoyQlItVm1EM2xWc1JuTEZiTllRNllhR2RITGo?oc=5",
-      "publisher_url": "https://www.wbur.org",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
+      "id": "x-2116f3e898f66305",
+      "title": "More Easter eggs and secrets continue to be discovered in GTA 6 - here are 52 of the best ones found in Leonida so far #GTA6 #GTAVI #GTA #RockstarGames #Gaming https://t.co/pE6sggXwzG",
+      "published": "2026-12-03T10:04:13Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUUkZnVHRZZnBRQ29IVlAzX1hWTVhkVGk5QkxNSzRUMGcxZGRhWUVHTkt5UVdCU1V6QUdsazNaVkZlWXFDLUFhTjlxR0NKczJ0VFUwVnFWWC00SFg3OUtnWXdEdmE?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
+      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
       "categories": [
-        "game"
+        "recompilation",
+        "social"
       ],
-      "origin": "rss",
+      "origin": "x-index",
       "headline_only": true
-    },
-    {
-      "id": "rss-6bfd56c1cc94a21d",
-      "title": "How Grand Theft Auto VI Is Better Than a Steel Factory",
-      "published": "2026-12-03T10:00:04Z",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmtSWDViNmk4VF9ULTJCZGlseWtGWE45TnRvQWJxbjhENVY1OU5CME45TjRiakZyZ3JMSFhhcDlIMFkxRTM2R2pTVVNVZWZUZHpzWVBaRUxpbGJRdW44MGxJaWFxcGd4OHVwZ1N5RzE2c3NNbjZaN2ZvX1FQV29iaF9scEZPMmpRRWNYc2dPR0VhQzhVSkV4RnBfaUFmeE04cmdRenFBV3Q5X0FjTFV5LWJWYllKbWMz?oc=5",
-      "publisher_url": "https://www.bloomberg.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "crawl-86d2062ce373738fb7",
-      "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
-      "url": "https://rockstarintel.com/gta-vis-cut-third-protagonist-uncovered-in-leaked-files/",
-      "published": "2026-12-03T09:45:33Z",
-      "source": "Rockstar Intel",
-      "summary": "From the publisher (publisher article excerpt): Information on GTA VI’s cut third protagonist has been discovered. This comes as Rockstar themselves admit the amount of playerable characters changed over the course of Grand Theft Auto VI’s…",
-      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
-      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "web-crawl",
-      "headline_only": false,
-      "excerpt_method": "publisher article excerpt"
     },
     {
       "id": "x-cf74e270c14554a9",
@@ -1933,41 +2916,6 @@
         "social"
       ],
       "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-842c4ff7a7235aee",
-      "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-      "published": "2026-12-03T09:37:14Z",
-      "source": "IGN Nordic",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXplZ0lXeE8weGE5dkRwZG14Z1dWOE5VcHhwNEViWlZLWUw5X2ltM2dhX2h3ZzFsSWs3aVVEVWIyd1NaUHk4UXlNZFAtUEc0MERCNEJ3bVZJVkN4ZzdEUE4teWNZbGxLMUh6WEQ3OHV6MlJieldDXzVBUS1GZzlJQThWalY0MDN1QkRvZzNwZ0xOcnlhLTFGR19VMXVCa1pjYXpQRm5WOUNoU3d6eHBjZmdvSFU3Y29VRnhKQi13Z2xZWXNpMGVqZVYyLW9oOHdXNEV4TVNmMDFRN0RuVVN6M0NQWmM?oc=5",
-      "publisher_url": "https://nordic.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-3812e0f5b003105b",
-      "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-      "published": "2026-12-03T09:32:20Z",
-      "source": "Eurogamer.net",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5MGg4Q3FmRlRJX1NNenJwR1pMdkFQVWZmMDlQNVVQZ1pTT1RCVzBPZVBfbDhQd0VVTFZ6eXFUX3lOQ0NESXVVZk9keGJVMFVqR2puWS0wMmwyRVhkTE8tbG1peFMxS3RBLVB4Z2Nlb3J2ZldWSEJ6SlgxYWd2MlE?oc=5",
-      "publisher_url": "https://www.eurogamer.net",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
       "headline_only": true
     },
     {
@@ -1989,88 +2937,21 @@
       "headline_only": true
     },
     {
-      "id": "rss-2754d8ebfa66dd8e",
-      "title": "‘Grand Theft Auto VI’ releases after 13-year wait",
-      "published": "2026-12-03T07:32:27Z",
-      "source": "Scot Scoop News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nclRURjYxWUZvV3UtcXJ6U0lpaDhmSm5MRVBFQVB3MjRPbXB3Skx6YXlyM3RDcFBtNkdKSEc0UXdiQ29NdU9HNVN2Ykp2c3pEbnZJNGRhTml1ODR3MEUxY1k0YmxUSFhFaGN6NE9UcFh5UEhqTGZvUExn?oc=5",
-      "publisher_url": "https://scotscoop.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
+      "id": "x-93f161f2aab81907",
+      "title": "So having played about 2 hours of GTA VI on the PC port. I can confirm it is playable. There are texture issues all over the place, but it mostly runs fine, and once the textures get loaded in you can't even tell. Unless you have ",
+      "published": "2026-12-03T07:15:00Z",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MSlpDZk8zQS1ZSGdFaEZKVC03ZDh6cjJYUnB3bjhKWTd3eHpleS1Od1FFRVJFWUFHUXUwcTlMZGVTZ091bjJ6ZFg4a21WM3RES0pVeElRU2RkTGtxSDZuZ2J0QQ?oc=5",
+      "publisher_url": "https://x.com",
+      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
+      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
+      "verification": "Public X post indexed by Google News; author and claims not independently validated",
+      "credibility": "social",
       "categories": [
-        "game"
+        "pc",
+        "social"
       ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-794f6fc4c61f3105",
-      "title": "Grand Theft Auto VI Review",
-      "published": "2026-12-03T06:54:31Z",
-      "source": "Capsule Computers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzNGFxWVNUMXZiV3lJTDNFU2dvMkVsdHZXdWZyYVpvRUZEQ29iak1OYzVYNUdQWEhtUklwTGhTV3ptLXA2QUlMVWtPRVZrZXJ5ZzBFVUJia2V2a3VhU1FkM3dNcmZQWGtJNDBkX0gzU1FaVmV5U05oLURwdw?oc=5",
-      "publisher_url": "https://www.capsulecomputers.com.au",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-3b8ebfbe65d385a1",
-      "title": "Game review: Grand Theft Auto VI gives Vice City its own Bonnie and Clyde",
-      "published": "2026-12-03T06:43:55Z",
-      "source": "CSULA University Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2dHN2gwY2QtaWpPbnlEZ2ZUeDRGZHhxUy16Y0llX2lzaHdHSlUtYXhmM2MxZUxESEVJZ0hCLVljRXBnMDBTOG1kamt4c3BhcmhLQnNDaUY2LXhnY2prMTAtdDJRTGRtaWQwS2loT3FNYWw3Vkt1Q2lETUZmRjBOclgwanZ1cHR0RGpBWlMxZEgtVHpSemY0and5ajY4Smx3TXJTU09nQ3JsZw?oc=5",
-      "publisher_url": "https://csulauniversitytimes.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-e80e1d3df5fff127",
-      "title": "Yago Jiménez - GTA 6 Guide",
-      "published": "2026-12-03T04:36:00Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQazAwQ0FrQjZFUV9Dbk1GenkzOHVHbm96Qjdabm5UZkJ3cDg2cWt2eEQtamFfbk82QzJDNXBRMlZCVDU0Und5dV94emRDemlhVndKYkJwQTY1bjA0RlE?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-93d5aace12b084e7",
-      "title": "‘Grand Theft Auto VI,’ Ella Langley, Mariah Carey: Chart Highlights",
-      "published": "2026-12-03T04:25:55Z",
-      "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWstcEZLM21PZWROTUF0SGh5X1Brd3c3T0Q5aWxJUmRrdmlhN1NCa0kwTy1rQjhlc1JwTjBEMUJ1VTN6cVZXajk1MUw4UmI3VGdtTjBvaXZwNXpVX2dNZ2JxZGxYb2dPdkg4eTFzbVVHbVJJTGdvX0NEZVEyd1RuYWpPNHdyZE5WTW1TSndyUldNZll1?oc=5",
-      "publisher_url": "https://www.billboard.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
+      "origin": "x-index",
       "headline_only": true
     },
     {
@@ -2092,35 +2973,20 @@
       "headline_only": true
     },
     {
-      "id": "rss-5c82d335fd78589b",
-      "title": "GTA 6 can teach you to buy flowers. Real love? That's harder",
-      "published": "2026-12-03T03:48:19Z",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55d1RuU0s5QWtqcHlISEV4cXltcHliYmJnV0g4bVNrWHQ2al9KZ3VKQXVRYS1NQWpMM0N4aXJ6aEk0djdOeFMzNjhNY3FjTGxEMTZUM0NoMFhMOHJBdEU0WGlZTklrOVZ4aG1qaVJBQVFsTDRsX0Nxc3JDUXdpUQ?oc=5",
-      "publisher_url": "https://www.axios.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
+      "id": "rss-3f596016f50957d1",
+      "title": "Pirated GTA 6 PC Builds Shrink to 147 GB as Take-Two's DMCA Sweep Erases 7,900 Repos",
+      "published": "2026-12-03T02:35:00Z",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WemRySmJRY2tiVkd5X0xaNWdtOWlSa0pzNWRSRlpvYXVyWmVuVUUwdDBWQWJJZVNCMGZSbXd2c3ZRYU10SFFndUlYMlBoRTBCVWViYTBZMmlwVnRPWDQwaE9zc0d5LTlaQy0wa0NsUTFmRlhtWlE?oc=5",
+      "publisher_url": "https://finance.biggo.com",
+      "summary": "Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details.",
+      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
       "verification": "Automated publisher headline; the full article has not been independently fact-checked",
       "credibility": "coverage",
       "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-3d12f5f1d5984736",
-      "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
-      "published": "2026-12-03T02:12:41Z",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejZKcnNRLXpQZmM0LWRlMmxLVWNGbVQ5Qk1JbXFwZVhiTW9ZMDNxWlRoaWN5NUVabTdYWEpkOV9BaFl2MU03UzBsaThYSU1MUGVGQ2xsU05jY3FMa0VFQTVxcXJ2UWVCT2VGS0xhMktZVjBYWWV3ZjZtbEkwbk0zR1FLSHhVT0ZZZ1d4TVFCM3FWcDZYVk0wU1VrVXdYRXdBdzVBaXFnaUM4Nlo2QWxMQmtFZk1XUnRSY3JhbENrSQ?oc=5",
-      "publisher_url": "https://www.nbcnews.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
+        "official",
+        "pc",
+        "piracy"
       ],
       "origin": "rss",
       "headline_only": true
@@ -2145,40 +3011,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-f0f1a9c4523dcd8a",
-      "title": "Catholic Teachers Urge Parents To Look Closely At Grand Theft Auto VI",
-      "published": "2026-12-03T01:53:06Z",
-      "source": "Eurasia Review",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUS1fYUd2WFUxNk1ndjJaUHhNdTFUVU82eHU5U0lCTGF5OWtKNW1HYWRYUjV1Qkg3N29JOWlmbzRwR0MzOW1KV1hVYi1pZ0RpZm5TMl9YbVFvam9aVTFMMTZzVDlFWWFmbkNUUWUteXZITnJfcVA2T21EblluUVlKc3pxMjd4WkdEMW5MNEhOV1JmejJkblVoMEc0WEdVbDhlQUk5REp0QWRRQlA2RHc?oc=5",
-      "publisher_url": "https://www.eurasiareview.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-9e4a7bf59bdb9377",
-      "title": "Grand Theft Auto VI Is Full of Wildlife. In the Real Florida, We're Fighting to Keep These Species Alive.",
-      "published": "2026-12-03T01:37:01Z",
-      "source": "Earthjustice",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFFpRzV4SzdFN20yenBuSWFydTQtZzRQaW54MmtDQk1KNXdFdnN0QkpNajhUdFJOd3ZSbTItdW1nODVQVHRtcng5Q25UdjVkUUFyQVQ1RHZ4MzFidHRvSXJVRlNUdkVoNVJpNXBNSXBxSjdGbGRtTC1uQm1iUnhLdUgyVE5IMGpheGx3YmNhRVpBZmZQOF9CVXctVmE2elozVVF6UU9NTzFCNUk3QW84Qno4bXZSMnprQ3UwN2pyRXEyTmhUM09vbTFUZTBEQWM?oc=5",
-      "publisher_url": "https://earthjustice.org",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "x-8d85a18cb68326f5",
       "title": "I finished the GTA VI main story tonight on stream. What an incredible game - an amazing story, characters, everything! So thankful that I didn't have anything spoiled for me! Now we have fun exploring Leonida, and start a new str",
       "published": "2026-12-03T01:24:41Z",
@@ -2194,75 +3026,6 @@
         "social"
       ],
       "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-67ebdbf00679f803",
-      "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
-      "published": "2026-12-03T00:32:00Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUt5TVp5b0RmUk9aUVhna1EyNnZBOGpJcDFwd2t1cU5hNmFGRWRtYkFkbFBucU1raE01SjEtdjFkdUxsSHBsa2dsdkxZOF91Qjc0bnU5MGRvZEU1S2RWdXhSZzNDUGM1U05pcGU2ZE5JYkdHWnd2ZFRQRU80UFZCM1gteHRsbThrWUsyTkl5Ql93VVc1N3RsN29SeFRJbmtRSXpNNzdTRGxxcGUybnNTb2NOUUpiQ1FDaVh2X2trM3ozM1ZScS1vQjFaajJQbjZ3VDg4?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-fafd97c4a7416518",
-      "title": "MU Student’s Song in GTA VI",
-      "published": "2026-12-03T00:26:29Z",
-      "source": "Millersville University",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPMzdaanBrOEgxdDdPM0xXU29XTGVCVVU0ekp3TEk5ZUVRcXotUnN1QkNOSG9VcVlSbE9rOHhyNXZqZnNId1NZczBPMFZtcXN6cDFkUUZGcEljY3ZKbWhpdHpEcnFtdEJMQXlDLWZtRTNVbkdfSFZ0RGtYQTR3T2M?oc=5",
-      "publisher_url": "https://blogs.millersville.edu",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-e35e4f56d5664984",
-      "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
-      "published": "2026-12-03T00:02:07Z",
-      "source": "IGN Southeast Asia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEVyR3dfWXp6SkF0aEp3NVVfYkYzeVM5V3lQdlBONkdWQ1lLdzFNVm9BeXB2VWpBazVhQ0RrVE5PRVhDTXY1ODFMSC1kVnozclprNHZleWhTcDlEVzVLZlRQd0dsNThNOFFQbVhfMWdDQWMya3h5R3dBLTRkbHRheS05SGp6TXpZckp3ZllFTmx1WFMxN0k4Wl9DRlc3Wm9RWHVIdjJQZC1COGRBZEQ3YWZLWS16c19WQzRMdm91cVJXMlBLWUZaX3dTNnYwbDdoTTNCUQ?oc=5",
-      "publisher_url": "https://sea.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-08f56b059b4d3d7b",
-      "title": "Beginner's Guide - 67 Tips and Tricks - GTA 6 Guide",
-      "published": "2026-12-02T23:47:14Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVU5JOTNNdGhDQVJwYUtoVW1XRnBGc2JlbTZGcjRBWHN5Z0FwVlFmamU4bGpZeEI4VlRTYlhlNzh3UzdnQTBVV1BiUkQxdHE5Z3JlTU0xVXEyMGpWbktlbkl2VEEzNEhuRDJTRTJxSkhDcHQzejhwNkJJMA?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
       "headline_only": true
     },
     {
@@ -2284,91 +3047,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-ddac2d58638b6c25",
-      "title": "Lucia Solves Murders In GTA 6",
-      "published": "2026-12-02T23:30:00Z",
-      "source": "GameSpot",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zLUhFX3NjSVNQcnVEM0JybUR2akZ1QUFSOWliRVpNQWZFMXd4U1IzZEV1aVJZdDdzMTg0eVhJdTQ3WUlKc0tYQTdaTlMtRldZNHV0cU9fZk5VMkF2TVg4LUFzVlhBV1lla1B4Q1VkUQ?oc=5",
-      "publisher_url": "https://www.gamespot.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-5e3ccb1cee9e4b15",
-      "title": "GTA 6: 8 Things You Can Do Right Away in Chapter 1",
-      "published": "2026-12-02T23:26:09Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHdrY0J4VWIwSFdvSTI5N0NHWnlnT0RPcmF0VUY3TXJUR01nZVNCU1hFbXlhTUxIV3BscFBYaGFtR0lFS3pucW81dktxM3RjUGwzQkRWZWZLUjYwejRPZzRRSWQ0WEllUC1UcXQyVTZOVGtNQ3FQWm4yUFVCREd1R25n?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-1e0682fda9f6e9b0",
-      "title": "GTA 6: How to Escape the Cops – Wanted Levels and Heat System Explained",
-      "published": "2026-12-02T23:25:49Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3NsaHdIUGhvNmZwYnYtTXZ0dVFzdDFfS1AxamdvQURUSzl5cWpQTFBvSnAyaGFiTE04RURFd1ZRY3FKMjRadjdFM0ktRDRUX0JxdTUzeDQ1dmN6LS1sR1hUTHpQZjNjWExkTHRMYmc5NUk1bTdjdFVSY0txY29TZDZfYVc4dFl3Y0xZVUZWLUx2MGhYOEQ4NFIwRQ?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-19d9d2e42db72b05",
-      "title": "GTA 6: Essential Beginner Tips and Tricks You Need to Know",
-      "published": "2026-12-02T23:24:43Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajNJRWlVYWxIWmZ1czkyZm03YzhuMEkwMllDU0k3VXRuSE1JaUxpeDRXUDVpYkJGNnJRT1pBcHVBWl9hWC1uaWdDT2ZPLUNyRVRpVnZIM25nRVZMVFFCRWMxY3YzdDVIVkNWOUtwcEdCU0pxSUxnU2xtT2VTeUlJdWp0Z0c0dk9BNk1CcA?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-1c9840dd61fca440",
-      "title": "GTA VI PlayStation Blog Awards 2026: 9 Categories and How to Vote Before December 9",
-      "published": "2026-12-02T23:21:38Z",
-      "source": "stupidDOPE",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkxuRTAydjNmOHdaTGxaMUgtbnNmQ0doLTRIdGh6R2dSMGgyVTQ5ZkR2eEpOQmtMNThvMGdvampvcDFYNkhMblpQVkhSUngxNXhseUlxY1VXa1VBYjNuOEVxWmdSYlZucVE3M3dscDRXUk9FWU4yb1pEcWU1dGhoRk94Q2tuRFRmWEk4eXpDTFBqeWhJQ1E5T3FaQkRoODZ1SjFDcjJqamVEOEd4MllUWUFkbjI?oc=5",
-      "publisher_url": "https://stupiddope.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "x-e82bb00b3cef84cf",
       "title": "Unofficial GTA VI PC port now supports 32:9 ultrawide (5120x1440) and 180 FPS Frame Gen! Dev D Everett Hinton showcases rewritten CPU/GPU pipelines with DLSS 5 planned next. #GTA6 #GTAVI #PCMasterRace #Ultrawide",
       "published": "2026-12-02T23:00:18Z",
@@ -2385,40 +3063,6 @@
       ],
       "origin": "x-index",
       "headline_only": true
-    },
-    {
-      "id": "rss-2cc08ea5a31a3d17",
-      "title": "How ‘Grand Theft Auto VI’ Became a $3.79B Marketing Masterclass Without Traditional Ads",
-      "published": "2026-12-02T22:53:45Z",
-      "source": "Inc.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWhGODMtb0w5djhlcVZELW5ZcEFZd3RoZmxoZWdpX2pfODBlRDlnR0k5bC1WT2R3WDZKd1Q1N1FnRlB1MHBnaldjOEVZZFU3bXZTbXZEWDkyX0FScnFqT1F5UmhpT3luejN4c09FZnVuMk0yYTdSSFBGMmNsU0Zoc21nUVNMQWJUOWtXcGxmNV80ajR3ejVUc2t1VGMwWktG?oc=5",
-      "publisher_url": "https://www.inc.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "crawl-77665d6667366b6bcc",
-      "title": "GTA VI Music Budget Details Leaked With Rockstar Spending Over $16 Million",
-      "url": "https://rockstarintel.com/gta-vi-music-budget-details-leaked-with-rockstar-spending-over-16-million/",
-      "published": "2026-12-02T22:20:36Z",
-      "source": "Rockstar Intel",
-      "summary": "From the publisher (publisher article excerpt): GTA VI is the biggest music licensing project in history. That’s based on a leaked document from Rockstar Games. It’s rare we get such a look into the behind the scenes of Rockstar Games and all of…",
-      "why_it_matters": "This excerpt gives more context than a headline. Consult the complete original article before relying on the claims.",
-      "verification": "Automatically fetched from the publisher page with robots.txt checks. Excerpt is not independently fact-checked.",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "web-crawl",
-      "headline_only": false,
-      "excerpt_method": "publisher article excerpt"
     },
     {
       "id": "x-a0d0ffa286cef75f",
@@ -2458,23 +3102,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-4c19111d65f5943c",
-      "title": "‘Grand Theft Auto VI’ Songs Hit Latin Charts",
-      "published": "2026-12-02T21:16:14Z",
-      "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWFCTWpIZ3p1SmxIelRHakx2bmM4VjRVNFRtZ0hPVVUwSVNDSllwT1VkdGFzaVlBREVwQ1ZWYTMwOVlfcmVvVG5sb3ZkV3VDdXV2NEkzblRvSU92LXhXQkhleDRjTVBkNGlWbUVWYXhwZGpxOUp6SVhfMkM1TE9TaDFKZ1Q5VnJKVFhGYy1EVHQtSXFIUVAtRQ?oc=5",
-      "publisher_url": "https://www.billboard.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "rss-c1c1abaa0d3a685d",
       "title": "Rockstar Reportedly Shelled Out Tens of Millions for GTA 6's Music, According to Leaked Licensing Details",
       "published": "2026-12-02T21:16:09Z",
@@ -2489,23 +3116,6 @@
         "game",
         "official",
         "piracy"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-4423dacbe5a2dc74",
-      "title": "GTA VI Console Launch Cuts Steam Revenue for First Time in Five Years",
-      "published": "2026-12-02T21:05:00Z",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UGRjcDh1UmJDODdtNk42TnFxZ1A1aEptbmdzQ1FSZnZhdkxOT1V6ZFBBcjdsRm9VOFg5ZkkybHAxN3lzSGtxbnhiN2plN1NXOFA1WUk4MllzM09xeFRVM0RTZXFCT3ZvREF0NVBPUDV0N19MS3c?oc=5",
-      "publisher_url": "https://finance.biggo.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc"
       ],
       "origin": "rss",
       "headline_only": true
@@ -2548,284 +3158,6 @@
       "headline_only": true
     },
     {
-      "id": "rss-5f99e419e9842be4",
-      "title": "‘GTA VI’ Approaches Staggering $5 Billion In Estimated Revenue, Has ‘Cratered’ Rest Of Gaming Ecosystem",
-      "published": "2026-12-02T20:55:21Z",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcU4xLUFIZTBEWnFGM1B6ZEE0SzA4V0d4U0lrZU41T2lMdnNKNUs5UWtaV2VlX2x3T3NHa3Vua1l5akZJQVFtVkhsTHJxWmxfZ3VNMXFMdm92Si1xVUVvZ3JqNkhuYVRkUXIwaFpEcUh3VmR6c0o2eWZOWEgzV1ptRERXT2h0bmN5TDZXRmp5MS1qd2F1YkFqTTNrd3h0c3c2SUV1TzhpMmR1c2FXM0tVbTNUMTVPNndTVHduZmJ2elYwTGVlUjdXOC1GMXZQX016clBYX3p1U283bkc0NHhqSEs1bHM?oc=5",
-      "publisher_url": "https://www.forbes.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-39c166783bf14ead",
-      "title": "The Best Fake TV Shows in ‘Grand Theft Auto VI’",
-      "published": "2026-12-02T20:52:10Z",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XSFRNeXR5YjdRc2RTbVZtcF9WaWlBajgyQ1JXbkJEUzVfWWdFNVNBM2plNXZqQ3NRemtMWjJIRjRaSEl3RTMzSjh2dnExMzRQWUE0a2pUOWFCM3JFUXNJY3V0QzRNQQ?oc=5",
-      "publisher_url": "https://www.imdb.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-4c4f90d8b7a89ca3",
-      "title": "The Only Place You Can Have A Reasonable Conversation About GTA VI Is r/girlsGTA",
-      "published": "2026-12-02T20:48:04Z",
-      "source": "Aftermath",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUzVKMHZyS0g2LUMwUHdaZ3h0ODZFUUFFazFZQl9wdEV0Ylo2VDJhNnZGaTJhdm52U3VBX3pPZUI3ZnkteHk1cDZLOTVpTDBGTWRMSVAxZE1OUG9iYVZ5a0NYdEdrMmowcXRzbVo2ODNNQQ?oc=5",
-      "publisher_url": "https://aftermath.site",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-b80179d76d8de852",
-      "title": "Steam's revenue fell for the first time, and GTA VI may be the reason",
-      "published": "2026-12-02T20:40:00Z",
-      "source": "TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGVCMDNfa1FSdkUxa0dQMmhPeXoydzlKWTY5eVBNYnJYa1ptRjVDNWlHNjFhdW5kQTI0UVFQSHpXbzN6c1d3TXVWM3k2cF9qbktJcjg1N291MU1sb1JOR1ZfdjgtRFcyQkxScEkxU1ZSaGZqNzBtNVFPaDk3ZEQ2azVZUEVZZXowQ1E?oc=5",
-      "publisher_url": "https://www.techspot.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-a37e2858c01a422b",
-      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "published": "2026-12-02T20:26:20Z",
-      "source": "Eurogamer.net",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12OVQ0ZlZzM0ZFOWliRWFmQ25LVFZmQkRPRVpETUprM2lxQ05LamQwNWsyXzlKaF95bWRGc0JtOTN3ZzhfYUZJZ3htRlZNSzQta3paejVsd3ZROHpGU3lSWk4zdUFsZGM0T1RManR4UGNpUQ?oc=5",
-      "publisher_url": "https://www.eurogamer.net",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-38fd57819d145fda",
-      "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
-      "published": "2026-12-02T20:20:53Z",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWd2WTNTenF4cGw4eEUxYTlDV2Z4ekY0RGhIUXQzR3NHOWNEZXRlai1IY21yTTMxdGJsV0FMbVZGSmJyb05ENEtNRVl0Q3JlNm5qdVpGY0RnTE1ZWGtOUFlUTEFtTmh3NmR3LUVPX3p5VzB6Q3lCaEVJTGJOMkpqdGMwM21fMUtQcnQ0R2d3czNGYnJDa3BtY2RDcnhEeENaak9Gd0RyV3pDYjdBc25CR1JjajNpTTVIY243U0Z3Vldydw?oc=5",
-      "publisher_url": "https://www.bloomberg.com",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-3ba002076506a1aa",
-      "title": "Can’t believe they ported Laravel from Rust to Go faster than they’re porting GTA VI to PC",
-      "published": "2026-12-02T20:14:14Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KN0s0OTdnLVRNTGRJY21HRFJrZjZQc0FDRldjRzRyT2RfbGRWbjR4ZTlsUGpwVlBRSm5TMUxWVWtqNG5LdDRCWUlhT1hKWjZORC1ZU21NS1ctLVFEeC14b2UtVDI5QQ?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "pc",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-b3dd423bb656ca30",
-      "title": "A tunnel by Leonida State Prison hides a unique Convict Kalinga .50 and a business card. Use the code on the back, 120113, at the garage west of Ambrosia to find the Emancipator Stallion. #GTA6 #GTAVI",
-      "published": "2026-12-02T20:08:43Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zeWVaUEZXVG5nRzUxMnh5T25BVGVYUk4zeXNkSWFWZVB6THB6Yjk3MEZlQ0V5NTNSV29vcEZxVjNNMW1OdWdqZnU2eGpjQ3RfYTh2dG9wd1pXRDlBRExmRWEyRVNKS21MNUo5Sg?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-ce49026516956824",
-      "title": "Grand Theft Auto VI: Capturing or captivating our attention?",
-      "published": "2026-12-02T20:01:06Z",
-      "source": "MV Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3FXUHJJY0xTYVdHN1FfUXUzT0xaY2ktZFhMVE9NVDlFeDhueWJWdlgwbU5hbEJ5T1BnaUpNN3lnNjNrdVRkQ2QwUXBHaFBZaHQ0b1pVZHIyRzJ0NnU3YnFmV1JuUTZXMFRvbWQxWmNqYm5PeG1sUlRZSE5ZemFHT1RUMlJjTzJOYkc2Qk1zV0YwQ20ycU4xNVJn?oc=5",
-      "publisher_url": "https://www.mvtimes.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-50dba95b3f886de7",
-      "title": "A GTA 6 experiment reveals how Leonida's residents react when the player deliberately blocks a busy highway, bringing traffic to a standstill. https://t.co/QsgX3mWzbi",
-      "published": "2026-12-02T20:00:41Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lSmxwTlA4eXQ0eFFRbHZoV2NObEhrSXR2SHdjZHFDWVoybG1DNkRfUGU3ZGxDaXRCY01RN1dLUjhGYVNLRi1JS2FtWTJVZ3R1V0ZOTmlRVVQ2QzNpWmc?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-166eff1df398b290",
-      "title": "Unofficial GTA 6 PC port hits 69 FPS on RTX 2070 Super and Core i7-10700",
-      "published": "2026-12-02T19:52:11Z",
-      "source": "GameGPU",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3BKN2ZyTGRtdUNvODltMC1IQzE3dUllak5nWVJxa1lXTlVKeE9fWjJ2cWU5QW1tQlIySXcwM21zOTJuWlZOQm1XWmZfTF9Nd0FaSF80VVJ4RERBVWhyWk05UVJuenUtdnYyU0lqT2xvc29nbzZRNlJEYlBiX2kyVDNZb3NJbXNTYWkyLVFabHV2bVZlQndWOEZ3Qk5DTWlaOGxDNU90emF3NDdFTENfcy0tVQ?oc=5",
-      "publisher_url": "https://en.gamegpu.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-bc21f0aafb01382a",
-      "title": "All Snapmatic Animal Locations - GTA 6 Guide",
-      "published": "2026-12-02T19:49:56Z",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wWU5GOGlsOUlzdHRzOXptT3pKdUFiOUI2bkd0SDVXWjJTaXpDZTRCUHJDRGJiTE9oYl8tUTl4dWZnMXpVTUFlX01ZVTE0NDBYbEI3S0J1a19LYlRPSUJjRmdRaEY3MzFlWWRqS3N6TQ?oc=5",
-      "publisher_url": "https://www.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-a84f5ec118ba7d53",
-      "title": "Digital Foundry busts myth of GTA 6 graphics downgrade after first patch",
-      "published": "2026-12-02T19:25:07Z",
-      "source": "TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUEzbnJHS2plOXFyT1FQZ2VwdWd4aGxFUmpBWHR0U0c5Tm1BOHdYTGJ5QVZkQUVhckdqYkExODhZYmozOXRKd0RpWUwzVTdrbnRxSjdkYnJ2cG5abEhuZC1Na1hqSHlpMUY5UGNuTVQzRWdYbE12aWFpYkx4TjEtelJ3RTVZUTVpZ19Oa2J2RG5DTV9CZWp2Qm9DRGZydlYwZWg4OTdhajg2dFp0NWxCNW5jLTVSclJweEdKN2FR?oc=5",
-      "publisher_url": "https://www.tweaktown.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-1be72cf679565b49",
-      "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
-      "published": "2026-12-02T19:10:23Z",
-      "source": "IGN Nordic",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMlZ6WkVWMVlUSFlkOUFTaVNjR3p2bTI1VXo0b2M3cllPTkltUFIxc1E3cVBMQnpzMjdhWHM5dFlxM25oQTNYenJUTkFiLUFGMlJPZE9zOFZWVlA1T1BOMlpwd2xhc0tyeXY4UkxrV255X0VrdmpvMmVPOWlQczZRVWFhby13UXhQbl9uQy1TZFp1M2hpTEhjS0cxRkhpTm1CeHpfVW5ENGt3OTdxdXlHS3gtY3JPOVhjYnJLblNvaHpYRnB3V2s4cXVzWmlIaWRVMElQVTJNb0p3Z2J5?oc=5",
-      "publisher_url": "https://nordic.ign.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-5fa17e0dfba3b950",
-      "title": "Grand Theft Auto VI Reminds Us Of The Power Of Radio",
-      "published": "2026-12-02T19:03:44Z",
-      "source": "Game Informer",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0lJYmQ5ZThkd0labFA3UUxyc2p3U1RUdXRlLXoyQ2ZiRThMY0lnQk5keXVwNFlib2JFSTFZSWNwYW14VklmMEVtanN1U0dRSEJibHl3akQ2UFNybEZDS0w0U08tdUtWcGpKMlR6bHFKQU81Q1lIdkNYMEFZNjRqcXZ6SjFLcUJFTXI2OWxZbDFfWjZqa3BnSE5KVDM?oc=5",
-      "publisher_url": "https://gameinformer.com",
-      "summary": "Publisher headline about the launched game, including updates, reviews and player experience. Open the source for the details.",
-      "why_it_matters": "Console performance, accessibility, gameplay changes and post-launch patches matter even if no PC release has been announced.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-44d0df70ffb765ef",
-      "title": "‘GTA VI’ Crashing on PS5 Means the PC Version Can’t Come Soon Enough 👉 https://t.co/fGYn7Qx0x6",
-      "published": "2026-12-02T18:38:40Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CWmVuTS1adFhaYVJMMXU3UlkxOGljUDFtaTYzZXRiU1Z6N2JpcW5MTHpyQm1PbHk2bk42cVJmc293QTh4aVhyZTlMWTRRMXFKZDNCbFJXNTUtUHhq?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "pc",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
       "id": "x-79b17f470313c5f0",
       "title": "Once those first set of leaks surfaced, I loved Impact so much that I made a GTA 6 playlist to put songs that I liked from the game and I had that song in there ready to go. And I was so hoping it would be in the game and of cours",
       "published": "2026-12-02T18:36:14Z",
@@ -2839,42 +3171,6 @@
       "categories": [
         "recompilation",
         "piracy",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-160449ca41e65f7b",
-      "title": "Interview: Rockstar’s Rob Nelson on ‘Grand Theft Auto VI’ and Satire in a Post-Satire World",
-      "published": "2026-12-02T18:12:05Z",
-      "source": "Slant Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUVfSUNmVTZyUmN3NmxTd3FEQkNpZEhrMUNMNXFLSnBEbDg4X1BZQWJpOXU2R184OVVwUXlsQktJLV85ZTBuOXItWXd1LW1sd1pDUml3QldMUFFZWlBzbEpqMU1wYXU0Y1ZHUDZrS0VZRkl4TWwzZHBnRFY3Z1hueXhVQklzaW8?oc=5",
-      "publisher_url": "https://www.slantmagazine.com",
-      "summary": "Publisher headline about Rockstar-related announcements or official game activity. Open the source for the details.",
-      "why_it_matters": "This may affect GTA VI players, but a third-party headline about Rockstar is not automatically a first-party confirmation. Check the linked publisher.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-079ab999ad56d73e",
-      "title": "GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V! - GTA VI accounted for 40% of all console playtime in launch week - Huge surge in GTA V players - \"Unprecedented\" console player split Full Report 👇 https://t.c",
-      "published": "2026-12-02T18:01:00Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ORWcxcm80MGNWYXViZ1lOcy1KMENXUFBiZDlTQ2JYM2pfTENfSjFwUzBLM3lhODZ5d3Mwd29CWGU2UFFpbkREZkNHV2ZPUE9jd1pPWVlJZldHNmh6ZVo4VHprNC0?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "pc",
         "social"
       ],
       "origin": "x-index",
@@ -2953,62 +3249,6 @@
       "origin": "git"
     },
     {
-      "id": "x-8df36b1e0dabe701",
-      "title": "Fake GTA VI pages and fake Rockstar accounts are floating around 🎮 GTA VI is only on PS5 and Xbox Series X|S. A PC download, a mobile app, early access or free in-game cash for your login is a scam. Buy only from @RockstarGames, t",
-      "published": "2026-12-02T15:18:05Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RekN4Z3YyR1VNamxsWW1YNUpEclppRTNrQ21rUFlNVWdXYzk1VEZ1RWJhNFIwUk5GUURVTGh1OHIwRFlfbmhubHc0VGRPVVNad192UHpOUGxSR0ZIZ3lGRldGbURURllzeUwxTw?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "official",
-        "pc",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-ce964e2bdc901d0b",
-      "title": "GTA VI Players Discover a Hidden Mystery Across Leonida! Find Out More 👇 https://t.co/cIw6KgjAQs",
-      "published": "2026-12-02T15:03:00Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfM1lCVXNVTlVLY1lQSS13R21qYlBIM3BVNzFSYXFjSkRCdUZQcE1pU29FMUpJMHUwc3Z6dEdsdHNLSDRXOWFBam11dmQ1Z0g4aGJUQ094cTZGemtWb1FuT3pPWmk?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-143927edc3e32a02",
-      "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
-      "published": "2026-12-02T15:00:57Z",
-      "source": "IGN Southeast Asia",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOHcyTlZhME1kaUo0Y0pKNmlWMUZycWN0UklZTGxOSlBuREdlbDNmdUVMOWlmbGdZZVZOTTdBY3E2ZFBtbjgtbF9odlJ5eHVwWTZyVjVocDZQeVlTS2V1Ymw1ZURsZE9QQkFTQ1RjZUZvX19iLWRoMG1WTF9Xb3FLQTBMckxXWkdnMVhkQUlTQnRYbEpKRDlhanFnMHlBU1o5eHlLOTZ1dHpmVEZMQ1lTMzk1UkppVDBUZ1piOGlqN05URGx0NC1vQ3R6UXVocHVkVm9zSGFlQTdsT2k3?oc=5",
-      "publisher_url": "https://sea.ign.com",
-      "summary": "Publisher headline about the future PC version of GTA VI. Open the source for the details.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "game",
-        "official",
-        "pc"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
       "id": "x-15a93e891f2f1c02",
       "title": "NEW GTA 6 ONLINE LEAK! • Taxi, bank & restaurant jobs • Own livable RVs • Pets • Police & player raids on homes • Customizable boats & aircraft • Level 250 cap • 1v1 hunting mode with night vision Based on alleged early developmen",
       "published": "2026-12-02T12:35:12Z",
@@ -3046,24 +3286,6 @@
       "headline_only": true
     },
     {
-      "id": "x-9cda6ab1c6b42d8e",
-      "title": "GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V! Check out the new report 👇 https://t.co/n330fza8Tl",
-      "published": "2026-12-02T12:01:00Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XbW9RQUU1ZHZKTncxdnZrSS1iTW5WV042ZWhCdFEtSEE1Q0tVUlpCbDZKNTZfRXlFLTljUUpMSmlTUFNYNWw0ZmdDTmNldWZEQ3JOUnZFRWstam9rallRTllSZFQ?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "pc",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
       "id": "x-ec5caa02fcc6735b",
       "title": "I have huge respect for Cyberleek because he never spoiled Tomas. He had the prologue, he could’ve easily showed us that they had a son but he didn’t spoil anything about the story at all.",
       "published": "2026-12-02T11:58:11Z",
@@ -3076,24 +3298,6 @@
       "credibility": "social",
       "categories": [
         "piracy",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-12d95a74ab94a076",
-      "title": "GTA 6 is packed with hidden secrets! 👀🎮 From a portal to 2002 Vice City and Tommy Vercetti’s shirt to UFO abductions, Bigfoot, and Dexter’s apartment, Leonida is full of surprises! 🛸 📍 Discover the best Easter eggs and where to fi",
-      "published": "2026-12-02T11:21:13Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tS1ZpX1dyUmFjTHEyUzlON3cwY0duUVQzUnFiYWRXWmhmcS1MblhjX0lhWU90UlRXQ0tSNUJUZ24xQUZMY080c1Z6em9WZVA4RWFHbWt2SlU3QUsydG4tZA?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "recompilation",
         "social"
       ],
       "origin": "x-index",
@@ -3117,61 +3321,6 @@
         "piracy"
       ],
       "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-d99556eacc193263",
-      "title": "Rockstar VP of Design Stephen Donkin says GTA VI's Leonida map was built to evolve long-term! Interview with Kotaku hints the two currently closed Vice City casinos could open later. #GTA6 #GTAVI #RockstarGames #ViceCity #Kotaku",
-      "published": "2026-12-02T11:00:28Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2NW5wWXp0ZThLT3FaaWRmcmtzd2M5bGFEcWZSWXF5TWZwSk5scmFPcy1SdlY4ekl2YnFKbndZMUVvZjVVOGlBQ0E4UzdOOEkzTUQtX3hWQ1ZDTHV1enU1ZA?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "official",
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-fff64136a5e65a01",
-      "title": "GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V! Check out the new report 👇 https://t.co/uqE4EEab6c",
-      "published": "2026-12-02T10:58:31Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBSm1pV29BOFhqZ3loVTdXaGl0WmtrZjVYTUk2NmMteHJYUDJlSlNSUko3dGN2UEhuYW91aDczOEU3NDNwT1BCd3ZwWnRRd0s0Y2VsNGZvSk92UlRvNXNidkR1MWQ?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the future PC version of GTA VI; the original claim has not been verified.",
-      "why_it_matters": "For a PC release date or system requirements, an original Rockstar or Take-Two announcement is stronger evidence than speculation or timelines based on past releases.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "pc",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-3f9e4a5fa7c2b997",
-      "title": "More and more Easter eggs and secrets continue to be discovered in Leonida - check out 47 of the best ones found so far in GTA 6 #GTA6 #GTAVI #GTA #RockstarGames #Gaming https://t.co/WvF7kFb4b4",
-      "published": "2026-12-02T10:24:46Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81ZXFXVDQxazc4YkNCZVRHSkM5YTlsRkZxOUs3TGFTOFlXMnJDeUYxV3FoY0NBcUE2Z3kweEtkNkkxTHdDdG9BV1I0VGVUVDU4eFNCSUZlWndEN3FUcFBBaW1ud0U?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
       "headline_only": true
     },
     {
@@ -3227,25 +3376,6 @@
         "pc"
       ],
       "origin": "git"
-    },
-    {
-      "id": "x-806dc4600e7eea73",
-      "title": "Rockstar's Stephen Donkin says GTA 6's map has a few areas that \"give us options in the future\" if there's a gameplay or narrative need. What's your favorite place in Leonida? https://t.co/MFD1QKJir0",
-      "published": "2026-12-02T05:30:08Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yRXhoUzdXZndtWkVMaTdVcVFBdmUxc3BkTElQUHFncFVnTWdOeVlFX1lXaXFCTUNkV1ZReUdhN191X19GcDNXaGpVZWU1TWItYTNDbnpFUEhYMG9LN1E?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about the effort to translate console game code for PCs; the original claim has not been verified.",
-      "why_it_matters": "Shader translation, system-library work and code commits are engineering milestones. Only a real reproducible GTA VI boot or gameplay test would establish compatibility.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "official",
-        "recompilation",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
     },
     {
       "id": "x-7b1103817cae0ad6",
@@ -3452,24 +3582,6 @@
       "headline_only": true
     },
     {
-      "id": "x-682905ce1eaf4b3a",
-      "title": "I wish GTA 6 had an easily accessible 1.00 build like RDR2",
-      "published": "2026-12-01T05:10:09Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IMy1VWDh6R2xzUkt3RUNwY0pvUXJ0Yjh0TTJKSnQ3YlNrb1Y4MFlVc19JMFd2YlFlRURyMC1URkJBc2dWZXM0ZVN1bXVKc0V4WlhKd1lqaFE1WHJ4d01PdXJ3?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "piracy",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
       "id": "git-thatrecompdev-five-star-recomp-7e7f3c1baabb",
       "title": "five-star-recomp: Merge lane-crashes-pool: texture fills from game threads take any free upload slot from a pool with a byte cap instead of waiting for one slot's previ",
       "published": "2026-12-01T01:24:13Z",
@@ -3502,97 +3614,6 @@
         "pc"
       ],
       "origin": "git"
-    },
-    {
-      "id": "rss-e3ba688fa0096904",
-      "title": "209GB GTA 6 'PC version' appears on Russian torrent site",
-      "published": "2026-11-30T18:29:14Z",
-      "source": "TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX29ia0x0UTdoNXBoLXdwckxwWmpEb1AzdTRPcFdzNUxMUE16ZnhPZl91bVUzcEdaVE5nNnFGam5YTDVodnhseElCWFptcUhPNjJVdjlQN0Uxd3NibmRpamdIb291VF8tTExidmx3SlUxb0tvM2p6aldzS1VUZ2xvZTJvU3R3Qmw0R1hpWGRIaTZLVUo2UlNjWjlDZ2p6VlVZTWlibi13?oc=5",
-      "publisher_url": "https://www.tweaktown.com",
-      "summary": "Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc",
-        "piracy"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "rss-4c482424709bff87",
-      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-      "published": "2026-11-30T16:07:17Z",
-      "source": "Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDdwNmVDTTRVLXhfYWFLTnlTNUx6b3hHc1NaajVkczVsbkh5TTV1MzZCUVNwMTdVTXNBNVFKRXJHcGJ3RXpIV2ltQzdZaHduc2RRdFBwY0thTDJ1c3F0bW9vb0U3R3A0dmZrNmxvUzE3MjMxZUVUUDVlWm1LTG9DOHdDSkV5aGtDZGc?oc=5",
-      "publisher_url": "https://decrypt.co",
-      "summary": "Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc",
-        "piracy"
-      ],
-      "origin": "rss",
-      "headline_only": true
-    },
-    {
-      "id": "x-e1f2ec57331bb4f7",
-      "title": "GTA 6 Online (@GTA6onlinerp)",
-      "published": "2026-11-30T14:51:36Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9zazg3ZEdJVTItLWZpcUFJYVlMV0hjN3BKU3NveEZpaHRZbFZkZ3Mwb1Q1N0sxaGVZZnBNRTNIOA?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "piracy",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "x-f0137e3a99915027",
-      "title": "Its OFFICIAL Whiplash just released the first public gta 6 port. It's an early test build so its not FULLY stable yet. But it's a massive achievement and players are able to play through the story without problems. You know where ",
-      "published": "2026-11-30T12:29:12Z",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VV2VMUW9fem1LajU1NFlVdzlEZThoT1BGYmxORTIxdEVBeWZNckJsQnVHU2c1NDFvT3FCZGNpdkJWZ0QtR0ZvTEkzYzBPa2dZRTBTTl85SGFxSlRCMkNGc0pyZHRhVVk?oc=5",
-      "publisher_url": "https://x.com",
-      "summary": "Indexed social post about leak, piracy or unofficial-port claims; the original claim has not been verified.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Public X post indexed by Google News; author and claims not independently validated",
-      "credibility": "social",
-      "categories": [
-        "official",
-        "piracy",
-        "social"
-      ],
-      "origin": "x-index",
-      "headline_only": true
-    },
-    {
-      "id": "rss-786963ac507242b5",
-      "title": "Unofficial GTA 6 PC Build Released by Project Whiplash, Early Tests Reveal Stability Issues",
-      "published": "2026-11-30T11:12:47Z",
-      "source": "TwistedVoxel",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3WF9ZN2pJSFhLbkV4a2x3RHdmcE1wOWkzRlJONXZnX2U1OTdGRlU1YzRCRGdlWC1LSmNqb1NhRExfeHN1cnRLa3hJUllWMUxmZmFpSzNRc2Y1TzRzQVIzejBtdUJZeC0wUjNlNjdhS2doemc?oc=5",
-      "publisher_url": "https://twistedvoxel.com",
-      "summary": "Publisher headline about leak, piracy or unofficial-port claims. Open the source for the details.",
-      "why_it_matters": "A claimed archive, executable or crack is not evidence that GTA VI works on PC. Look for independent testing and original-source proof; avoid suspicious downloads.",
-      "verification": "Automated publisher headline; the full article has not been independently fact-checked",
-      "credibility": "coverage",
-      "categories": [
-        "pc",
-        "piracy"
-      ],
-      "origin": "rss",
-      "headline_only": true
     },
     {
       "id": "x-ec234fd98f76c3fd",
@@ -3810,23 +3831,6 @@
       ],
       "origin": "rss",
       "headline_only": true
-    },
-    {
-      "id": "git-thatrecompdev-five-star-recomp-6a03b038e58e",
-      "title": "five-star-recomp: Pipeline journal: a full disk loses a record, not the journal or a boot",
-      "published": "2026-11-27T19:03:16Z",
-      "source": "five-star-recomp / GitHub",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/6a03b038e58e84c025130bd17e4a09449d83617b",
-      "summary": "The five-star-recomp developers published a code change. This is a public repository event, not a demonstration that GTA VI can launch or run.",
-      "why_it_matters": "Review the commit and tests to understand the specific technical change. A commit count or GPU test result cannot be converted into a reliable game-readiness percentage.",
-      "verification": "First-party GitHub commit metadata; no verified game compatibility implied",
-      "credibility": "developer",
-      "categories": [
-        "recompilation",
-        "emulation",
-        "pc"
-      ],
-      "origin": "git"
     },
     {
       "id": "rss-4247dac594c19696",
@@ -4517,7 +4521,7 @@
         "last_commit": "2026-11-23T20:34:37Z",
         "last_commit_title": "xgameruntime: export XErrorReport, which XGameRuntimeInitialize requires",
         "last_commit_url": "https://github.com/ItsNotRexed/Leonida/commit/6312c057f88f5627108643e3e1f572d18232c8d2",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "unavailable"
       }
     },
@@ -4533,13 +4537,13 @@
       "url": "https://github.com/Freminet/ScarlettX",
       "progress_url": "https://github.com/Freminet/ScarlettX#status",
       "github": {
-        "stars": 272,
+        "stars": 273,
         "open_issues": 27,
         "last_push": "2026-11-22T10:38:07Z",
         "last_commit": "2026-11-22T10:38:04Z",
         "last_commit_title": "Frame pacing: --fcap N replaces --uncapped; status refresh for fullscreen, rumble and pacing",
         "last_commit_url": "https://github.com/Freminet/ScarlettX/commit/01c642cf62a6d9978f535e2c438c488ebcb4cd39",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4555,13 +4559,13 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "progress_url": "https://boykopovar.github.io/AnyPS5/progress.html",
       "github": {
-        "stars": 63723,
-        "open_issues": 2253,
-        "last_push": "2026-12-04T09:38:57Z",
-        "last_commit": "2026-12-04T09:38:56Z",
-        "last_commit_title": "fix(freetype): clear slot internal pointer during rollback (#27571)",
-        "last_commit_url": "https://github.com/boykopovar/AnyPS5/commit/63b98e5bf852e50e3dc4e43746fde967658fbc0d",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "stars": 63739,
+        "open_issues": 2163,
+        "last_push": "2026-12-04T19:02:33Z",
+        "last_commit": "2026-12-04T19:02:33Z",
+        "last_commit_title": "Merge pull request #28923 from Plyxen/test/ces-scalar-shards",
+        "last_commit_url": "https://github.com/boykopovar/AnyPS5/commit/5333a1f62dd2dc741e6523198ad0d75901156184",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4583,7 +4587,7 @@
         "last_commit": "2022-10-03T09:57:05Z",
         "last_commit_title": "fix compile warning",
         "last_commit_url": "https://github.com/InoriRus/Kyty/commit/4733b7e1c91b10554a52007903d74dc76c39a230",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4605,7 +4609,7 @@
         "last_commit": "2026-06-29T21:12:30Z",
         "last_commit_title": "build: add missing includes for GCC 16 compatibility",
         "last_commit_url": "https://github.com/RPCSX/rpcsx/commit/e8ae1481ab7ba04d5c6bef89dd852aabba2c88ff",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4627,7 +4631,7 @@
         "last_commit": "2026-12-02T16:06:51Z",
         "last_commit_title": "shader: lower pixel alpha-test kills and coverage re-application (#3829)",
         "last_commit_url": "https://github.com/R0Y00/Xbox2Windows/commit/b9bbef9759c8275c678715292ff8d90131dadcfc",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "check_failed"
       }
     },
@@ -4649,7 +4653,7 @@
         "last_commit": "2026-11-27T22:38:20Z",
         "last_commit_title": "Merge pull request #19 from RavenCurseBurg/docs/anyps5-fixture-guide",
         "last_commit_url": "https://github.com/JamesCicada/GTAVI-Recomp/commit/647789e92b04618bae39719bf191161ac40539b3",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4671,7 +4675,7 @@
         "last_commit": "2026-10-01T23:28:14Z",
         "last_commit_title": "Merge pull request #96 from yuriolive/chore/anyps5-port-candidates",
         "last_commit_url": "https://github.com/ymatrix1/PortPS5/commit/aa7d6da4759b3e9d5da8c1e580bf7b3ec3739725",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "availability": "public"
       }
     },
@@ -4691,7 +4695,7 @@
         "stars": 14618,
         "open_issues": 2497,
         "last_push": "2026-11-25T23:27:48Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-25T23:27:42Z",
         "last_commit_title": "update readme",
         "last_commit_url": "https://github.com/Marvisak/VIctory/commit/63bcca43c6a00a758510398fa43096ce7e4f7df0"
@@ -4713,7 +4717,7 @@
         "stars": 4974,
         "open_issues": 269,
         "last_push": "2026-12-02T16:08:31Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-02T15:12:48Z",
         "last_commit_title": "Merge pull request #3138 from merzleckeier/fix/manifest-linux-casefold-alias",
         "last_commit_url": "https://github.com/ProjectLeonida/mandy/commit/3c106eb2ff088d1a046db268e340db9f9fb4ed66"
@@ -4735,7 +4739,7 @@
         "stars": 238,
         "open_issues": 8,
         "last_push": "2026-12-01T15:21:28Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T15:18:59Z",
         "last_commit_title": "Merge lane-cforms-replay: shader replay runs the wave32 variant on 32-lane GPUs and reports a refused pipeline as an error instead of crashing",
         "last_commit_url": "https://github.com/ThatRecompDev/five-star-recomp/commit/dbc19bd31d3875fc878be05db07d9a1dbf6cdadb"
@@ -4757,7 +4761,7 @@
         "stars": 653,
         "open_issues": 40,
         "last_push": "2026-12-01T18:54:45Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T18:47:53Z",
         "last_commit_title": "ahead: rest after rounds that make no buffer (LEONIDA_AHEAD_BACKOFF=1, off by default) (#205)",
         "last_commit_url": "https://github.com/ProjectLeonidaL/leonida/commit/24cfe393ea00b03bbf5b7cf870766b9f81a66d74"
@@ -4779,7 +4783,7 @@
         "stars": 32,
         "open_issues": 3,
         "last_push": "2026-12-02T07:45:43Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-25T20:51:07Z",
         "last_commit_title": "docs: LEONIDA_ARENA_MB=4095 is required now; point to first-light for the boot fixes",
         "last_commit_url": "https://github.com/IAmNotSiob/leonida-ce/commit/b3c6eadfc428eca06c2235d4383c8dbe3dd69cb6"
@@ -4801,7 +4805,7 @@
         "stars": 68,
         "open_issues": 0,
         "last_push": "2026-11-24T18:42:07Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-24T18:42:07Z",
         "last_commit_title": "Update README.md",
         "last_commit_url": "https://github.com/CandlemakerBlast/Leonida/commit/bb38b415093756870e39328b29e5d9b2030a595f"
@@ -4823,7 +4827,7 @@
         "stars": 81,
         "open_issues": 6,
         "last_push": "2026-11-26T15:39:59Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-26T15:39:58Z",
         "last_commit_title": "shader: add hardware semantics tests for SAD/MSAD, 64-bit MAD, and v_perm_b32 (T12) (#51)",
         "last_commit_url": "https://github.com/DesertGamer/VIPort/commit/59b79381fe499b736532153c8d267a080af7af0b"
@@ -4845,7 +4849,7 @@
         "stars": 15,
         "open_issues": 3,
         "last_push": "2026-11-27T12:21:36Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-26T14:20:36Z",
         "last_commit_title": "Indirect: the opt-in single-record clamp goes",
         "last_commit_url": "https://github.com/JozefDeTremmerie/CCS03/commit/a00b2f79bf3f20abc4aec3de1f957c82fc0bd4cf"
@@ -4867,7 +4871,7 @@
         "stars": 61,
         "open_issues": 0,
         "last_push": "2026-12-01T03:05:06Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T03:05:00Z",
         "last_commit_title": "Site: no longer maintained banner",
         "last_commit_url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/commit/17d9fb9608edf465a88666f0201d2f27da1b7b89"
@@ -4886,10 +4890,10 @@
       "discovery": "github-search",
       "github": {
         "availability": "public",
-        "stars": 181,
+        "stars": 183,
         "open_issues": 35,
         "last_push": "2026-11-29T17:23:01Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-26T11:52:08Z",
         "last_commit_title": "VIctory on NVIDIA: the wall banding with the PC upscaler is intermittent",
         "last_commit_url": "https://github.com/pixl27/ProjectReCity/commit/80f8c3c4ac451d80e4eb73e5f07e49cad2baba5d"
@@ -4911,7 +4915,7 @@
         "stars": 61,
         "open_issues": 0,
         "last_push": "2026-12-01T03:05:06Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T03:05:00Z",
         "last_commit_title": "Site: no longer maintained banner",
         "last_commit_url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/commit/17d9fb9608edf465a88666f0201d2f27da1b7b89"
@@ -4933,7 +4937,7 @@
         "stars": 61,
         "open_issues": 0,
         "last_push": "2026-12-01T03:05:06Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T03:05:00Z",
         "last_commit_title": "Site: no longer maintained banner",
         "last_commit_url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/commit/17d9fb9608edf465a88666f0201d2f27da1b7b89"
@@ -4955,7 +4959,7 @@
         "stars": 4974,
         "open_issues": 270,
         "last_push": "2026-12-02T16:08:31Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-02T15:12:48Z",
         "last_commit_title": "Merge pull request #3138 from merzleckeier/fix/manifest-linux-casefold-alias",
         "last_commit_url": "https://github.com/ProjectLeonida/mandy/commit/3c106eb2ff088d1a046db268e340db9f9fb4ed66"
@@ -4977,7 +4981,7 @@
         "stars": 39,
         "open_issues": 216,
         "last_push": "2026-12-01T06:29:41Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-01T00:17:54Z",
         "last_commit_title": "feat: launcher pre-start guard for a game left running and too little free memory (refs #463)",
         "last_commit_url": "https://github.com/kylepelham/El1xr/commit/3d2e53ad366398a6c1730bf6187edbf73470e522"
@@ -4999,7 +5003,7 @@
         "stars": 13,
         "open_issues": 7,
         "last_push": "2026-11-30T12:36:17Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-11-30T11:12:57Z",
         "last_commit_title": "Merge pull request #9 from kalinizer/polaris",
         "last_commit_url": "https://github.com/kalinizer/victory-polaris/commit/6e9b9d6f706a6b022d43a98339f768585b081efd"
@@ -5018,10 +5022,10 @@
       "discovery": "github-search",
       "github": {
         "availability": "public",
-        "stars": 133,
-        "open_issues": 4,
+        "stars": 138,
+        "open_issues": 10,
         "last_push": "2026-12-04T05:59:57Z",
-        "checked_at": "2026-12-04T09:42:20.031155Z",
+        "checked_at": "2026-12-04T19:05:13.006878Z",
         "last_commit": "2026-12-04T05:59:55Z",
         "last_commit_title": "Play: centre the button with the caret and cap the content width on wide windows",
         "last_commit_url": "https://github.com/LuckyHead11/ViceLauncher/commit/4163dcd72b168ce360ad3d8f0f249c64fbe5b485"
